@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/lien-notice-deadline-tracker/01.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Jobs",
+  "mobile": false,
+  "v": "14773170"
+ },
+ {
+  "src": "/screens/lien-notice-deadline-tracker/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Deadlines",
+  "mobile": false,
+  "v": "afeaa3aa"
+ },
+ {
+  "src": "/screens/lien-notice-deadline-tracker/03.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Time line of a job",
+  "mobile": false,
+  "v": "b8a97f30"
+ },
+ {
+  "src": "/screens/lien-notice-deadline-tracker/04.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Notice sent",
+  "mobile": false,
+  "v": "159b9245"
+ },
+ {
+  "src": "/screens/lien-notice-deadline-tracker/05.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Ready for the notice",
+  "mobile": false,
+  "v": "a00c14cf"
+ },
+ {
+  "src": "/screens/lien-notice-deadline-tracker/06.webp",
+  "w": 477,
+  "h": 960,
+  "caption": "Deadlines",
+  "mobile": true,
+  "v": "77c85dff"
+ }
+]

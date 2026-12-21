@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/national-account-price-monitor/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "NationalAccountPriceMonitor hero",
+  "mobile": false,
+  "v": "aaa85b8d"
+ },
+ {
+  "src": "/screens/national-account-price-monitor/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "NationalAccountPriceMonitor",
+  "mobile": false,
+  "v": "610c9c33"
+ }
+]

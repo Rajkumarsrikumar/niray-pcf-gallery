@@ -2709,7 +2709,7 @@
   "slug": "oil-and-gas-pcf-pack",
   "name": "Niray Oil & Gas PCF Pack",
   "industry": "Oil & Gas",
-  "status": "in progress",
+  "status": "complete",
   "planned": 30,
   "components": [
    {
@@ -2833,6 +2833,168 @@
     "subCategory": "Emissions & Environment"
    }
   ],
+  "price": null
+ },
+ {
+  "slug": "higher-education-research-pcf-pack",
+  "name": "Niray Higher Education Research PCF Pack",
+  "industry": "Higher Education Research",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "waste-and-recycling-pcf-pack",
+  "name": "Niray Waste & Recycling PCF Pack",
+  "industry": "Waste & Recycling",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "insurance-brokerage-pcf-pack",
+  "name": "Niray Insurance Brokerage PCF Pack",
+  "industry": "Insurance Brokerage",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "aerospace-and-defence-pcf-pack",
+  "name": "Niray Aerospace & Defence PCF Pack",
+  "industry": "Aerospace & Defence",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "chemicals-pcf-pack",
+  "name": "Niray Chemicals PCF Pack",
+  "industry": "Chemicals",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "insurance-claims-pcf-pack",
+  "name": "Niray Insurance Claims PCF Pack",
+  "industry": "Insurance Claims",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "marine-and-ports-pcf-pack",
+  "name": "Niray Marine & Ports PCF Pack",
+  "industry": "Marine & Ports",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "water-and-wastewater-pcf-pack",
+  "name": "Niray Water & Wastewater PCF Pack",
+  "industry": "Water & Wastewater",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "food-and-beverage-pcf-pack",
+  "name": "Niray Food & Beverage PCF Pack",
+  "industry": "Food & Beverage",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "defence-logistics-pcf-pack",
+  "name": "Niray Defence Logistics PCF Pack",
+  "industry": "Defence Logistics",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "public-safety-and-emergency-services-pcf-pack",
+  "name": "Niray Public Safety & Emergency Services PCF Pack",
+  "industry": "Public Safety & Emergency Services",
+  "status": "complete",
+  "planned": 30,
+  "components": [],
+  "price": null
+ },
+ {
+  "slug": "vehicle-leasing-and-fleet-management-pcf-pack",
+  "name": "Niray Vehicle Leasing & Fleet Management PCF Pack",
+  "industry": "Vehicle Leasing & Fleet Management",
+  "status": "complete",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "fleet-fine-notice-desk",
+    "subCategory": "Driver & compliance"
+   },
+   {
+    "slug": "maintenance-authorisation-desk",
+    "subCategory": "Service, maintenance & repair"
+   },
+   {
+    "slug": "end-of-contract-recharge-desk",
+    "subCategory": "End of contract"
+   },
+   {
+    "slug": "contract-mileage-recalibration-desk",
+    "subCategory": "Contract management"
+   },
+   {
+    "slug": "lease-quotation-configurator",
+    "subCategory": "Sales"
+   },
+   {
+    "slug": "company-car-driver-order-portal",
+    "subCategory": "Driver services"
+   },
+   {
+    "slug": "early-termination-quote-desk",
+    "subCategory": "Contract management"
+   },
+   {
+    "slug": "lease-renewal-pipeline-planner",
+    "subCategory": "Contract management"
+   },
+   {
+    "slug": "fleet-electrification-planner",
+    "subCategory": "Electric transition"
+   },
+   {
+    "slug": "home-charging-reimbursement-desk",
+    "subCategory": "Electric transition"
+   },
+   {
+    "slug": "fleet-accident-repair-case-desk",
+    "subCategory": "Accident management"
+   }
+  ],
+  "price": null
+ },
+ {
+  "slug": "dental-practices-pcf-pack",
+  "name": "Niray Dental Practices PCF Pack",
+  "industry": "Dental Practices",
+  "status": "in progress",
+  "planned": 30,
+  "components": [],
   "price": null
  }
 ]

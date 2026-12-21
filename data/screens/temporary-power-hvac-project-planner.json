@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/temporary-power-hvac-project-planner/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "TemporaryPowerHvacProjectPlanner hero",
+  "mobile": false,
+  "v": "d21a215d"
+ },
+ {
+  "src": "/screens/temporary-power-hvac-project-planner/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "TemporaryPowerHvacProjectPlanner",
+  "mobile": false,
+  "v": "f9de37c8"
+ }
+]

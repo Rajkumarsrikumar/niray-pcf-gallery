@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/buyout-data-readiness-tracker/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "BuyoutDataReadinessTracker hero",
+  "mobile": false,
+  "v": "8f08c359"
+ },
+ {
+  "src": "/screens/buyout-data-readiness-tracker/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "BuyoutDataReadinessTracker",
+  "mobile": false,
+  "v": "c194eda2"
+ }
+]

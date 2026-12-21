@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/re-rent-sub-hire-manager/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "ReRentSubHireManager hero",
+  "mobile": false,
+  "v": "84f3dda3"
+ },
+ {
+  "src": "/screens/re-rent-sub-hire-manager/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "ReRentSubHireManager",
+  "mobile": false,
+  "v": "83cd706b"
+ }
+]

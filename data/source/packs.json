@@ -1331,7 +1331,7 @@
   "industry": "Media & Entertainment",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 29,
+  "componentsBuilt": 20,
   "price": null,
   "components": [
    {
@@ -3541,7 +3541,7 @@
   "industry": "Mining & Natural Resources",
   "status": "complete",
   "componentsPlanned": 30,
-  "componentsBuilt": 28,
+  "componentsBuilt": 0,
   "price": null,
   "components": [
    {
@@ -3762,7 +3762,7 @@
   "industry": "Automotive",
   "status": "complete",
   "componentsPlanned": 30,
-  "componentsBuilt": 30,
+  "componentsBuilt": 0,
   "price": null,
   "components": [
    {
@@ -3983,7 +3983,7 @@
   "industry": "Hospitality & Travel",
   "status": "complete",
   "componentsPlanned": 30,
-  "componentsBuilt": 30,
+  "componentsBuilt": 22,
   "price": null,
   "components": [
    {
@@ -4644,7 +4644,7 @@
   "packName": "Niray Oil & Gas PCF Pack",
   "slug": "oil-and-gas-pcf-pack",
   "industry": "Oil & Gas",
-  "status": "in progress",
+  "status": "complete",
   "componentsPlanned": 30,
   "componentsBuilt": 30,
   "price": null,
@@ -4857,6 +4857,2879 @@
     "component": "MethaneOgmpInventoryReporter",
     "slug": "methane-ogmp-inventory-reporter",
     "subCategory": "Emissions & Environment",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Higher Education Research PCF Pack",
+  "slug": "higher-education-research-pcf-pack",
+  "industry": "Higher Education Research",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "SponsoredProposalRoutingConsole",
+    "slug": null,
+    "subCategory": "Pre-award",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "AwardSetupModificationManager",
+    "slug": null,
+    "subCategory": "Post-award",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "EffortCertificationConsole",
+    "slug": null,
+    "subCategory": "Post-award compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "SubrecipientMonitoringManager",
+    "slug": null,
+    "subCategory": "Post-award",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "HumanSubjectsProtocolTracker",
+    "slug": null,
+    "subCategory": "Research compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "AnimalProtocolCensusManager",
+    "slug": null,
+    "subCategory": "Research compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "CoreFacilityServiceBilling",
+    "slug": null,
+    "subCategory": "Research operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "LabChemicalInventoryManager",
+    "slug": null,
+    "subCategory": "Lab safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "ResearchCoiDisclosureReview",
+    "slug": null,
+    "subCategory": "Research compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "ResearchSecurityExportReview",
+    "slug": null,
+    "subCategory": "Research compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "LabSafetyFindingsCloseout",
+    "slug": null,
+    "subCategory": "Lab safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "BiosafetyRegistrationTracker",
+    "slug": null,
+    "subCategory": "Research compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "ResearchEquipmentAssetRegister",
+    "slug": null,
+    "subCategory": "Post-award",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "DoctoralMilestoneTracker",
+    "slug": null,
+    "subCategory": "Graduate research",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "GraduateAssistantshipAppointments",
+    "slug": null,
+    "subCategory": "Graduate research",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "LimitedSubmissionCompetitionManager",
+    "slug": null,
+    "subCategory": "Pre-award",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "DataManagementPlanTracker",
+    "slug": null,
+    "subCategory": "Research compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "SponsorReportingDeadlineMonitor",
+    "slug": null,
+    "subCategory": "Post-award",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "CostTransferReviewDesk",
+    "slug": null,
+    "subCategory": "Post-award compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "AwardCloseoutManager",
+    "slug": null,
+    "subCategory": "Post-award",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "ResearchAgreementNegotiationDesk",
+    "slug": null,
+    "subCategory": "Contracts",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "CostShareCommitmentTracker",
+    "slug": null,
+    "subCategory": "Post-award",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "ResearchParticipantPaymentManager",
+    "slug": null,
+    "subCategory": "Research operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "ResearchSpaceAllocationSurvey",
+    "slug": null,
+    "subCategory": "Research operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "RadiationSafetyPermitTracker",
+    "slug": null,
+    "subCategory": "Lab safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "ResearchTrainingComplianceMatrix",
+    "slug": null,
+    "subCategory": "Research compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "ResearchIntegrityCaseTracker",
+    "slug": null,
+    "subCategory": "Research compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "VisitingResearcherOnboarding",
+    "slug": null,
+    "subCategory": "Research operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "PublicAccessComplianceTracker",
+    "slug": null,
+    "subCategory": "Research outputs",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "BiospecimenFreezerInventory",
+    "slug": null,
+    "subCategory": "Research operations",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Waste & Recycling PCF Pack",
+  "slug": "waste-and-recycling-pcf-pack",
+  "industry": "Waste & Recycling",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "RollOffDispatchBoard",
+    "slug": null,
+    "subCategory": "Hauling & Dispatch",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "ScaleHouseTicketConsole",
+    "slug": null,
+    "subCategory": "Facilities – Scale house",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "CommercialServiceAgreementManager",
+    "slug": null,
+    "subCategory": "Sales & Contracts",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "MissedCollectionServiceRequestDesk",
+    "slug": null,
+    "subCategory": "Customer Service",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "RecyclingContaminationTaggingConsole",
+    "slug": null,
+    "subCategory": "Recycling programmes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "MrfBaleInventoryCommodityDesk",
+    "slug": null,
+    "subCategory": "Recycling – MRF",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "WasteProfileApprovalManager",
+    "slug": null,
+    "subCategory": "Special waste",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "ContainerAssetFleetTracker",
+    "slug": null,
+    "subCategory": "Assets",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "WasteMovementTrackingRegister",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "EprPackagingDataReporter",
+    "slug": null,
+    "subCategory": "Producer responsibility",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "LandfillAirspaceCellTracker",
+    "slug": null,
+    "subCategory": "Landfill",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "LandfillEnvironmentalMonitoringLog",
+    "slug": null,
+    "subCategory": "Landfill",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "TransferStationLoadOutPlanner",
+    "slug": null,
+    "subCategory": "Facilities – Transfer station",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "DisposalTicketReconciler",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "ResidentialRouteCompletionMonitor",
+    "slug": null,
+    "subCategory": "Hauling & Dispatch",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "BulkyItemCollectionScheduler",
+    "slug": null,
+    "subCategory": "Customer Service",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "CommodityRebatePricingManager",
+    "slug": null,
+    "subCategory": "Recycling – MRF",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "FranchiseContractPerformanceMonitor",
+    "slug": null,
+    "subCategory": "Municipal contracts",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "TippingFeePriceBookManager",
+    "slug": null,
+    "subCategory": "Facilities – Scale house",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "CollectionBillingExceptionsDesk",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "ScrapMetalBuyTicketDesk",
+    "slug": null,
+    "subCategory": "Scrap & metals",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "EWasteAssetDispositionTracker",
+    "slug": null,
+    "subCategory": "E-waste & ITAD",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "CertificateOfDestructionManager",
+    "slug": null,
+    "subCategory": "E-waste & ITAD",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "OrganicsCompostWindrowTracker",
+    "slug": null,
+    "subCategory": "Organics",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "ZeroWasteDiversionReporter",
+    "slug": null,
+    "subCategory": "Customer reporting",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "WasteCharacterizationAuditPlanner",
+    "slug": null,
+    "subCategory": "Recycling programmes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "HouseholdHazardousWasteEventManager",
+    "slug": null,
+    "subCategory": "Municipal programmes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "DepositReturnRedemptionReconciler",
+    "slug": null,
+    "subCategory": "Producer responsibility",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "LandfillGasWellfieldTuningLog",
+    "slug": null,
+    "subCategory": "Landfill",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "TruckPayloadOverloadMonitor",
+    "slug": null,
+    "subCategory": "Fleet",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Insurance Brokerage PCF Pack",
+  "slug": "insurance-brokerage-pcf-pack",
+  "industry": "Insurance Brokerage",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "MarketSubmissionPlacementTracker",
+    "slug": null,
+    "subCategory": "Placement & Marketing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "BrokerCommissionStatementReconciler",
+    "slug": null,
+    "subCategory": "Revenue & Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "PolicyCheckingDiscrepancyLog",
+    "slug": null,
+    "subCategory": "E&O & Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "ClientServicePlanStewardshipManager",
+    "slug": null,
+    "subCategory": "Account Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "ProducerBookProductionTracker",
+    "slug": null,
+    "subCategory": "Revenue & Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "ExposureScheduleOfValuesBuilder",
+    "slug": null,
+    "subCategory": "Placement & Marketing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "LossRunRequestAnalyzer",
+    "slug": null,
+    "subCategory": "Placement & Marketing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "BrokerOfRecordChangeManager",
+    "slug": null,
+    "subCategory": "Account Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "EndorsementChangeRequestDesk",
+    "slug": null,
+    "subCategory": "Policy Servicing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "CancellationNoticeMonitor",
+    "slug": null,
+    "subCategory": "Policy Servicing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "BrokerClaimsAdvocacyTracker",
+    "slug": null,
+    "subCategory": "Claims Advocacy",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "SurplusLinesFilingTracker",
+    "slug": null,
+    "subCategory": "E&O & Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "ProducerLicenceAppointmentManager",
+    "slug": null,
+    "subCategory": "E&O & Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "AgencyBillReceivablesManager",
+    "slug": null,
+    "subCategory": "Revenue & Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "PremiumFinanceAgreementTracker",
+    "slug": null,
+    "subCategory": "Revenue & Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "BindingAuthorityBordereauxManager",
+    "slug": null,
+    "subCategory": "MGA & Wholesale",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "WholesaleSubmissionClearanceDesk",
+    "slug": null,
+    "subCategory": "MGA & Wholesale",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "BenefitsRenewalRateAnalyzer",
+    "slug": null,
+    "subCategory": "Employee Benefits",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "BenefitsOpenEnrollmentCoordinator",
+    "slug": null,
+    "subCategory": "Employee Benefits",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "SlipSubscriptionLineBuilder",
+    "slug": null,
+    "subCategory": "London Market",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "InsuranceProgramTowerDesigner",
+    "slug": null,
+    "subCategory": "Placement & Marketing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "CoverageGapCrossSellAnalyzer",
+    "slug": null,
+    "subCategory": "Account Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "ClientFileComplianceAuditor",
+    "slug": null,
+    "subCategory": "E&O & Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "ContingentCommissionTracker",
+    "slug": null,
+    "subCategory": "Revenue & Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "CaptiveProgramAdministrationConsole",
+    "slug": null,
+    "subCategory": "Specialty",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "CyberInsuranceReadinessAssessor",
+    "slug": null,
+    "subCategory": "Specialty",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "WrapUpEnrollmentManager",
+    "slug": null,
+    "subCategory": "Specialty",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "MarketRelationshipScorecard",
+    "slug": null,
+    "subCategory": "Placement & Marketing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "BrokerFeeAgreementManager",
+    "slug": null,
+    "subCategory": "Revenue & Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "ContractInsuranceRequirementsReview",
+    "slug": null,
+    "subCategory": "E&O & Compliance",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Aerospace & Defence PCF Pack",
+  "slug": "aerospace-and-defence-pcf-pack",
+  "industry": "Aerospace & Defence",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "TechLogDeferredDefectManager",
+    "slug": null,
+    "subCategory": "Line Maintenance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "AirworthinessDirectiveComplianceTracker",
+    "slug": null,
+    "subCategory": "Continuing Airworthiness",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "LifeLimitedPartsBackToBirthTracker",
+    "slug": null,
+    "subCategory": "Continuing Airworthiness",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "AircraftMaintenanceForecastPlanner",
+    "slug": null,
+    "subCategory": "Maintenance Planning",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "MaintenanceTaskCardManager",
+    "slug": null,
+    "subCategory": "Base Maintenance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "AogPartsRecoveryDesk",
+    "slug": null,
+    "subCategory": "Materials & Supply",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "RotableRepairOrderTracker",
+    "slug": null,
+    "subCategory": "Materials & Supply",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "EngineShopVisitPlanner",
+    "slug": null,
+    "subCategory": "Powerplant",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "CertifyingStaffAuthorisationManager",
+    "slug": null,
+    "subCategory": "Quality & Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "ItarExportAuthorizationTracker",
+    "slug": null,
+    "subCategory": "Defence Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "CmmcPoamRemediationTracker",
+    "slug": null,
+    "subCategory": "Defence Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "CounterfeitSuspectPartsManager",
+    "slug": null,
+    "subCategory": "Quality & Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "FodPreventionWalkLog",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "ToolCribControlManager",
+    "slug": null,
+    "subCategory": "Base Maintenance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "CdrlDeliverableTracker",
+    "slug": null,
+    "subCategory": "Defence Programmes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "GovernmentPropertyRegister",
+    "slug": null,
+    "subCategory": "Defence Programmes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "EarnedValueControlAccountConsole",
+    "slug": null,
+    "subCategory": "Defence Programmes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "ProgramRiskOpportunityRegister",
+    "slug": null,
+    "subCategory": "Defence Programmes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "NadcapSpecialProcessTracker",
+    "slug": null,
+    "subCategory": "Manufacturing Quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "FlightTestPointCardManager",
+    "slug": null,
+    "subCategory": "Engineering",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "SparesProvisioningPlanner",
+    "slug": null,
+    "subCategory": "Integrated Logistics",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "ComponentReliabilityMonitor",
+    "slug": null,
+    "subCategory": "Reliability",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "HangarSlotCapacityPlanner",
+    "slug": null,
+    "subCategory": "Maintenance Planning",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "CompositeMaterialOutTimeTracker",
+    "slug": null,
+    "subCategory": "Manufacturing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "OffsetObligationTracker",
+    "slug": null,
+    "subCategory": "Defence Programmes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "AircraftWeightBalanceManager",
+    "slug": null,
+    "subCategory": "Continuing Airworthiness",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "DfarsClauseFlowdownTracker",
+    "slug": null,
+    "subCategory": "Defence Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "AircraftLeaseRedeliveryAuditor",
+    "slug": null,
+    "subCategory": "Asset Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "MroQuoteWorkscopeBuilder",
+    "slug": null,
+    "subCategory": "Commercial MRO",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "ConfigurationBaselineChangeBoard",
+    "slug": null,
+    "subCategory": "Engineering",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Chemicals PCF Pack",
+  "slug": "chemicals-pcf-pack",
+  "industry": "Chemicals",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 29,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "SdsAuthoringRevisionManager",
+    "slug": null,
+    "subCategory": "Product Stewardship",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "ChemicalMaterialApprovalGateway",
+    "slug": null,
+    "subCategory": "EHS",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "FormulationVersionManager",
+    "slug": null,
+    "subCategory": "R&D / Formulation",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "CertificateOfAnalysisBuilder",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "QcLabSampleWorkbench",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "RegulatoryListScreeningConsole",
+    "slug": null,
+    "subCategory": "Product Stewardship",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "CustomerComplianceRequestDesk",
+    "slug": null,
+    "subCategory": "Product Stewardship",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "GhsLabelElementsComposer",
+    "slug": null,
+    "subCategory": "Product Stewardship",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "ReachRegistrationDossierTracker",
+    "slug": null,
+    "subCategory": "Regulatory",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "HazardousStorageSegregationPlanner",
+    "slug": null,
+    "subCategory": "EHS",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "BatchTicketDispensingConsole",
+    "slug": null,
+    "subCategory": "Production",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "ReactorCampaignScheduler",
+    "slug": null,
+    "subCategory": "Production Planning",
+    "status": "covered"
+   },
+   {
+    "order": 13,
+    "component": "EquipmentCleaningChangeoverMatrix",
+    "slug": null,
+    "subCategory": "Production",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "ReturnableContainerTracker",
+    "slug": null,
+    "subCategory": "Logistics",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "RailcarIsoTankFleetManager",
+    "slug": null,
+    "subCategory": "Logistics",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "HazardousWasteAccumulationTracker",
+    "slug": null,
+    "subCategory": "Environmental",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "EmissionsPermitLimitTracker",
+    "slug": null,
+    "subCategory": "Environmental",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "ToxicReleaseThresholdReporter",
+    "slug": null,
+    "subCategory": "Environmental",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "PressureReliefDeviceRegister",
+    "slug": null,
+    "subCategory": "Mechanical Integrity",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "SafetyBypassInhibitRegister",
+    "slug": null,
+    "subCategory": "Process Safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "AlarmRationalizationWorkbench",
+    "slug": null,
+    "subCategory": "Process Safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "IncomingMaterialCoaVerifier",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "SalesRestrictionScreeningDesk",
+    "slug": null,
+    "subCategory": "Commercial Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "IndexLinkedPriceContractManager",
+    "slug": null,
+    "subCategory": "Commercial",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "TollManufacturingJobTracker",
+    "slug": null,
+    "subCategory": "Production",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "ProductSampleRequestManager",
+    "slug": null,
+    "subCategory": "Sales / Technical Service",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "PilotPlantTrialManager",
+    "slug": null,
+    "subCategory": "R&D",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "ChemicalExposureMonitoringPlanner",
+    "slug": null,
+    "subCategory": "Industrial Hygiene",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "CatalystLifecycleTracker",
+    "slug": null,
+    "subCategory": "Production",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "ShelfLifeRetestManager",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Insurance Claims PCF Pack",
+  "slug": "insurance-claims-pcf-pack",
+  "industry": "Insurance Claims",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "AdjusterAssignmentCapacityBoard",
+    "slug": null,
+    "subCategory": "Claims Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "SubrogationRecoveryManager",
+    "slug": null,
+    "subCategory": "Recovery",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "SiuFraudReferralDesk",
+    "slug": null,
+    "subCategory": "Fraud",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "CatastropheEventCommandCentre",
+    "slug": null,
+    "subCategory": "Catastrophe",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "TotalLossSalvageManager",
+    "slug": null,
+    "subCategory": "Auto Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "ClaimPaymentAuthorityConsole",
+    "slug": null,
+    "subCategory": "Claims Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "ClaimRegulatoryDeadlineMonitor",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "ClaimTriageSegmentationConsole",
+    "slug": null,
+    "subCategory": "Claims Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "ClaimVendorPanelDispatcher",
+    "slug": null,
+    "subCategory": "Vendor Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "CoverageReservationOfRightsManager",
+    "slug": null,
+    "subCategory": "Coverage",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "ReinsuranceRecoveryTracker",
+    "slug": null,
+    "subCategory": "Reinsurance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "LargeLossReportingConsole",
+    "slug": null,
+    "subCategory": "Claims Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "ClaimFileQualityAuditor",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "AdditionalLivingExpenseTracker",
+    "slug": null,
+    "subCategory": "Property Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "RentalCarCoordinationDesk",
+    "slug": null,
+    "subCategory": "Auto Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "WorkersCompReturnToWorkTracker",
+    "slug": null,
+    "subCategory": "Workers Compensation",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "PolicyholderClaimStatusPortal",
+    "slug": null,
+    "subCategory": "Customer Experience",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "ClaimDiaryTaskManager",
+    "slug": null,
+    "subCategory": "Claims Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "IndependentAdjusterInvoiceReviewer",
+    "slug": null,
+    "subCategory": "Claims Expense",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "WaterMitigationJobTracker",
+    "slug": null,
+    "subCategory": "Property Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "SupplementApprovalQueue",
+    "slug": null,
+    "subCategory": "Auto Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "ClaimDenialAppealManager",
+    "slug": null,
+    "subCategory": "Disputes",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "LiabilityDeterminationWorkbench",
+    "slug": null,
+    "subCategory": "Liability Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "LifeDeathClaimProcessor",
+    "slug": null,
+    "subCategory": "Life Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "DisabilityIncomeClaimTracker",
+    "slug": null,
+    "subCategory": "Disability Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "CyberIncidentClaimCoordinator",
+    "slug": null,
+    "subCategory": "Specialty Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "PetInsuranceClaimProcessor",
+    "slug": null,
+    "subCategory": "Specialty Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "DeviceInsuranceClaimDesk",
+    "slug": null,
+    "subCategory": "Specialty Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "TravelClaimAssessmentDesk",
+    "slug": null,
+    "subCategory": "Specialty Claims",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "OpenClaimInventoryReviewer",
+    "slug": null,
+    "subCategory": "Claims Management",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Marine & Ports PCF Pack",
+  "slug": "marine-and-ports-pcf-pack",
+  "industry": "Marine & Ports",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "PortCallCoordinationHub",
+    "slug": null,
+    "subCategory": "Port Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "DisbursementAccountReviewer",
+    "slug": null,
+    "subCategory": "Port Agency",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "TugPilotageDispatchBoard",
+    "slug": null,
+    "subCategory": "Marine Services",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "MarinaSlipReservationManager",
+    "slug": null,
+    "subCategory": "Marinas",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "VesselPlannedMaintenanceManager",
+    "slug": null,
+    "subCategory": "Ship Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "CrewCertificateRotationPlanner",
+    "slug": null,
+    "subCategory": "Ship Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "HarbourDuesInvoicingConsole",
+    "slug": null,
+    "subCategory": "Port Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "BunkerDeliveryNoteTracker",
+    "slug": null,
+    "subCategory": "Ship Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "PortStateControlReadinessManager",
+    "slug": null,
+    "subCategory": "Ship Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "TerminalGateTransactionMonitor",
+    "slug": null,
+    "subCategory": "Terminals",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "ReeferContainerMonitoringDesk",
+    "slug": null,
+    "subCategory": "Terminals",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "LaytimeDemurrageStatementBuilder",
+    "slug": null,
+    "subCategory": "Chartering",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "ShipVettingInspectionTracker",
+    "slug": null,
+    "subCategory": "Tankers",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "IspsFacilitySecurityLog",
+    "slug": null,
+    "subCategory": "Port Security",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "ShipWasteReceptionManager",
+    "slug": null,
+    "subCategory": "Environment",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "DredgingSurveyProgrammeTracker",
+    "slug": null,
+    "subCategory": "Port Infrastructure",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "NavigationAidMaintenanceRegister",
+    "slug": null,
+    "subCategory": "Port Infrastructure",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "PortLeaseConcessionManager",
+    "slug": null,
+    "subCategory": "Port Estate",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "QuayCraneProductivityConsole",
+    "slug": null,
+    "subCategory": "Terminals",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "EmptyContainerRepositioningPlanner",
+    "slug": null,
+    "subCategory": "Container Lines",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "ShipSupplyOrderDesk",
+    "slug": null,
+    "subCategory": "Ship Supply",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "DryDockProjectPlanner",
+    "slug": null,
+    "subCategory": "Ship Repair",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "HullBiofoulingManagementPlanner",
+    "slug": null,
+    "subCategory": "Environment",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "ShorePowerConnectionScheduler",
+    "slug": null,
+    "subCategory": "Environment",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "CruiseTurnaroundOperationsBoard",
+    "slug": null,
+    "subCategory": "Cruise",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "FerrySailingCapacityManager",
+    "slug": null,
+    "subCategory": "Ferries",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "VoyageCharterFixtureManager",
+    "slug": null,
+    "subCategory": "Chartering",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "MarineIncidentNearMissLog",
+    "slug": null,
+    "subCategory": "Marine Safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "StevedoreGangAllocationBoard",
+    "slug": null,
+    "subCategory": "Terminals",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "PortEmissionsInventoryTracker",
+    "slug": null,
+    "subCategory": "Environment",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Water & Wastewater PCF Pack",
+  "slug": "water-and-wastewater-pcf-pack",
+  "industry": "Water & Wastewater",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 29,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "LeadServiceLineInventoryManager",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "NpdesDischargeMonitoringConsole",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "TreatmentPlantOperatorRounds",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "covered"
+   },
+   {
+    "order": 4,
+    "component": "SewerCctvInspectionReviewer",
+    "slug": null,
+    "subCategory": "Asset Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "DistrictMeteredAreaLeakManager",
+    "slug": null,
+    "subCategory": "Water Loss",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "SanitarySewerOverflowIncidentLog",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "IndustrialPretreatmentPermitManager",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "ComplianceSampleSiteScheduler",
+    "slug": null,
+    "subCategory": "Water Quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "FogGreaseTrapInspectionTracker",
+    "slug": null,
+    "subCategory": "Wastewater",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "WaterQualityComplaintDesk",
+    "slug": null,
+    "subCategory": "Customer Service",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "BoilWaterNoticeManager",
+    "slug": null,
+    "subCategory": "Water Quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "CapitalPipeRenewalPrioritiser",
+    "slug": null,
+    "subCategory": "Asset Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "TreatmentChemicalInventoryManager",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "UnidirectionalFlushingPlanner",
+    "slug": null,
+    "subCategory": "Distribution",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "StormwaterBmpInspectionTracker",
+    "slug": null,
+    "subCategory": "Stormwater",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "ReservoirTankInspectionPlanner",
+    "slug": null,
+    "subCategory": "Asset Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "BiosolidsLandApplicationTracker",
+    "slug": null,
+    "subCategory": "Wastewater",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "WaterAllocationRightsLedger",
+    "slug": null,
+    "subCategory": "Resources",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "ConsumerConfidenceReportBuilder",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "DevelopmentCapacityReviewDesk",
+    "slug": null,
+    "subCategory": "Planning",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "InfiltrationInflowStudyTracker",
+    "slug": null,
+    "subCategory": "Wastewater",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "FilterPerformanceLog",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "ValveShutdownIsolationPlanner",
+    "slug": null,
+    "subCategory": "Distribution",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "EmergencyResponseExerciseTracker",
+    "slug": null,
+    "subCategory": "Resilience",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "WellfieldMonitoringConsole",
+    "slug": null,
+    "subCategory": "Resources",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "LiftStationInspectionManager",
+    "slug": null,
+    "subCategory": "Wastewater",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "SewerManholeInspectionRegister",
+    "slug": null,
+    "subCategory": "Asset Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "TradeWasteChargeCalculator",
+    "slug": null,
+    "subCategory": "Billing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "DroughtRestrictionEnforcementDesk",
+    "slug": null,
+    "subCategory": "Customer Service",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "PumpEnergyOptimisationScheduler",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Food & Beverage PCF Pack",
+  "slug": "food-and-beverage-pcf-pack",
+  "industry": "Food & Beverage",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "HaccpCcpMonitoringConsole",
+    "slug": null,
+    "subCategory": "Food safety – HACCP",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "FoodTraceabilityKdeCteRecorder",
+    "slug": null,
+    "subCategory": "Traceability – FSMA 204",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "PathogenEnvironmentalMonitoringProgram",
+    "slug": null,
+    "subCategory": "Food safety – EMP",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "AllergenChangeoverValidationManager",
+    "slug": null,
+    "subCategory": "Food safety – Allergens",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "SanitationMasterScheduleManager",
+    "slug": null,
+    "subCategory": "Hygiene",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "ForeignBodyDetectionVerificationLog",
+    "slug": null,
+    "subCategory": "Food safety – Foreign body",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "MockRecallExerciseManager",
+    "slug": null,
+    "subCategory": "Recall readiness",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "IngredientSupplierRiskApprovalHub",
+    "slug": null,
+    "subCategory": "Supplier assurance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "FoodFraudVulnerabilityAssessment",
+    "slug": null,
+    "subCategory": "Food fraud / VACCP",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "FoodDefensePlanManager",
+    "slug": null,
+    "subCategory": "Food defense / TACCP",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "NutritionLabelPanelBuilder",
+    "slug": null,
+    "subCategory": "Labelling",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "FinishedProductHoldReleaseConsole",
+    "slug": null,
+    "subCategory": "Quality release",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "PackWeightGiveawayMonitor",
+    "slug": null,
+    "subCategory": "Packing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "BrewhouseFermentationTankBoard",
+    "slug": null,
+    "subCategory": "Beverage – Brewing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "WineryCellarOperationsManager",
+    "slug": null,
+    "subCategory": "Beverage – Wine",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "DistilleryCaskInventoryManager",
+    "slug": null,
+    "subCategory": "Beverage – Spirits",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "BondedWarehouseExciseLedger",
+    "slug": null,
+    "subCategory": "Beverage – Excise",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "ConsumerComplaintFoodSafetyDesk",
+    "slug": null,
+    "subCategory": "Complaints",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "PestControlActivityLog",
+    "slug": null,
+    "subCategory": "Prerequisites",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "GlassBrittlePlasticRegister",
+    "slug": null,
+    "subCategory": "Prerequisites",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "ThermalProcessRecordReviewer",
+    "slug": null,
+    "subCategory": "Process control",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "LineStartLabelVerification",
+    "slug": null,
+    "subCategory": "Packing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "RetailerDeductionDisputeManager",
+    "slug": null,
+    "subCategory": "Commercial – CPG",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "DsdRouteSettlementConsole",
+    "slug": null,
+    "subCategory": "Beverage – DSD",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "SensoryPanelEvaluationManager",
+    "slug": null,
+    "subCategory": "Product quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "FoodSafetyCulturePlanTracker",
+    "slug": null,
+    "subCategory": "Culture",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "SpecialtyCertificationMassBalance",
+    "slug": null,
+    "subCategory": "Certification",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "CipCycleVerificationLog",
+    "slug": null,
+    "subCategory": "Hygiene",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "ProductSpecificationSheetBuilder",
+    "slug": null,
+    "subCategory": "Specifications",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "NutrientReformulationTargetTracker",
+    "slug": null,
+    "subCategory": "Product development",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Defence Logistics PCF Pack",
+  "slug": "defence-logistics-pcf-pack",
+  "industry": "Defence Logistics",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "FleetReadinessServiceabilityBoard",
+    "slug": null,
+    "subCategory": "Readiness",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "SustainmentLogstatConsole",
+    "slug": null,
+    "subCategory": "Logistics status",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "SupplyRequisitionPriorityTracker",
+    "slug": null,
+    "subCategory": "Supply",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "HandReceiptAccountabilityManager",
+    "slug": null,
+    "subCategory": "Property accountability",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "UnitDeploymentLoadPlanner",
+    "slug": null,
+    "subCategory": "Deployment",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "ConvoyMovementControlPlanner",
+    "slug": null,
+    "subCategory": "Movement control",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "NsnCodificationRequestTracker",
+    "slug": null,
+    "subCategory": "Codification",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "ControlledExchangeCannibalisationRegister",
+    "slug": null,
+    "subCategory": "Maintenance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "AmmunitionLotSurveillanceManager",
+    "slug": null,
+    "subCategory": "Ammunition",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "TrainingAmmunitionAllocationTracker",
+    "slug": null,
+    "subCategory": "Ammunition",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "SensitiveItemsArmouryIssueLog",
+    "slug": null,
+    "subCategory": "Security",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "BulkFuelStockAccountingConsole",
+    "slug": null,
+    "subCategory": "Fuel",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "FieldFeedingRationPlanner",
+    "slug": null,
+    "subCategory": "Rations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "MaterielDisposalDemilCaseManager",
+    "slug": null,
+    "subCategory": "Disposal",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "ForeignMilitarySalesCaseTracker",
+    "slug": null,
+    "subCategory": "FMS",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "DmsmsObsolescenceCaseManager",
+    "slug": null,
+    "subCategory": "Obsolescence",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "EquipmentModificationEmbodimentTracker",
+    "slug": null,
+    "subCategory": "Configuration",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "PrepositionedStockRotationManager",
+    "slug": null,
+    "subCategory": "War reserve",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "PackUpKitFlyAwayKitManager",
+    "slug": null,
+    "subCategory": "Deployable spares",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "PerformanceBasedLogisticsContractMonitor",
+    "slug": null,
+    "subCategory": "Contractor support",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "LossInvestigationLiabilityManager",
+    "slug": null,
+    "subCategory": "Accountability",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "IntegratedLogisticsSupportPlanTracker",
+    "slug": null,
+    "subCategory": "ILS",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "BattleDamageRepairAssessmentLog",
+    "slug": null,
+    "subCategory": "Maintenance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "MilitaryVehicleDispatchManager",
+    "slug": null,
+    "subCategory": "Transport",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "MedicalMaterielDeploymentSetTracker",
+    "slug": null,
+    "subCategory": "Medical logistics",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "ExpeditionaryCampStoresAccount",
+    "slug": null,
+    "subCategory": "Camp logistics",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "HostNationSupportRequestManager",
+    "slug": null,
+    "subCategory": "Host nation support",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "TechnicalPublicationAmendmentTracker",
+    "slug": null,
+    "subCategory": "Technical data",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "EquipmentLateralTransferManager",
+    "slug": null,
+    "subCategory": "Accountability",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "EquipmentWarrantyRecoveryTracker",
+    "slug": null,
+    "subCategory": "Contractor support",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Public Safety & Emergency Services PCF Pack",
+  "slug": "public-safety-and-emergency-services-pcf-pack",
+  "industry": "Public Safety & Emergency Services",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "FireApparatusReadinessBoard",
+    "slug": null,
+    "subCategory": "Fire – Apparatus & Equipment",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "FireHydrantInspectionFlowTest",
+    "slug": null,
+    "subCategory": "Fire – Water Supply",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "PreIncidentPlanManager",
+    "slug": null,
+    "subCategory": "Fire – Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "FireInspectionOccupancyManager",
+    "slug": null,
+    "subCategory": "Fire Prevention",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "EvidencePropertyRoomManager",
+    "slug": null,
+    "subCategory": "Law Enforcement – Property & Evidence",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "EocResourceRequestTracker",
+    "slug": null,
+    "subCategory": "Emergency Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "ControlledSubstanceLogManager",
+    "slug": null,
+    "subCategory": "EMS – Medications",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "TurnoutGearPpeTracker",
+    "slug": null,
+    "subCategory": "Fire – PPE",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "ScbaAirPackMaintenanceTracker",
+    "slug": null,
+    "subCategory": "Fire – PPE",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "StationCoverageMoveUpBoard",
+    "slug": null,
+    "subCategory": "Fire/EMS – Deployment",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "IncidentAccountabilityBoard",
+    "slug": null,
+    "subCategory": "Incident Command",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "FireInvestigationCaseManager",
+    "slug": null,
+    "subCategory": "Fire Investigation",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "EmsRecertificationCeTracker",
+    "slug": null,
+    "subCategory": "EMS – Workforce",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "UseOfForceReviewManager",
+    "slug": null,
+    "subCategory": "Law Enforcement – Accountability",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "CitizenComplaintInvestigationTracker",
+    "slug": null,
+    "subCategory": "Law Enforcement – Accountability",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "AlarmPermitFalseAlarmManager",
+    "slug": null,
+    "subCategory": "Public Safety – Alarms",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "MutualAidAgreementTracker",
+    "slug": null,
+    "subCategory": "Emergency Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "PublicAlertMessageComposer",
+    "slug": null,
+    "subCategory": "Emergency Communications",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "HazmatFacilityTierTwoRegister",
+    "slug": null,
+    "subCategory": "Hazmat",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "SpecialEventSafetyPlanner",
+    "slug": null,
+    "subCategory": "Event Safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "CommunityRiskReductionProgramTracker",
+    "slug": null,
+    "subCategory": "Community Risk Reduction",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "BodyCameraFootageRequestDesk",
+    "slug": null,
+    "subCategory": "Law Enforcement – Records",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "WarrantServiceTracker",
+    "slug": null,
+    "subCategory": "Law Enforcement – Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "FirefighterExposureLog",
+    "slug": null,
+    "subCategory": "Fire – Health & Safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "DisasterCostRecoveryTracker",
+    "slug": null,
+    "subCategory": "Emergency Management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "VolunteerResponderAvailabilityBoard",
+    "slug": null,
+    "subCategory": "Volunteer Fire/EMS",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "EpcrQualityReviewDesk",
+    "slug": null,
+    "subCategory": "EMS – Quality",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "KnoxBoxKeyAccessRegister",
+    "slug": null,
+    "subCategory": "Fire Prevention",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "TowImpoundVehicleManager",
+    "slug": null,
+    "subCategory": "Law Enforcement – Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "EvacuationZoneStatusManager",
+    "slug": null,
+    "subCategory": "Emergency Management",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Vehicle Leasing & Fleet Management PCF Pack",
+  "slug": "vehicle-leasing-and-fleet-management-pcf-pack",
+  "industry": "Vehicle Leasing & Fleet Management",
+  "status": "complete",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "FleetFineNoticeDesk",
+    "slug": "fleet-fine-notice-desk",
+    "subCategory": "Driver & compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "MaintenanceAuthorisationDesk",
+    "slug": "maintenance-authorisation-desk",
+    "subCategory": "Service, maintenance & repair",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "EndOfContractRechargeDesk",
+    "slug": "end-of-contract-recharge-desk",
+    "subCategory": "End of contract",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "ContractMileageRecalibrationDesk",
+    "slug": "contract-mileage-recalibration-desk",
+    "subCategory": "Contract management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "LeaseQuotationConfigurator",
+    "slug": "lease-quotation-configurator",
+    "subCategory": "Sales",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "CompanyCarDriverOrderPortal",
+    "slug": "company-car-driver-order-portal",
+    "subCategory": "Driver services",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "EarlyTerminationQuoteDesk",
+    "slug": "early-termination-quote-desk",
+    "subCategory": "Contract management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "LeaseRenewalPipelinePlanner",
+    "slug": "lease-renewal-pipeline-planner",
+    "subCategory": "Contract management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "FleetElectrificationPlanner",
+    "slug": "fleet-electrification-planner",
+    "subCategory": "Electric transition",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "HomeChargingReimbursementDesk",
+    "slug": "home-charging-reimbursement-desk",
+    "subCategory": "Electric transition",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "FleetAccidentRepairCaseDesk",
+    "slug": "fleet-accident-repair-case-desk",
+    "subCategory": "Accident management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "ReplacementVehicleDesk",
+    "slug": null,
+    "subCategory": "Driver services",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "VehicleOffRoadDowntimeBoard",
+    "slug": null,
+    "subCategory": "Service, maintenance & repair",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "PoolCarBookingDesk",
+    "slug": null,
+    "subCategory": "Corporate fleet",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "BusinessMileageClaimDesk",
+    "slug": null,
+    "subCategory": "Corporate fleet",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "GreyFleetComplianceRegister",
+    "slug": null,
+    "subCategory": "Corporate fleet",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "DriverLicenceCheckDesk",
+    "slug": null,
+    "subCategory": "Driver & compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "SalarySacrificeSchemeManager",
+    "slug": null,
+    "subCategory": "Sales",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "ResidualValueRiskMonitor",
+    "slug": null,
+    "subCategory": "Portfolio risk",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "FleetPolicyExceptionDesk",
+    "slug": null,
+    "subCategory": "Corporate fleet",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "LeaseInvoiceReconciliationDesk",
+    "slug": null,
+    "subCategory": "Fleet finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "VehicleRegistrationTaxTracker",
+    "slug": null,
+    "subCategory": "Driver & compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "ServiceDueBookingCoordinator",
+    "slug": null,
+    "subCategory": "Service, maintenance & repair",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "RepairNetworkPerformanceManager",
+    "slug": null,
+    "subCategory": "Supplier management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "DriverSafetyCoachingProgramme",
+    "slug": null,
+    "subCategory": "Driver & compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "VanConversionBuildTracker",
+    "slug": null,
+    "subCategory": "Vehicle supply",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "DriverChangeReallocationDesk",
+    "slug": null,
+    "subCategory": "Corporate fleet",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "FleetCostPerKilometreAnalyzer",
+    "slug": null,
+    "subCategory": "Fleet finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "FleetAccountReviewBuilder",
+    "slug": null,
+    "subCategory": "Account management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "LesseeCreditExposureMonitor",
+    "slug": null,
+    "subCategory": "Portfolio risk",
+    "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Dental Practices PCF Pack",
+  "slug": "dental-practices-pcf-pack",
+  "industry": "Dental Practices",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 30,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "DentalTreatmentPlanCaseAcceptance",
+    "slug": null,
+    "subCategory": "Treatment & revenue",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "DentalPreAuthorizationTracker",
+    "slug": null,
+    "subCategory": "Insurance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "DentalLabCaseTracker",
+    "slug": null,
+    "subCategory": "Clinical operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "SterilizationCycleSporeLog",
+    "slug": null,
+    "subCategory": "Infection control",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "HygieneRecareRecallConsole",
+    "slug": null,
+    "subCategory": "Patient retention",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "DentalInsuranceEligibilityDesk",
+    "slug": null,
+    "subCategory": "Insurance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "DentalClaimsAgingDenialManager",
+    "slug": null,
+    "subCategory": "Insurance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "DentalMorningHuddleBoard",
+    "slug": null,
+    "subCategory": "Practice management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "DentalProductionCollectionsTracker",
+    "slug": null,
+    "subCategory": "Practice management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "PeriodontalChartingRecorder",
+    "slug": null,
+    "subCategory": "Clinical",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "OrthodonticTreatmentProgressTracker",
+    "slug": null,
+    "subCategory": "Clinical",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "ImplantCaseJourneyTracker",
+    "slug": null,
+    "subCategory": "Clinical operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "OrthoContractBillingManager",
+    "slug": null,
+    "subCategory": "Revenue",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "DentalRadiographFrequencyTracker",
+    "slug": null,
+    "subCategory": "Clinical compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "DentalWaterlineTestingLog",
+    "slug": null,
+    "subCategory": "Infection control",
+    "status": "pending-sync"
+   },
+   {
+    "order": 16,
+    "component": "DentalSupplyBudgetTracker",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 17,
+    "component": "NewPatientCallConversionTracker",
+    "slug": null,
+    "subCategory": "Growth",
+    "status": "pending-sync"
+   },
+   {
+    "order": 18,
+    "component": "DentalAsapShortNoticeList",
+    "slug": null,
+    "subCategory": "Scheduling",
+    "status": "pending-sync"
+   },
+   {
+    "order": 19,
+    "component": "DentalProviderCredentialingTracker",
+    "slug": null,
+    "subCategory": "Practice management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 20,
+    "component": "DentalFeeScheduleComparator",
+    "slug": null,
+    "subCategory": "Revenue",
+    "status": "pending-sync"
+   },
+   {
+    "order": 21,
+    "component": "HygieneDepartmentPerformanceTracker",
+    "slug": null,
+    "subCategory": "Practice management",
+    "status": "pending-sync"
+   },
+   {
+    "order": 22,
+    "component": "DentalPatientComplaintDesk",
+    "slug": null,
+    "subCategory": "Governance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 23,
+    "component": "NhsUdaContractTracker",
+    "slug": null,
+    "subCategory": "Contracts",
+    "status": "pending-sync"
+   },
+   {
+    "order": 24,
+    "component": "DentalPracticeComplianceCalendar",
+    "slug": null,
+    "subCategory": "Governance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 25,
+    "component": "AmalgamWasteSeparatorLog",
+    "slug": null,
+    "subCategory": "Environmental",
+    "status": "pending-sync"
+   },
+   {
+    "order": 26,
+    "component": "SchoolSealantProgramManager",
+    "slug": null,
+    "subCategory": "Public health dentistry",
+    "status": "pending-sync"
+   },
+   {
+    "order": 27,
+    "component": "DentalAssociateCompensationCalculator",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 28,
+    "component": "DentalEraPaymentPostingConsole",
+    "slug": null,
+    "subCategory": "Insurance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 29,
+    "component": "DentalSchoolClinicRequirementsTracker",
+    "slug": null,
+    "subCategory": "Education",
+    "status": "pending-sync"
+   },
+   {
+    "order": 30,
+    "component": "EndodonticTreatmentRecord",
+    "slug": null,
+    "subCategory": "Clinical",
     "status": "pending-sync"
    }
   ]

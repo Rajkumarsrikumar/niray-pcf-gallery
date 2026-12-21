@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/administrator-performance-report-builder/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "dd7b1649"
+ },
+ {
+  "src": "/screens/administrator-performance-report-builder/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Dashboard",
+  "mobile": false,
+  "v": "fe81da92"
+ },
+ {
+  "src": "/screens/administrator-performance-report-builder/03.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "7c2268df"
+ },
+ {
+  "src": "/screens/administrator-performance-report-builder/04.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Scorecard",
+  "mobile": false,
+  "v": "58d469ae"
+ },
+ {
+  "src": "/screens/administrator-performance-report-builder/05.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Portal reader",
+  "mobile": false,
+  "v": "b4cc6c91"
+ },
+ {
+  "src": "/screens/administrator-performance-report-builder/06.webp",
+  "w": 477,
+  "h": 960,
+  "caption": "Actions",
+  "mobile": true,
+  "v": "4e6fbf56"
+ }
+]

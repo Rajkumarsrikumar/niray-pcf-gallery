@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/rent-ready-shop-board/01.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Work",
+  "mobile": false,
+  "v": "9df34fae"
+ },
+ {
+  "src": "/screens/rent-ready-shop-board/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "2112b634"
+ },
+ {
+  "src": "/screens/rent-ready-shop-board/03.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Portal mechanic",
+  "mobile": false,
+  "v": "4806c15b"
+ },
+ {
+  "src": "/screens/rent-ready-shop-board/04.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Shop board",
+  "mobile": false,
+  "v": "2fa8341a"
+ },
+ {
+  "src": "/screens/rent-ready-shop-board/05.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Checklist",
+  "mobile": false,
+  "v": "81b507e2"
+ },
+ {
+  "src": "/screens/rent-ready-shop-board/06.webp",
+  "w": 477,
+  "h": 960,
+  "caption": "Portal mechanic refused",
+  "mobile": true,
+  "v": "ccc3c6cb"
+ }
+]

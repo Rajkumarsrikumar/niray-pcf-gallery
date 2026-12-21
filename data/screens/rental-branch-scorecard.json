@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/rental-branch-scorecard/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "RentalBranchScorecard hero",
+  "mobile": false,
+  "v": "a3d79185"
+ },
+ {
+  "src": "/screens/rental-branch-scorecard/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "RentalBranchScorecard",
+  "mobile": false,
+  "v": "d7594eb5"
+ }
+]

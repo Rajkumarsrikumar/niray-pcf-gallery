@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/lease-renewal-pipeline-planner/01.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "LeaseRenewalPipelinePlanner hero",
+  "mobile": false,
+  "v": "94433327"
+ },
+ {
+  "src": "/screens/lease-renewal-pipeline-planner/02.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "LeaseRenewalPipelinePlanner",
+  "mobile": false,
+  "v": "dbadf5c7"
+ }
+]

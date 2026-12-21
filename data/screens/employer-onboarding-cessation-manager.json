@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/employer-onboarding-cessation-manager/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "b5415c01"
+ },
+ {
+  "src": "/screens/employer-onboarding-cessation-manager/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Dashboard",
+  "mobile": false,
+  "v": "a687f59b"
+ },
+ {
+  "src": "/screens/employer-onboarding-cessation-manager/03.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "5c80a26a"
+ },
+ {
+  "src": "/screens/employer-onboarding-cessation-manager/04.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Joining",
+  "mobile": false,
+  "v": "7e92d189"
+ },
+ {
+  "src": "/screens/employer-onboarding-cessation-manager/05.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Portal employer",
+  "mobile": false,
+  "v": "284da465"
+ },
+ {
+  "src": "/screens/employer-onboarding-cessation-manager/06.webp",
+  "w": 477,
+  "h": 960,
+  "caption": "Security",
+  "mobile": true,
+  "v": "02c01de6"
+ }
+]

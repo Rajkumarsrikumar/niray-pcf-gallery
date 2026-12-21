@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/theft-loss-recovery-register/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "TheftLossRecoveryRegister hero",
+  "mobile": false,
+  "v": "1b244315"
+ },
+ {
+  "src": "/screens/theft-loss-recovery-register/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "TheftLossRecoveryRegister",
+  "mobile": false,
+  "v": "26d5f3bb"
+ }
+]

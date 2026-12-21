@@ -104,6 +104,8 @@ def watermark(img):
 def process(tgz):
     with tarfile.open(tgz) as tf:
         shots = [m for m in tf.getmembers() if m.isfile() and "/docs/screenshots/" in m.name and m.name.lower().endswith(".png") and not SKIP.search(os.path.basename(m.name))]
+        if not shots:  # listing-only package (sync-library.py): use the website/ hero and phone shots
+            shots = [m for m in tf.getmembers() if m.isfile() and "/website/" in m.name and m.name.lower().endswith(".png")]
         if not shots:
             print("no screenshots in", tgz); return None
         comp = re.sub(r"^\./", "", shots[0].name).split("/")[0].split("_")[0]
