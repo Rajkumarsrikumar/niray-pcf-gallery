@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/laytime-demurrage-statement-builder/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Claims time bar risk",
+  "mobile": false,
+  "v": "3be5c4c6"
+ },
+ {
+  "src": "/screens/laytime-demurrage-statement-builder/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Pipeline",
+  "mobile": true,
+  "v": "34d0f225"
+ },
+ {
+  "src": "/screens/laytime-demurrage-statement-builder/03.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Statement",
+  "mobile": true,
+  "v": "a27b1efd"
+ },
+ {
+  "src": "/screens/laytime-demurrage-statement-builder/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Laytime statement",
+  "mobile": false,
+  "v": "4d9c1532"
+ },
+ {
+  "src": "/screens/laytime-demurrage-statement-builder/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Sof add exception",
+  "mobile": false,
+  "v": "2a167dbc"
+ },
+ {
+  "src": "/screens/laytime-demurrage-statement-builder/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Submit blocked time bar",
+  "mobile": false,
+  "v": "581fa57c"
+ }
+]

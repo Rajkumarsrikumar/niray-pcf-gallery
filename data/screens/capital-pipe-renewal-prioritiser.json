@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/capital-pipe-renewal-prioritiser/01.webp",
+  "w": 1326,
+  "h": 820,
+  "caption": "Register by risk",
+  "mobile": false,
+  "v": "6b4c87b1"
+ },
+ {
+  "src": "/screens/capital-pipe-renewal-prioritiser/02.webp",
+  "w": 375,
+  "h": 792,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "b8d36a11"
+ },
+ {
+  "src": "/screens/capital-pipe-renewal-prioritiser/03.webp",
+  "w": 1326,
+  "h": 820,
+  "caption": "Register grouped by band",
+  "mobile": false,
+  "v": "5e6d75d7"
+ },
+ {
+  "src": "/screens/capital-pipe-renewal-prioritiser/04.webp",
+  "w": 1326,
+  "h": 820,
+  "caption": "Search kingsbury",
+  "mobile": false,
+  "v": "c8caf62a"
+ },
+ {
+  "src": "/screens/capital-pipe-renewal-prioritiser/05.webp",
+  "w": 1326,
+  "h": 820,
+  "caption": "Scoring explained",
+  "mobile": false,
+  "v": "721fa736"
+ },
+ {
+  "src": "/screens/capital-pipe-renewal-prioritiser/06.webp",
+  "w": 1326,
+  "h": 820,
+  "caption": "Programme",
+  "mobile": false,
+  "v": "a348f84f"
+ }
+]

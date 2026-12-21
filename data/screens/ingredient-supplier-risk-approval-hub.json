@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/ingredient-supplier-risk-approval-hub/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "IngredientSupplierRiskApprovalHub hero",
+  "mobile": false,
+  "v": "8aa9ba83"
+ },
+ {
+  "src": "/screens/ingredient-supplier-risk-approval-hub/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "IngredientSupplierRiskApprovalHub",
+  "mobile": true,
+  "v": "9f69f708"
+ }
+]

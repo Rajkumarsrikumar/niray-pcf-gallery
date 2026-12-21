@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/port-state-control-readiness-manager/01.webp",
+  "w": 939,
+  "h": 860,
+  "caption": "Self check coral meridian",
+  "mobile": false,
+  "v": "77d2d082"
+ },
+ {
+  "src": "/screens/port-state-control-readiness-manager/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Checks",
+  "mobile": true,
+  "v": "1f10572d"
+ },
+ {
+  "src": "/screens/port-state-control-readiness-manager/03.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "6cd52bfb"
+ },
+ {
+  "src": "/screens/port-state-control-readiness-manager/04.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Fleet",
+  "mobile": true,
+  "v": "ad0c4dde"
+ },
+ {
+  "src": "/screens/port-state-control-readiness-manager/05.webp",
+  "w": 939,
+  "h": 860,
+  "caption": "Close blocked root cause",
+  "mobile": false,
+  "v": "8ab8affc"
+ },
+ {
+  "src": "/screens/port-state-control-readiness-manager/06.webp",
+  "w": 939,
+  "h": 860,
+  "caption": "Inspection release blocked",
+  "mobile": false,
+  "v": "3ac2e281"
+ }
+]

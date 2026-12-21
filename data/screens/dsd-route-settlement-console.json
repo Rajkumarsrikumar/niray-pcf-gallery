@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/dsd-route-settlement-console/01.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "dc3f914d"
+ },
+ {
+  "src": "/screens/dsd-route-settlement-console/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "a2021cda"
+ },
+ {
+  "src": "/screens/dsd-route-settlement-console/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "List",
+  "mobile": true,
+  "v": "61406961"
+ },
+ {
+  "src": "/screens/dsd-route-settlement-console/04.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Settlements list",
+  "mobile": false,
+  "v": "a50e378b"
+ },
+ {
+  "src": "/screens/dsd-route-settlement-console/05.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "List grouped by depot",
+  "mobile": false,
+  "v": "424efabb"
+ },
+ {
+  "src": "/screens/dsd-route-settlement-console/06.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Checkout board",
+  "mobile": false,
+  "v": "41b8001c"
+ }
+]

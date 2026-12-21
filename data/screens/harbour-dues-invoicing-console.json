@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/harbour-dues-invoicing-console/01.webp",
+  "w": 991,
+  "h": 880,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "bd12e2a2"
+ },
+ {
+  "src": "/screens/harbour-dues-invoicing-console/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Invoices",
+  "mobile": true,
+  "v": "c068402f"
+ },
+ {
+  "src": "/screens/harbour-dues-invoicing-console/03.webp",
+  "w": 991,
+  "h": 880,
+  "caption": "Invoices open",
+  "mobile": false,
+  "v": "20ee8dff"
+ },
+ {
+  "src": "/screens/harbour-dues-invoicing-console/04.webp",
+  "w": 991,
+  "h": 880,
+  "caption": "Detail draft charge lines",
+  "mobile": false,
+  "v": "d2ae814d"
+ },
+ {
+  "src": "/screens/harbour-dues-invoicing-console/05.webp",
+  "w": 991,
+  "h": 880,
+  "caption": "Issue blocked no atd",
+  "mobile": false,
+  "v": "d142c88c"
+ },
+ {
+  "src": "/screens/harbour-dues-invoicing-console/06.webp",
+  "w": 991,
+  "h": 880,
+  "caption": "Raise dispute",
+  "mobile": false,
+  "v": "7c874315"
+ }
+]

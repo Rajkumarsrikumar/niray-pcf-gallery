@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/port-lease-concession-manager/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Register list",
+  "mobile": false,
+  "v": "65affe73"
+ },
+ {
+  "src": "/screens/port-lease-concession-manager/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Dates",
+  "mobile": true,
+  "v": "2f25ef22"
+ },
+ {
+  "src": "/screens/port-lease-concession-manager/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Renewed detail",
+  "mobile": false,
+  "v": "ad0dafc8"
+ },
+ {
+  "src": "/screens/port-lease-concession-manager/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Edit form",
+  "mobile": false,
+  "v": "734eb1f8"
+ },
+ {
+  "src": "/screens/port-lease-concession-manager/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Csv before mapping",
+  "mobile": false,
+  "v": "ead1dd66"
+ },
+ {
+  "src": "/screens/port-lease-concession-manager/06.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Csv data dashboard",
+  "mobile": false,
+  "v": "e74931bf"
+ }
+]

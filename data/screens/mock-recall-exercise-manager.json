@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/mock-recall-exercise-manager/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "MockRecallExerciseManager hero",
+  "mobile": false,
+  "v": "0907c4b8"
+ },
+ {
+  "src": "/screens/mock-recall-exercise-manager/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "MockRecallExerciseManager",
+  "mobile": true,
+  "v": "3c9b3f67"
+ }
+]
