@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/cash-advance-items-reconciler/01.webp",
+  "w": 750,
+  "h": 1480,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "8d6f1732"
+ },
+ {
+  "src": "/screens/cash-advance-items-reconciler/02.webp",
+  "w": 1400,
+  "h": 778,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "5d18d37a"
+ },
+ {
+  "src": "/screens/cash-advance-items-reconciler/03.webp",
+  "w": 1400,
+  "h": 778,
+  "caption": "Invoice matched variance",
+  "mobile": false,
+  "v": "b1240e12"
+ },
+ {
+  "src": "/screens/cash-advance-items-reconciler/04.webp",
+  "w": 1400,
+  "h": 778,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "a74a235d"
+ }
+]

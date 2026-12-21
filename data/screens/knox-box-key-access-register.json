@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/knox-box-key-access-register/01.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Dashboard demo",
+  "mobile": false,
+  "v": "2fd3a66c"
+ },
+ {
+  "src": "/screens/knox-box-key-access-register/02.webp",
+  "w": 373,
+  "h": 720,
+  "caption": "Register cards",
+  "mobile": true,
+  "v": "d32e6d63"
+ },
+ {
+  "src": "/screens/knox-box-key-access-register/03.webp",
+  "w": 373,
+  "h": 720,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "f0911ffc"
+ },
+ {
+  "src": "/screens/knox-box-key-access-register/04.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Register list",
+  "mobile": false,
+  "v": "49b6f176"
+ },
+ {
+  "src": "/screens/knox-box-key-access-register/05.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Register search",
+  "mobile": false,
+  "v": "ad9ca851"
+ },
+ {
+  "src": "/screens/knox-box-key-access-register/06.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Key change validation",
+  "mobile": false,
+  "v": "5b87ba60"
+ }
+]

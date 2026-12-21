@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/biosafety-registration-tracker/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "BiosafetyRegistrationTracker hero",
+  "mobile": false,
+  "v": "f10f3045"
+ },
+ {
+  "src": "/screens/biosafety-registration-tracker/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "BiosafetyRegistrationTracker",
+  "mobile": true,
+  "v": "7e73bd70"
+ }
+]

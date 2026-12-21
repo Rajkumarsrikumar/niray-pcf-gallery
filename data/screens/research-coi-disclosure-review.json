@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/research-coi-disclosure-review/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "ResearchCoiDisclosureReview hero",
+  "mobile": false,
+  "v": "0d5ee9d8"
+ },
+ {
+  "src": "/screens/research-coi-disclosure-review/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "ResearchCoiDisclosureReview",
+  "mobile": true,
+  "v": "2b1a2669"
+ }
+]

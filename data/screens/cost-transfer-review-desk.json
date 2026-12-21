@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/cost-transfer-review-desk/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "07be33ce"
+ },
+ {
+  "src": "/screens/cost-transfer-review-desk/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "e224017e"
+ },
+ {
+  "src": "/screens/cost-transfer-review-desk/03.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "4aba1471"
+ },
+ {
+  "src": "/screens/cost-transfer-review-desk/04.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Form",
+  "mobile": true,
+  "v": "7985e0d4"
+ },
+ {
+  "src": "/screens/cost-transfer-review-desk/05.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Queue late filter",
+  "mobile": false,
+  "v": "7416572c"
+ },
+ {
+  "src": "/screens/cost-transfer-review-desk/06.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Queue bulk select",
+  "mobile": false,
+  "v": "a85774d6"
+ }
+]

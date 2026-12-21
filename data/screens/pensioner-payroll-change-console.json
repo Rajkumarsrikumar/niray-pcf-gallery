@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/pensioner-payroll-change-console/01.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "PensionerPayrollChangeConsole hero",
+  "mobile": false,
+  "v": "7fedc925"
+ },
+ {
+  "src": "/screens/pensioner-payroll-change-console/02.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "PensionerPayrollChangeConsole",
+  "mobile": false,
+  "v": "014534a0"
+ }
+]

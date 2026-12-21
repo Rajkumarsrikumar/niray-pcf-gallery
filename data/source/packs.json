@@ -4873,210 +4873,210 @@
    {
     "order": 1,
     "component": "SponsoredProposalRoutingConsole",
-    "slug": null,
+    "slug": "sponsored-proposal-routing-console",
     "subCategory": "Pre-award",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "AwardSetupModificationManager",
-    "slug": null,
+    "slug": "award-setup-modification-manager",
     "subCategory": "Post-award",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "EffortCertificationConsole",
-    "slug": null,
+    "slug": "effort-certification-console",
     "subCategory": "Post-award compliance",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "SubrecipientMonitoringManager",
-    "slug": null,
+    "slug": "subrecipient-monitoring-manager",
     "subCategory": "Post-award",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "HumanSubjectsProtocolTracker",
-    "slug": null,
+    "slug": "human-subjects-protocol-tracker",
     "subCategory": "Research compliance",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "AnimalProtocolCensusManager",
-    "slug": null,
+    "slug": "animal-protocol-census-manager",
     "subCategory": "Research compliance",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "CoreFacilityServiceBilling",
-    "slug": null,
+    "slug": "core-facility-service-billing",
     "subCategory": "Research operations",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "LabChemicalInventoryManager",
-    "slug": null,
+    "slug": "lab-chemical-inventory-manager",
     "subCategory": "Lab safety",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "ResearchCoiDisclosureReview",
-    "slug": null,
+    "slug": "research-coi-disclosure-review",
     "subCategory": "Research compliance",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "ResearchSecurityExportReview",
-    "slug": null,
+    "slug": "research-security-export-review",
     "subCategory": "Research compliance",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "LabSafetyFindingsCloseout",
-    "slug": null,
+    "slug": "lab-safety-findings-closeout",
     "subCategory": "Lab safety",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "BiosafetyRegistrationTracker",
-    "slug": null,
+    "slug": "biosafety-registration-tracker",
     "subCategory": "Research compliance",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "ResearchEquipmentAssetRegister",
-    "slug": null,
+    "slug": "research-equipment-asset-register",
     "subCategory": "Post-award",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "DoctoralMilestoneTracker",
-    "slug": null,
+    "slug": "doctoral-milestone-tracker",
     "subCategory": "Graduate research",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "GraduateAssistantshipAppointments",
-    "slug": null,
+    "slug": "graduate-assistantship-appointments",
     "subCategory": "Graduate research",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "LimitedSubmissionCompetitionManager",
-    "slug": null,
+    "slug": "limited-submission-competition-manager",
     "subCategory": "Pre-award",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "DataManagementPlanTracker",
-    "slug": null,
+    "slug": "data-management-plan-tracker",
     "subCategory": "Research compliance",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "SponsorReportingDeadlineMonitor",
-    "slug": null,
+    "slug": "sponsor-reporting-deadline-monitor",
     "subCategory": "Post-award",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "CostTransferReviewDesk",
-    "slug": null,
+    "slug": "cost-transfer-review-desk",
     "subCategory": "Post-award compliance",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "AwardCloseoutManager",
-    "slug": null,
+    "slug": "award-closeout-manager",
     "subCategory": "Post-award",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "ResearchAgreementNegotiationDesk",
-    "slug": null,
+    "slug": "research-agreement-negotiation-desk",
     "subCategory": "Contracts",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "CostShareCommitmentTracker",
-    "slug": null,
+    "slug": "cost-share-commitment-tracker",
     "subCategory": "Post-award",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "ResearchParticipantPaymentManager",
-    "slug": null,
+    "slug": "research-participant-payment-manager",
     "subCategory": "Research operations",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "ResearchSpaceAllocationSurvey",
-    "slug": null,
+    "slug": "research-space-allocation-survey",
     "subCategory": "Research operations",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "RadiationSafetyPermitTracker",
-    "slug": null,
+    "slug": "radiation-safety-permit-tracker",
     "subCategory": "Lab safety",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "ResearchTrainingComplianceMatrix",
-    "slug": null,
+    "slug": "research-training-compliance-matrix",
     "subCategory": "Research compliance",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "ResearchIntegrityCaseTracker",
-    "slug": null,
+    "slug": "research-integrity-case-tracker",
     "subCategory": "Research compliance",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "VisitingResearcherOnboarding",
-    "slug": null,
+    "slug": "visiting-researcher-onboarding",
     "subCategory": "Research operations",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "PublicAccessComplianceTracker",
-    "slug": null,
+    "slug": "public-access-compliance-tracker",
     "subCategory": "Research outputs",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "BiospecimenFreezerInventory",
-    "slug": null,
+    "slug": "biospecimen-freezer-inventory",
     "subCategory": "Research operations",
     "status": "pending-sync"
    }
@@ -7153,21 +7153,21 @@
    {
     "order": 11,
     "component": "IncidentAccountabilityBoard",
-    "slug": null,
+    "slug": "incident-accountability-board",
     "subCategory": "Incident Command",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "FireInvestigationCaseManager",
-    "slug": null,
+    "slug": "fire-investigation-case-manager",
     "subCategory": "Fire Investigation",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "EmsRecertificationCeTracker",
-    "slug": null,
+    "slug": "ems-recertification-ce-tracker",
     "subCategory": "EMS – Workforce",
     "status": "pending-sync"
    },
@@ -7223,70 +7223,70 @@
    {
     "order": 21,
     "component": "CommunityRiskReductionProgramTracker",
-    "slug": null,
+    "slug": "community-risk-reduction-program-tracker",
     "subCategory": "Community Risk Reduction",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "BodyCameraFootageRequestDesk",
-    "slug": null,
+    "slug": "body-worn-camera-footage-request-desk",
     "subCategory": "Law Enforcement – Records",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "WarrantServiceTracker",
-    "slug": null,
+    "slug": "warrant-service-tracker",
     "subCategory": "Law Enforcement – Operations",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "FirefighterExposureLog",
-    "slug": null,
+    "slug": "firefighter-exposure-log",
     "subCategory": "Fire – Health & Safety",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "DisasterCostRecoveryTracker",
-    "slug": null,
+    "slug": "disaster-cost-recovery-tracker",
     "subCategory": "Emergency Management",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "VolunteerResponderAvailabilityBoard",
-    "slug": null,
+    "slug": "volunteer-responder-availability-board",
     "subCategory": "Volunteer Fire/EMS",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "EpcrQualityReviewDesk",
-    "slug": null,
+    "slug": "epcr-quality-review-desk",
     "subCategory": "EMS – Quality",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "KnoxBoxKeyAccessRegister",
-    "slug": null,
+    "slug": "knox-box-key-access-register",
     "subCategory": "Fire Prevention",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "TowImpoundVehicleManager",
-    "slug": null,
+    "slug": "tow-impound-vehicle-manager",
     "subCategory": "Law Enforcement – Operations",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "EvacuationZoneStatusManager",
-    "slug": null,
+    "slug": "evacuation-zone-status-manager",
     "subCategory": "Emergency Management",
     "status": "pending-sync"
    }

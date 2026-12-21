@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/cemetery-grounds-work-order-manager/01.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "5d459b12"
+ },
+ {
+  "src": "/screens/cemetery-grounds-work-order-manager/02.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Dashboard crew load hover",
+  "mobile": false,
+  "v": "b02af6de"
+ },
+ {
+  "src": "/screens/cemetery-grounds-work-order-manager/03.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Search",
+  "mobile": false,
+  "v": "31cf96c0"
+ },
+ {
+  "src": "/screens/cemetery-grounds-work-order-manager/04.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Bulk selection",
+  "mobile": false,
+  "v": "88344970"
+ },
+ {
+  "src": "/screens/cemetery-grounds-work-order-manager/05.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Crew schedule",
+  "mobile": false,
+  "v": "bf783eab"
+ },
+ {
+  "src": "/screens/cemetery-grounds-work-order-manager/06.webp",
+  "w": 360,
+  "h": 760,
+  "caption": "Schedule",
+  "mobile": true,
+  "v": "d6854fe4"
+ }
+]

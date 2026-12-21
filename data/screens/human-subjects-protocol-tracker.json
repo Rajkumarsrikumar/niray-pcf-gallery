@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/human-subjects-protocol-tracker/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "HumanSubjectsProtocolTracker hero",
+  "mobile": false,
+  "v": "049c9ee0"
+ },
+ {
+  "src": "/screens/human-subjects-protocol-tracker/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "HumanSubjectsProtocolTracker",
+  "mobile": true,
+  "v": "104216ae"
+ }
+]

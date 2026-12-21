@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/research-security-export-review/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "ResearchSecurityExportReview hero",
+  "mobile": false,
+  "v": "8f2b7e9e"
+ },
+ {
+  "src": "/screens/research-security-export-review/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "ResearchSecurityExportReview",
+  "mobile": true,
+  "v": "d0678e66"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/research-participant-payment-manager/01.webp",
+  "w": 1340,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "b187efc5"
+ },
+ {
+  "src": "/screens/research-participant-payment-manager/02.webp",
+  "w": 359,
+  "h": 720,
+  "caption": "Reconcile",
+  "mobile": true,
+  "v": "d9a66c61"
+ },
+ {
+  "src": "/screens/research-participant-payment-manager/03.webp",
+  "w": 1340,
+  "h": 820,
+  "caption": "Payments list",
+  "mobile": false,
+  "v": "5be72941"
+ },
+ {
+  "src": "/screens/research-participant-payment-manager/04.webp",
+  "w": 1340,
+  "h": 820,
+  "caption": "Grouped by participant",
+  "mobile": false,
+  "v": "63edab48"
+ },
+ {
+  "src": "/screens/research-participant-payment-manager/05.webp",
+  "w": 1340,
+  "h": 820,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "8ae7b479"
+ },
+ {
+  "src": "/screens/research-participant-payment-manager/06.webp",
+  "w": 1340,
+  "h": 820,
+  "caption": "Filtered cash",
+  "mobile": false,
+  "v": "7e445be7"
+ }
+]
