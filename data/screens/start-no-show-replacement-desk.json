@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/start-no-show-replacement-desk/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Start day",
+  "mobile": false,
+  "v": "53524b68"
+ },
+ {
+  "src": "/screens/start-no-show-replacement-desk/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Start day",
+  "mobile": true,
+  "v": "9e229d9b"
+ },
+ {
+  "src": "/screens/start-no-show-replacement-desk/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "No show kind refused",
+  "mobile": false,
+  "v": "ab1784da"
+ },
+ {
+  "src": "/screens/start-no-show-replacement-desk/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Do not book again",
+  "mobile": false,
+  "v": "9ff74628"
+ },
+ {
+  "src": "/screens/start-no-show-replacement-desk/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Replacement on site",
+  "mobile": false,
+  "v": "583c55a8"
+ },
+ {
+  "src": "/screens/start-no-show-replacement-desk/06.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Causes",
+  "mobile": false,
+  "v": "61afb01d"
+ }
+]

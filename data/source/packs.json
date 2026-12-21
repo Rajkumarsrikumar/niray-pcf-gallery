@@ -7740,7 +7740,7 @@
   "industry": "Recruitment & Staffing",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 14,
+  "componentsBuilt": 18,
   "price": null,
   "components": [
    {
@@ -7844,28 +7844,28 @@
    {
     "order": 15,
     "component": "CandidateJobMatchMatrix",
-    "slug": null,
+    "slug": "candidate-job-match-matrix",
     "subCategory": "Front office",
     "status": "reserved"
    },
    {
     "order": 16,
     "component": "ClientTermsOfBusinessManager",
-    "slug": null,
+    "slug": "client-terms-of-business-manager",
     "subCategory": "Front office",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "PermPlacementFeeTracker",
-    "slug": null,
+    "slug": "perm-placement-fee-tracker",
     "subCategory": "Back office",
     "status": "planned"
    },
    {
     "order": 18,
     "component": "StartNoShowReplacementDesk",
-    "slug": null,
+    "slug": "start-no-show-replacement-desk",
     "subCategory": "Middle office",
     "status": "planned"
    },

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/perm-placement-fee-tracker/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Invoice number used",
+  "mobile": false,
+  "v": "8ac0fc44"
+ },
+ {
+  "src": "/screens/perm-placement-fee-tracker/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Collections by client",
+  "mobile": false,
+  "v": "ab7a629e"
+ },
+ {
+  "src": "/screens/perm-placement-fee-tracker/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Collections by invoice",
+  "mobile": false,
+  "v": "de217acf"
+ },
+ {
+  "src": "/screens/perm-placement-fee-tracker/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Fall offs",
+  "mobile": false,
+  "v": "4a235a54"
+ },
+ {
+  "src": "/screens/perm-placement-fee-tracker/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Form validation",
+  "mobile": false,
+  "v": "7f9d8e21"
+ },
+ {
+  "src": "/screens/perm-placement-fee-tracker/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Fall offs",
+  "mobile": true,
+  "v": "54dd7d92"
+ }
+]
