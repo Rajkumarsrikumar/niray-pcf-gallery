@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/worker-start-clearance-desk/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "05ce1202"
+ },
+ {
+  "src": "/screens/worker-start-clearance-desk/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Dashboard real data",
+  "mobile": false,
+  "v": "06972ebd"
+ },
+ {
+  "src": "/screens/worker-start-clearance-desk/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Gate matrix",
+  "mobile": false,
+  "v": "c57cf3e8"
+ },
+ {
+  "src": "/screens/worker-start-clearance-desk/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Gate popover",
+  "mobile": false,
+  "v": "e203c09b"
+ },
+ {
+  "src": "/screens/worker-start-clearance-desk/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "List search",
+  "mobile": false,
+  "v": "0ddd7a92"
+ },
+ {
+  "src": "/screens/worker-start-clearance-desk/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "List",
+  "mobile": true,
+  "v": "cf10c02d"
+ }
+]

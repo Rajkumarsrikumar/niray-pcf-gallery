@@ -7517,7 +7517,7 @@
   "packName": "Niray Dental Practices PCF Pack",
   "slug": "dental-practices-pcf-pack",
   "industry": "Dental Practices",
-  "status": "in progress",
+  "status": "complete",
   "componentsPlanned": 30,
   "componentsBuilt": 30,
   "price": null,
@@ -7731,6 +7731,227 @@
     "slug": "endodontic-treatment-record",
     "subCategory": "Clinical",
     "status": "pending-sync"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Recruitment & Staffing PCF Pack",
+  "slug": "recruitment-and-staffing-pcf-pack",
+  "industry": "Recruitment & Staffing",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 14,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "JobOrderIntakeDesk",
+    "slug": "job-order-intake-desk",
+    "subCategory": "Front office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "CandidateSubmittalPipeline",
+    "slug": "candidate-submittal-pipeline",
+    "subCategory": "Front office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "InterviewLoopCoordinator",
+    "slug": "interview-loop-coordinator",
+    "subCategory": "Front office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "TempTimesheetApprovalHub",
+    "slug": "temp-timesheet-approval-hub",
+    "subCategory": "Middle office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "PayBillRateCardManager",
+    "slug": "pay-bill-rate-card-manager",
+    "subCategory": "Back office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "WorkerStartClearanceDesk",
+    "slug": "worker-start-clearance-desk",
+    "subCategory": "Middle office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 7,
+    "component": "OpenShiftFillBoard",
+    "slug": "open-shift-fill-board",
+    "subCategory": "Middle office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 8,
+    "component": "RecruiterCommissionCalculator",
+    "slug": "recruiter-commission-calculator",
+    "subCategory": "Back office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 9,
+    "component": "OfferNegotiationTracker",
+    "slug": "offer-negotiation-tracker",
+    "subCategory": "Front office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 10,
+    "component": "ReferenceCheckManager",
+    "slug": "reference-check-manager",
+    "subCategory": "Middle office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 11,
+    "component": "BackgroundScreeningOrderTracker",
+    "slug": "background-screening-order-tracker",
+    "subCategory": "Middle office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 12,
+    "component": "ContractorExtensionDesk",
+    "slug": "contractor-extension-desk",
+    "subCategory": "Back office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 13,
+    "component": "VmsRequisitionResponseDesk",
+    "slug": "vms-requisition-response-desk",
+    "subCategory": "Front office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 14,
+    "component": "RedeploymentTalentPool",
+    "slug": "redeployment-talent-pool",
+    "subCategory": "Front office",
+    "status": "pending-sync"
+   },
+   {
+    "order": 15,
+    "component": "CandidateJobMatchMatrix",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "reserved"
+   },
+   {
+    "order": 16,
+    "component": "ClientTermsOfBusinessManager",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "PermPlacementFeeTracker",
+    "slug": null,
+    "subCategory": "Back office",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "StartNoShowReplacementDesk",
+    "slug": null,
+    "subCategory": "Middle office",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "RecruiterDeskActivityBoard",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "ExecutiveSearchLonglistBuilder",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "GraduateProgrammeHiringManager",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "AssessmentCentreScoringBoard",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "ContractorStatusDeterminationDesk",
+    "slug": null,
+    "subCategory": "Back office",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "SiteInductionPpeIssueTracker",
+    "slug": null,
+    "subCategory": "Middle office",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "CandidateConsentRetentionManager",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "HeadcountRequisitionApprovalDesk",
+    "slug": null,
+    "subCategory": "Corporate TA",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "JobAdvertMultipostPlanner",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "ApplicantKnockoutScreeningDesk",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "StaffingSupplierScorecard",
+    "slug": null,
+    "subCategory": "MSP",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "CandidateApplicationStatusPortal",
+    "slug": null,
+    "subCategory": "Candidate experience",
+    "status": "planned"
    }
   ]
  }

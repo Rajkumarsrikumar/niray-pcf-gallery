@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/redeployment-talent-pool/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Ending",
+  "mobile": false,
+  "v": "0d05f01a"
+ },
+ {
+  "src": "/screens/redeployment-talent-pool/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Ending",
+  "mobile": true,
+  "v": "3a9a53fc"
+ },
+ {
+  "src": "/screens/redeployment-talent-pool/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Offer lower pay",
+  "mobile": false,
+  "v": "8ff374e3"
+ },
+ {
+  "src": "/screens/redeployment-talent-pool/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Confirm start",
+  "mobile": false,
+  "v": "ee8136a9"
+ },
+ {
+  "src": "/screens/redeployment-talent-pool/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Bench",
+  "mobile": false,
+  "v": "78059f1b"
+ },
+ {
+  "src": "/screens/redeployment-talent-pool/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Record call",
+  "mobile": false,
+  "v": "a86ba6f0"
+ }
+]
