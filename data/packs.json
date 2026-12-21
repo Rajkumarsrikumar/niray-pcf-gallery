@@ -4579,6 +4579,22 @@
    {
     "slug": "redeployment-talent-pool",
     "subCategory": "Front office"
+   },
+   {
+    "slug": "candidate-job-match-matrix",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "client-terms-of-business-manager",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "perm-placement-fee-tracker",
+    "subCategory": "Back office"
+   },
+   {
+    "slug": "start-no-show-replacement-desk",
+    "subCategory": "Middle office"
    }
   ],
   "price": null

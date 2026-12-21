@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/client-terms-of-business-manager/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Signature",
+  "mobile": false,
+  "v": "bca2cd44"
+ },
+ {
+  "src": "/screens/client-terms-of-business-manager/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Signed and replaced",
+  "mobile": false,
+  "v": "879033b5"
+ },
+ {
+  "src": "/screens/client-terms-of-business-manager/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Form validation",
+  "mobile": false,
+  "v": "8aa9dd2c"
+ },
+ {
+  "src": "/screens/client-terms-of-business-manager/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Compare refunds",
+  "mobile": false,
+  "v": "5c39f4be"
+ },
+ {
+  "src": "/screens/client-terms-of-business-manager/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Calculator older version",
+  "mobile": false,
+  "v": "b3511861"
+ },
+ {
+  "src": "/screens/client-terms-of-business-manager/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Calculator",
+  "mobile": true,
+  "v": "ef804100"
+ }
+]
