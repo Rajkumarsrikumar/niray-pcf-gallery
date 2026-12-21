@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/policy-checking-discrepancy-log/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "PolicyCheckingDiscrepancyLog hero",
+  "mobile": false,
+  "v": "968a247a"
+ },
+ {
+  "src": "/screens/policy-checking-discrepancy-log/02.webp",
+  "w": 750,
+  "h": 1520,
+  "caption": "PolicyCheckingDiscrepancyLog",
+  "mobile": false,
+  "v": "95ab249f"
+ }
+]

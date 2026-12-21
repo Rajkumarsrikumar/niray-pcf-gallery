@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/slip-subscription-line-builder/01.webp",
+  "w": 998,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "4ed1f283"
+ },
+ {
+  "src": "/screens/slip-subscription-line-builder/02.webp",
+  "w": 998,
+  "h": 860,
+  "caption": "Dashboard overplaced filter",
+  "mobile": false,
+  "v": "4b3ee2bb"
+ },
+ {
+  "src": "/screens/slip-subscription-line-builder/03.webp",
+  "w": 998,
+  "h": 860,
+  "caption": "Rule lead must write first",
+  "mobile": false,
+  "v": "03308323"
+ },
+ {
+  "src": "/screens/slip-subscription-line-builder/04.webp",
+  "w": 998,
+  "h": 860,
+  "caption": "Slip after lead and decline",
+  "mobile": false,
+  "v": "16b80562"
+ },
+ {
+  "src": "/screens/slip-subscription-line-builder/05.webp",
+  "w": 998,
+  "h": 860,
+  "caption": "Filters drawer",
+  "mobile": false,
+  "v": "42705090"
+ },
+ {
+  "src": "/screens/slip-subscription-line-builder/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Markets",
+  "mobile": true,
+  "v": "9dfc1fc5"
+ }
+]

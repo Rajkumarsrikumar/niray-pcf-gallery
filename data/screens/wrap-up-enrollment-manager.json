@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/wrap-up-enrollment-manager/01.webp",
+  "w": 1020,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "b5ac8c86"
+ },
+ {
+  "src": "/screens/wrap-up-enrollment-manager/02.webp",
+  "w": 1020,
+  "h": 900,
+  "caption": "Bulk status partly refused",
+  "mobile": false,
+  "v": "ba31f1bd"
+ },
+ {
+  "src": "/screens/wrap-up-enrollment-manager/03.webp",
+  "w": 1020,
+  "h": 900,
+  "caption": "Board after moves",
+  "mobile": false,
+  "v": "447c1779"
+ },
+ {
+  "src": "/screens/wrap-up-enrollment-manager/04.webp",
+  "w": 1020,
+  "h": 900,
+  "caption": "Enroll validation",
+  "mobile": false,
+  "v": "66466a02"
+ },
+ {
+  "src": "/screens/wrap-up-enrollment-manager/05.webp",
+  "w": 1020,
+  "h": 900,
+  "caption": "Filtered payroll overdue",
+  "mobile": false,
+  "v": "eaae4bef"
+ },
+ {
+  "src": "/screens/wrap-up-enrollment-manager/06.webp",
+  "w": 1020,
+  "h": 900,
+  "caption": "Data contractors",
+  "mobile": false,
+  "v": "453b5340"
+ }
+]

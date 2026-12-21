@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/integrated-logistics-support-plan-tracker/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "862b4bd2"
+ },
+ {
+  "src": "/screens/integrated-logistics-support-plan-tracker/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Register grouped element",
+  "mobile": false,
+  "v": "1031889e"
+ },
+ {
+  "src": "/screens/integrated-logistics-support-plan-tracker/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Review queue",
+  "mobile": false,
+  "v": "1431fa88"
+ },
+ {
+  "src": "/screens/integrated-logistics-support-plan-tracker/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Item detail",
+  "mobile": false,
+  "v": "e36879c3"
+ },
+ {
+  "src": "/screens/integrated-logistics-support-plan-tracker/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Form validation",
+  "mobile": false,
+  "v": "017c25ac"
+ },
+ {
+  "src": "/screens/integrated-logistics-support-plan-tracker/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Created item",
+  "mobile": false,
+  "v": "7cb40dcc"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/contingent-commission-tracker/01.webp",
+  "w": 988,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "1092a57d"
+ },
+ {
+  "src": "/screens/contingent-commission-tracker/02.webp",
+  "w": 988,
+  "h": 900,
+  "caption": "Agreements list",
+  "mobile": false,
+  "v": "59244751"
+ },
+ {
+  "src": "/screens/contingent-commission-tracker/03.webp",
+  "w": 988,
+  "h": 900,
+  "caption": "Status board",
+  "mobile": false,
+  "v": "39df30d1"
+ },
+ {
+  "src": "/screens/contingent-commission-tracker/04.webp",
+  "w": 988,
+  "h": 900,
+  "caption": "Board after move",
+  "mobile": false,
+  "v": "3117416f"
+ },
+ {
+  "src": "/screens/contingent-commission-tracker/05.webp",
+  "w": 988,
+  "h": 900,
+  "caption": "Paid validation",
+  "mobile": false,
+  "v": "a5b1af69"
+ },
+ {
+  "src": "/screens/contingent-commission-tracker/06.webp",
+  "w": 318,
+  "h": 640,
+  "caption": "List",
+  "mobile": true,
+  "v": "d5b6a8a4"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/landfill-airspace-cell-tracker/01.webp",
+  "w": 1330,
+  "h": 800,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "91958b26"
+ },
+ {
+  "src": "/screens/landfill-airspace-cell-tracker/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "8efab13c"
+ },
+ {
+  "src": "/screens/landfill-airspace-cell-tracker/03.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "4a578a99"
+ },
+ {
+  "src": "/screens/landfill-airspace-cell-tracker/04.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Form validation",
+  "mobile": true,
+  "v": "5b6575c4"
+ },
+ {
+  "src": "/screens/landfill-airspace-cell-tracker/05.webp",
+  "w": 1330,
+  "h": 800,
+  "caption": "Cells detail panel",
+  "mobile": false,
+  "v": "200e31c0"
+ },
+ {
+  "src": "/screens/landfill-airspace-cell-tracker/06.webp",
+  "w": 1330,
+  "h": 800,
+  "caption": "Cells grouped by site",
+  "mobile": false,
+  "v": "2c0cf6f7"
+ }
+]

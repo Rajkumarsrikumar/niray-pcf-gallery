@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/military-vehicle-dispatch-manager/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "2d23a058"
+ },
+ {
+  "src": "/screens/military-vehicle-dispatch-manager/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Drivers",
+  "mobile": false,
+  "v": "e274f547"
+ },
+ {
+  "src": "/screens/military-vehicle-dispatch-manager/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Ticket detail",
+  "mobile": false,
+  "v": "ce1e9658"
+ },
+ {
+  "src": "/screens/military-vehicle-dispatch-manager/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Dispatch check failed",
+  "mobile": false,
+  "v": "8cab6081"
+ },
+ {
+  "src": "/screens/military-vehicle-dispatch-manager/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Status changed",
+  "mobile": false,
+  "v": "10938c25"
+ },
+ {
+  "src": "/screens/military-vehicle-dispatch-manager/06.webp",
+  "w": 358,
+  "h": 760,
+  "caption": "Vehicles",
+  "mobile": true,
+  "v": "c34a9c71"
+ }
+]

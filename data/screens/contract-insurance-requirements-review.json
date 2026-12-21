@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/contract-insurance-requirements-review/01.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "ContractInsuranceRequirementsReview hero",
+  "mobile": false,
+  "v": "a97843a6"
+ },
+ {
+  "src": "/screens/contract-insurance-requirements-review/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "ContractInsuranceRequirementsReview",
+  "mobile": true,
+  "v": "fa189478"
+ }
+]

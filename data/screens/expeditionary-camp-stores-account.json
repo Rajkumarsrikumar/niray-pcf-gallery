@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/expeditionary-camp-stores-account/01.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "f5e27ace"
+ },
+ {
+  "src": "/screens/expeditionary-camp-stores-account/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "406a9f60"
+ },
+ {
+  "src": "/screens/expeditionary-camp-stores-account/03.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Lines",
+  "mobile": true,
+  "v": "f618f64e"
+ },
+ {
+  "src": "/screens/expeditionary-camp-stores-account/04.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "ba4cb5c3"
+ },
+ {
+  "src": "/screens/expeditionary-camp-stores-account/05.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Ledger bulk selection",
+  "mobile": false,
+  "v": "cbdbd69b"
+ },
+ {
+  "src": "/screens/expeditionary-camp-stores-account/06.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Demands",
+  "mobile": false,
+  "v": "c3f32451"
+ }
+]
