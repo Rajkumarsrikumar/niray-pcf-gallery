@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/applicant-knockout-screening-desk/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Queue knocked out",
+  "mobile": false,
+  "v": "93e7399b"
+ },
+ {
+  "src": "/screens/applicant-knockout-screening-desk/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Progress blocked",
+  "mobile": false,
+  "v": "efa0732d"
+ },
+ {
+  "src": "/screens/applicant-knockout-screening-desk/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "List",
+  "mobile": false,
+  "v": "58c162a0"
+ },
+ {
+  "src": "/screens/applicant-knockout-screening-desk/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "List filters grouped",
+  "mobile": false,
+  "v": "1f0a3f65"
+ },
+ {
+  "src": "/screens/applicant-knockout-screening-desk/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "75bcdfdb"
+ },
+ {
+  "src": "/screens/applicant-knockout-screening-desk/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Questions",
+  "mobile": true,
+  "v": "2b2091cd"
+ }
+]

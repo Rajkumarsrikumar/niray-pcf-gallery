@@ -7740,7 +7740,7 @@
   "industry": "Recruitment & Staffing",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 23,
+  "componentsBuilt": 28,
   "price": null,
   "components": [
    {
@@ -7935,7 +7935,7 @@
    {
     "order": 28,
     "component": "ApplicantKnockoutScreeningDesk",
-    "slug": null,
+    "slug": "applicant-knockout-screening-desk",
     "subCategory": "Front office",
     "status": "planned"
    },
