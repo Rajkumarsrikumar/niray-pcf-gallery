@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/job-order-intake-desk/01.webp",
+  "w": 1050,
+  "h": 760,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "52a07a63"
+ },
+ {
+  "src": "/screens/job-order-intake-desk/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "List",
+  "mobile": true,
+  "v": "c45b339e"
+ },
+ {
+  "src": "/screens/job-order-intake-desk/03.webp",
+  "w": 1050,
+  "h": 760,
+  "caption": "Dashboard real data",
+  "mobile": false,
+  "v": "7b9e008e"
+ },
+ {
+  "src": "/screens/job-order-intake-desk/04.webp",
+  "w": 1050,
+  "h": 760,
+  "caption": "List view",
+  "mobile": false,
+  "v": "fe326f05"
+ },
+ {
+  "src": "/screens/job-order-intake-desk/05.webp",
+  "w": 1050,
+  "h": 760,
+  "caption": "List search sorted",
+  "mobile": false,
+  "v": "d4096280"
+ },
+ {
+  "src": "/screens/job-order-intake-desk/06.webp",
+  "w": 1050,
+  "h": 760,
+  "caption": "Filters grouped",
+  "mobile": false,
+  "v": "79823b16"
+ }
+]

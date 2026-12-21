@@ -4391,7 +4391,7 @@
   "slug": "dental-practices-pcf-pack",
   "name": "Niray Dental Practices PCF Pack",
   "industry": "Dental Practices",
-  "status": "in progress",
+  "status": "complete",
   "planned": 30,
   "components": [
    {
@@ -4513,6 +4513,72 @@
    {
     "slug": "endodontic-treatment-record",
     "subCategory": "Clinical"
+   }
+  ],
+  "price": null
+ },
+ {
+  "slug": "recruitment-and-staffing-pcf-pack",
+  "name": "Niray Recruitment & Staffing PCF Pack",
+  "industry": "Recruitment & Staffing",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "job-order-intake-desk",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "candidate-submittal-pipeline",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "interview-loop-coordinator",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "temp-timesheet-approval-hub",
+    "subCategory": "Middle office"
+   },
+   {
+    "slug": "pay-bill-rate-card-manager",
+    "subCategory": "Back office"
+   },
+   {
+    "slug": "worker-start-clearance-desk",
+    "subCategory": "Middle office"
+   },
+   {
+    "slug": "open-shift-fill-board",
+    "subCategory": "Middle office"
+   },
+   {
+    "slug": "recruiter-commission-calculator",
+    "subCategory": "Back office"
+   },
+   {
+    "slug": "offer-negotiation-tracker",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "reference-check-manager",
+    "subCategory": "Middle office"
+   },
+   {
+    "slug": "background-screening-order-tracker",
+    "subCategory": "Middle office"
+   },
+   {
+    "slug": "contractor-extension-desk",
+    "subCategory": "Back office"
+   },
+   {
+    "slug": "vms-requisition-response-desk",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "redeployment-talent-pool",
+    "subCategory": "Front office"
    }
   ],
   "price": null

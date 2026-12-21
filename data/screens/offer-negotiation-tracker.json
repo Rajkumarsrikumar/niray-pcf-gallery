@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/offer-negotiation-tracker/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "0ad12de9"
+ },
+ {
+  "src": "/screens/offer-negotiation-tracker/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "ee665bd9"
+ },
+ {
+  "src": "/screens/offer-negotiation-tracker/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Board",
+  "mobile": true,
+  "v": "e8bfa4f4"
+ },
+ {
+  "src": "/screens/offer-negotiation-tracker/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Dashboard real data",
+  "mobile": false,
+  "v": "4301b104"
+ },
+ {
+  "src": "/screens/offer-negotiation-tracker/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Revise needs approval",
+  "mobile": false,
+  "v": "b7e17ed1"
+ },
+ {
+  "src": "/screens/offer-negotiation-tracker/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Revised sent",
+  "mobile": false,
+  "v": "2abaed35"
+ }
+]

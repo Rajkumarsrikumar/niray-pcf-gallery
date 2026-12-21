@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/recruiter-commission-calculator/01.webp",
+  "w": 1400,
+  "h": 841,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "4fe29c5d"
+ },
+ {
+  "src": "/screens/recruiter-commission-calculator/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "More",
+  "mobile": false,
+  "v": "e49211b4"
+ },
+ {
+  "src": "/screens/recruiter-commission-calculator/03.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Statements",
+  "mobile": false,
+  "v": "11af25af"
+ },
+ {
+  "src": "/screens/recruiter-commission-calculator/04.webp",
+  "w": 1400,
+  "h": 841,
+  "caption": "Dashboard real data",
+  "mobile": false,
+  "v": "0af1e163"
+ },
+ {
+  "src": "/screens/recruiter-commission-calculator/05.webp",
+  "w": 1400,
+  "h": 841,
+  "caption": "Statement",
+  "mobile": false,
+  "v": "40e204b3"
+ },
+ {
+  "src": "/screens/recruiter-commission-calculator/06.webp",
+  "w": 477,
+  "h": 960,
+  "caption": "Form",
+  "mobile": true,
+  "v": "16dde704"
+ }
+]

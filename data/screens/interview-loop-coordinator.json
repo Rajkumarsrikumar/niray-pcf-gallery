@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/interview-loop-coordinator/01.webp",
+  "w": 1342,
+  "h": 868,
+  "caption": "Dashboard real data",
+  "mobile": false,
+  "v": "3de0109d"
+ },
+ {
+  "src": "/screens/interview-loop-coordinator/02.webp",
+  "w": 1342,
+  "h": 868,
+  "caption": "List search filters grouped",
+  "mobile": false,
+  "v": "263da69b"
+ }
+]
