@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/effort-certification-console/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "EffortCertificationConsole hero",
+  "mobile": false,
+  "v": "7e2fc7a5"
+ },
+ {
+  "src": "/screens/effort-certification-console/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "EffortCertificationConsole",
+  "mobile": true,
+  "v": "a246b6e1"
+ }
+]

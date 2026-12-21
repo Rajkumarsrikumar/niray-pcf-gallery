@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/refund-of-contributions-desk/01.webp",
+  "w": 1298,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "c59fab6f"
+ },
+ {
+  "src": "/screens/refund-of-contributions-desk/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "M dashboard",
+  "mobile": true,
+  "v": "b51936a3"
+ },
+ {
+  "src": "/screens/refund-of-contributions-desk/03.webp",
+  "w": 1298,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "4990f927"
+ },
+ {
+  "src": "/screens/refund-of-contributions-desk/04.webp",
+  "w": 1298,
+  "h": 860,
+  "caption": "Approvals and payments",
+  "mobile": false,
+  "v": "0835382f"
+ },
+ {
+  "src": "/screens/refund-of-contributions-desk/05.webp",
+  "w": 1298,
+  "h": 860,
+  "caption": "Payment run selected",
+  "mobile": false,
+  "v": "c2ff85a1"
+ },
+ {
+  "src": "/screens/refund-of-contributions-desk/06.webp",
+  "w": 1298,
+  "h": 860,
+  "caption": "Board",
+  "mobile": false,
+  "v": "da3f2c23"
+ }
+]

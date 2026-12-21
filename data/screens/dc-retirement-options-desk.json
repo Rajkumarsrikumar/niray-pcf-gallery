@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/dc-retirement-options-desk/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Malformed settings safe defaults",
+  "mobile": false,
+  "v": "188c2844"
+ },
+ {
+  "src": "/screens/dc-retirement-options-desk/02.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Quick filter overdue",
+  "mobile": false,
+  "v": "cab2b5c9"
+ },
+ {
+  "src": "/screens/dc-retirement-options-desk/03.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Detail options glance",
+  "mobile": false,
+  "v": "e829340e"
+ },
+ {
+  "src": "/screens/dc-retirement-options-desk/04.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Status elected",
+  "mobile": false,
+  "v": "ccee25eb"
+ },
+ {
+  "src": "/screens/dc-retirement-options-desk/05.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Settle refused",
+  "mobile": false,
+  "v": "49351938"
+ },
+ {
+  "src": "/screens/dc-retirement-options-desk/06.webp",
+  "w": 320,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "e01f69a6"
+ }
+]

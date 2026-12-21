@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/deferred-member-tracing-manager/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Members bulk selection",
+  "mobile": false,
+  "v": "f4f9df91"
+ },
+ {
+  "src": "/screens/deferred-member-tracing-manager/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Members cards",
+  "mobile": true,
+  "v": "685713c3"
+ },
+ {
+  "src": "/screens/deferred-member-tracing-manager/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Horizon",
+  "mobile": true,
+  "v": "2fa3fe6d"
+ },
+ {
+  "src": "/screens/deferred-member-tracing-manager/04.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Form validation",
+  "mobile": true,
+  "v": "60368def"
+ },
+ {
+  "src": "/screens/deferred-member-tracing-manager/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Record results filled",
+  "mobile": false,
+  "v": "236d35bc"
+ },
+ {
+  "src": "/screens/deferred-member-tracing-manager/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Batches results recorded",
+  "mobile": false,
+  "v": "b39fcf3f"
+ }
+]

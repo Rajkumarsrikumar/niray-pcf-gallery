@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/death-certificate-permit-tracker/01.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Filters grouped by status",
+  "mobile": false,
+  "v": "bb1f9c09"
+ },
+ {
+  "src": "/screens/death-certificate-permit-tracker/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Portal permits",
+  "mobile": true,
+  "v": "1298282b"
+ },
+ {
+  "src": "/screens/death-certificate-permit-tracker/03.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Permit validation",
+  "mobile": false,
+  "v": "10f28cea"
+ },
+ {
+  "src": "/screens/death-certificate-permit-tracker/04.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "4c64cfcd"
+ },
+ {
+  "src": "/screens/death-certificate-permit-tracker/05.webp",
+  "w": 1267,
+  "h": 820,
+  "caption": "Portal demo",
+  "mobile": false,
+  "v": "23f5dcfd"
+ },
+ {
+  "src": "/screens/death-certificate-permit-tracker/06.webp",
+  "w": 358,
+  "h": 780,
+  "caption": "Board",
+  "mobile": true,
+  "v": "b7a1c890"
+ }
+]

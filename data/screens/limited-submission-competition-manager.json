@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/limited-submission-competition-manager/01.webp",
+  "w": 750,
+  "h": 1520,
+  "caption": "Opportunities",
+  "mobile": false,
+  "v": "1492e964"
+ },
+ {
+  "src": "/screens/limited-submission-competition-manager/02.webp",
+  "w": 1400,
+  "h": 840,
+  "caption": "Review select top confirm",
+  "mobile": false,
+  "v": "c7cfcc2c"
+ },
+ {
+  "src": "/screens/limited-submission-competition-manager/03.webp",
+  "w": 1400,
+  "h": 778,
+  "caption": "Portal demo dashboard",
+  "mobile": false,
+  "v": "b176c712"
+ },
+ {
+  "src": "/screens/limited-submission-competition-manager/04.webp",
+  "w": 720,
+  "h": 1520,
+  "caption": "Review",
+  "mobile": false,
+  "v": "83653e9b"
+ }
+]

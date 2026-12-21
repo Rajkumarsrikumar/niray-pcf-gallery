@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/pension-increase-run-manager/01.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "Grouped by tranche",
+  "mobile": false,
+  "v": "be4f304a"
+ },
+ {
+  "src": "/screens/pension-increase-run-manager/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "M lines",
+  "mobile": true,
+  "v": "3bcd4d61"
+ },
+ {
+  "src": "/screens/pension-increase-run-manager/03.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "48debe76"
+ },
+ {
+  "src": "/screens/pension-increase-run-manager/04.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "What if rates",
+  "mobile": false,
+  "v": "5a75f509"
+ },
+ {
+  "src": "/screens/pension-increase-run-manager/05.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "New line validation",
+  "mobile": false,
+  "v": "24dfe0ec"
+ },
+ {
+  "src": "/screens/pension-increase-run-manager/06.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "Bulk actions",
+  "mobile": false,
+  "v": "3843b653"
+ }
+]

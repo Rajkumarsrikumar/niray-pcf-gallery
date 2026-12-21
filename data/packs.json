@@ -2841,7 +2841,128 @@
   "industry": "Higher Education Research",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "sponsored-proposal-routing-console",
+    "subCategory": "Pre-award"
+   },
+   {
+    "slug": "award-setup-modification-manager",
+    "subCategory": "Post-award"
+   },
+   {
+    "slug": "effort-certification-console",
+    "subCategory": "Post-award compliance"
+   },
+   {
+    "slug": "subrecipient-monitoring-manager",
+    "subCategory": "Post-award"
+   },
+   {
+    "slug": "human-subjects-protocol-tracker",
+    "subCategory": "Research compliance"
+   },
+   {
+    "slug": "animal-protocol-census-manager",
+    "subCategory": "Research compliance"
+   },
+   {
+    "slug": "core-facility-service-billing",
+    "subCategory": "Research operations"
+   },
+   {
+    "slug": "lab-chemical-inventory-manager",
+    "subCategory": "Lab safety"
+   },
+   {
+    "slug": "research-coi-disclosure-review",
+    "subCategory": "Research compliance"
+   },
+   {
+    "slug": "research-security-export-review",
+    "subCategory": "Research compliance"
+   },
+   {
+    "slug": "lab-safety-findings-closeout",
+    "subCategory": "Lab safety"
+   },
+   {
+    "slug": "biosafety-registration-tracker",
+    "subCategory": "Research compliance"
+   },
+   {
+    "slug": "research-equipment-asset-register",
+    "subCategory": "Post-award"
+   },
+   {
+    "slug": "doctoral-milestone-tracker",
+    "subCategory": "Graduate research"
+   },
+   {
+    "slug": "graduate-assistantship-appointments",
+    "subCategory": "Graduate research"
+   },
+   {
+    "slug": "limited-submission-competition-manager",
+    "subCategory": "Pre-award"
+   },
+   {
+    "slug": "data-management-plan-tracker",
+    "subCategory": "Research compliance"
+   },
+   {
+    "slug": "sponsor-reporting-deadline-monitor",
+    "subCategory": "Post-award"
+   },
+   {
+    "slug": "cost-transfer-review-desk",
+    "subCategory": "Post-award compliance"
+   },
+   {
+    "slug": "award-closeout-manager",
+    "subCategory": "Post-award"
+   },
+   {
+    "slug": "research-agreement-negotiation-desk",
+    "subCategory": "Contracts"
+   },
+   {
+    "slug": "cost-share-commitment-tracker",
+    "subCategory": "Post-award"
+   },
+   {
+    "slug": "research-participant-payment-manager",
+    "subCategory": "Research operations"
+   },
+   {
+    "slug": "research-space-allocation-survey",
+    "subCategory": "Research operations"
+   },
+   {
+    "slug": "radiation-safety-permit-tracker",
+    "subCategory": "Lab safety"
+   },
+   {
+    "slug": "research-training-compliance-matrix",
+    "subCategory": "Research compliance"
+   },
+   {
+    "slug": "research-integrity-case-tracker",
+    "subCategory": "Research compliance"
+   },
+   {
+    "slug": "visiting-researcher-onboarding",
+    "subCategory": "Research operations"
+   },
+   {
+    "slug": "public-access-compliance-tracker",
+    "subCategory": "Research outputs"
+   },
+   {
+    "slug": "biospecimen-freezer-inventory",
+    "subCategory": "Research operations"
+   }
+  ],
   "price": null
  },
  {
@@ -2931,7 +3052,60 @@
   "industry": "Public Safety & Emergency Services",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "incident-accountability-board",
+    "subCategory": "Incident Command"
+   },
+   {
+    "slug": "fire-investigation-case-manager",
+    "subCategory": "Fire Investigation"
+   },
+   {
+    "slug": "ems-recertification-ce-tracker",
+    "subCategory": "EMS – Workforce"
+   },
+   {
+    "slug": "community-risk-reduction-program-tracker",
+    "subCategory": "Community Risk Reduction"
+   },
+   {
+    "slug": "body-worn-camera-footage-request-desk",
+    "subCategory": "Law Enforcement – Records"
+   },
+   {
+    "slug": "warrant-service-tracker",
+    "subCategory": "Law Enforcement – Operations"
+   },
+   {
+    "slug": "firefighter-exposure-log",
+    "subCategory": "Fire – Health & Safety"
+   },
+   {
+    "slug": "disaster-cost-recovery-tracker",
+    "subCategory": "Emergency Management"
+   },
+   {
+    "slug": "volunteer-responder-availability-board",
+    "subCategory": "Volunteer Fire/EMS"
+   },
+   {
+    "slug": "epcr-quality-review-desk",
+    "subCategory": "EMS – Quality"
+   },
+   {
+    "slug": "knox-box-key-access-register",
+    "subCategory": "Fire Prevention"
+   },
+   {
+    "slug": "tow-impound-vehicle-manager",
+    "subCategory": "Law Enforcement – Operations"
+   },
+   {
+    "slug": "evacuation-zone-status-manager",
+    "subCategory": "Emergency Management"
+   }
+  ],
   "price": null
  },
  {

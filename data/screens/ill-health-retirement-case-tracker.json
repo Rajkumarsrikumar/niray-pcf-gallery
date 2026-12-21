@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/ill-health-retirement-case-tracker/01.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "8d2e0efb"
+ },
+ {
+  "src": "/screens/ill-health-retirement-case-tracker/02.webp",
+  "w": 370,
+  "h": 760,
+  "caption": "M board",
+  "mobile": true,
+  "v": "2a410bcf"
+ },
+ {
+  "src": "/screens/ill-health-retirement-case-tracker/03.webp",
+  "w": 370,
+  "h": 760,
+  "caption": "M dashboard",
+  "mobile": true,
+  "v": "2f492f44"
+ },
+ {
+  "src": "/screens/ill-health-retirement-case-tracker/04.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "Cases list",
+  "mobile": false,
+  "v": "351dc332"
+ },
+ {
+  "src": "/screens/ill-health-retirement-case-tracker/05.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "Status changed undo toast",
+  "mobile": false,
+  "v": "db63e5b6"
+ },
+ {
+  "src": "/screens/ill-health-retirement-case-tracker/06.webp",
+  "w": 1354,
+  "h": 820,
+  "caption": "Tier3 review rule",
+  "mobile": false,
+  "v": "8d561ddf"
+ }
+]

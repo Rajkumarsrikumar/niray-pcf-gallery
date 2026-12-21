@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/funeral-staff-licence-ce-tracker/01.webp",
+  "w": 995,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "a13e6d24"
+ },
+ {
+  "src": "/screens/funeral-staff-licence-ce-tracker/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Dashboard bottom nav",
+  "mobile": true,
+  "v": "a3017d3b"
+ },
+ {
+  "src": "/screens/funeral-staff-licence-ce-tracker/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Credential cards",
+  "mobile": true,
+  "v": "532cd851"
+ },
+ {
+  "src": "/screens/funeral-staff-licence-ce-tracker/04.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "2c9c2742"
+ },
+ {
+  "src": "/screens/funeral-staff-licence-ce-tracker/05.webp",
+  "w": 995,
+  "h": 820,
+  "caption": "Bulk selection bar",
+  "mobile": false,
+  "v": "3304eb8b"
+ },
+ {
+  "src": "/screens/funeral-staff-licence-ce-tracker/06.webp",
+  "w": 995,
+  "h": 820,
+  "caption": "Bulk renewal result",
+  "mobile": false,
+  "v": "7bddc017"
+ }
+]

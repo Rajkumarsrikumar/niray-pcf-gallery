@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/research-agreement-negotiation-desk/01.webp",
+  "w": 1366,
+  "h": 800,
+  "caption": "Board",
+  "mobile": false,
+  "v": "d73f0728"
+ },
+ {
+  "src": "/screens/research-agreement-negotiation-desk/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "75eb6de6"
+ },
+ {
+  "src": "/screens/research-agreement-negotiation-desk/03.webp",
+  "w": 1366,
+  "h": 800,
+  "caption": "Queue bulk select",
+  "mobile": false,
+  "v": "c19d16ed"
+ },
+ {
+  "src": "/screens/research-agreement-negotiation-desk/04.webp",
+  "w": 1024,
+  "h": 760,
+  "caption": "Queue",
+  "mobile": false,
+  "v": "de17f2d1"
+ },
+ {
+  "src": "/screens/research-agreement-negotiation-desk/05.webp",
+  "w": 1366,
+  "h": 800,
+  "caption": "Sample csv dashboard",
+  "mobile": false,
+  "v": "9b122eeb"
+ },
+ {
+  "src": "/screens/research-agreement-negotiation-desk/06.webp",
+  "w": 1366,
+  "h": 800,
+  "caption": "Sample csv queue",
+  "mobile": false,
+  "v": "e9e59f60"
+ }
+]
