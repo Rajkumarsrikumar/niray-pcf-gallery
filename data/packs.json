@@ -2971,7 +2971,52 @@
   "industry": "Waste & Recycling",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "roll-off-dispatch-board",
+    "subCategory": "Hauling & Dispatch"
+   },
+   {
+    "slug": "scale-house-ticket-console",
+    "subCategory": "Facilities – Scale house"
+   },
+   {
+    "slug": "commercial-service-agreement-manager",
+    "subCategory": "Sales & Contracts"
+   },
+   {
+    "slug": "missed-collection-service-request-desk",
+    "subCategory": "Customer Service"
+   },
+   {
+    "slug": "recycling-contamination-tagging-console",
+    "subCategory": "Recycling programmes"
+   },
+   {
+    "slug": "mrf-bale-inventory-commodity-desk",
+    "subCategory": "Recycling – MRF"
+   },
+   {
+    "slug": "waste-profile-approval-manager",
+    "subCategory": "Special waste"
+   },
+   {
+    "slug": "container-asset-fleet-tracker",
+    "subCategory": "Assets"
+   },
+   {
+    "slug": "waste-movement-tracking-register",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "epr-packaging-data-reporter",
+    "subCategory": "Producer responsibility"
+   },
+   {
+    "slug": "landfill-airspace-cell-tracker",
+    "subCategory": "Landfill"
+   }
+  ],
   "price": null
  },
  {
@@ -2980,7 +3025,124 @@
   "industry": "Insurance Brokerage",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "market-submission-placement-tracker",
+    "subCategory": "Placement & Marketing"
+   },
+   {
+    "slug": "broker-commission-statement-reconciler",
+    "subCategory": "Revenue & Finance"
+   },
+   {
+    "slug": "policy-checking-discrepancy-log",
+    "subCategory": "E&O & Compliance"
+   },
+   {
+    "slug": "client-service-plan-stewardship-manager",
+    "subCategory": "Account Management"
+   },
+   {
+    "slug": "producer-book-production-tracker",
+    "subCategory": "Revenue & Finance"
+   },
+   {
+    "slug": "exposure-schedule-of-values-builder",
+    "subCategory": "Placement & Marketing"
+   },
+   {
+    "slug": "loss-run-request-analyzer",
+    "subCategory": "Placement & Marketing"
+   },
+   {
+    "slug": "broker-of-record-change-manager",
+    "subCategory": "Account Management"
+   },
+   {
+    "slug": "endorsement-change-request-desk",
+    "subCategory": "Policy Servicing"
+   },
+   {
+    "slug": "cancellation-notice-monitor",
+    "subCategory": "Policy Servicing"
+   },
+   {
+    "slug": "broker-claims-advocacy-tracker",
+    "subCategory": "Claims Advocacy"
+   },
+   {
+    "slug": "surplus-lines-filing-tracker",
+    "subCategory": "E&O & Compliance"
+   },
+   {
+    "slug": "producer-licence-appointment-manager",
+    "subCategory": "E&O & Compliance"
+   },
+   {
+    "slug": "agency-bill-receivables-manager",
+    "subCategory": "Revenue & Finance"
+   },
+   {
+    "slug": "premium-finance-agreement-tracker",
+    "subCategory": "Revenue & Finance"
+   },
+   {
+    "slug": "binding-authority-bordereaux-manager",
+    "subCategory": "MGA & Wholesale"
+   },
+   {
+    "slug": "wholesale-submission-clearance-desk",
+    "subCategory": "MGA & Wholesale"
+   },
+   {
+    "slug": "benefits-renewal-rate-analyzer",
+    "subCategory": "Employee Benefits"
+   },
+   {
+    "slug": "benefits-open-enrollment-coordinator",
+    "subCategory": "Employee Benefits"
+   },
+   {
+    "slug": "slip-subscription-line-builder",
+    "subCategory": "London Market"
+   },
+   {
+    "slug": "insurance-program-tower-designer",
+    "subCategory": "Placement & Marketing"
+   },
+   {
+    "slug": "coverage-gap-cross-sell-analyzer",
+    "subCategory": "Account Management"
+   },
+   {
+    "slug": "client-file-compliance-auditor",
+    "subCategory": "E&O & Compliance"
+   },
+   {
+    "slug": "contingent-commission-tracker",
+    "subCategory": "Revenue & Finance"
+   },
+   {
+    "slug": "captive-program-administration-console",
+    "subCategory": "Specialty"
+   },
+   {
+    "slug": "cyber-insurance-readiness-assessor",
+    "subCategory": "Specialty"
+   },
+   {
+    "slug": "wrap-up-enrollment-manager",
+    "subCategory": "Specialty"
+   },
+   {
+    "slug": "market-relationship-scorecard",
+    "subCategory": "Placement & Marketing"
+   },
+   {
+    "slug": "contract-insurance-requirements-review",
+    "subCategory": "E&O & Compliance"
+   }
+  ],
   "price": null
  },
  {
@@ -3805,6 +3967,82 @@
    {
     "slug": "sensitive-items-armoury-issue-log",
     "subCategory": "Security"
+   },
+   {
+    "slug": "bulk-fuel-stock-accounting-console",
+    "subCategory": "Fuel"
+   },
+   {
+    "slug": "field-feeding-ration-planner",
+    "subCategory": "Rations"
+   },
+   {
+    "slug": "materiel-disposal-demil-case-manager",
+    "subCategory": "Disposal"
+   },
+   {
+    "slug": "foreign-military-sales-case-tracker",
+    "subCategory": "FMS"
+   },
+   {
+    "slug": "dmsms-obsolescence-case-manager",
+    "subCategory": "Obsolescence"
+   },
+   {
+    "slug": "equipment-modification-embodiment-tracker",
+    "subCategory": "Configuration"
+   },
+   {
+    "slug": "prepositioned-stock-rotation-manager",
+    "subCategory": "War reserve"
+   },
+   {
+    "slug": "pack-up-kit-fly-away-kit-manager",
+    "subCategory": "Deployable spares"
+   },
+   {
+    "slug": "pbl-contract-monitor",
+    "subCategory": "Contractor support"
+   },
+   {
+    "slug": "loss-investigation-liability-manager",
+    "subCategory": "Accountability"
+   },
+   {
+    "slug": "integrated-logistics-support-plan-tracker",
+    "subCategory": "ILS"
+   },
+   {
+    "slug": "battle-damage-repair-assessment-log",
+    "subCategory": "Maintenance"
+   },
+   {
+    "slug": "military-vehicle-dispatch-manager",
+    "subCategory": "Transport"
+   },
+   {
+    "slug": "medical-materiel-deployment-set-tracker",
+    "subCategory": "Medical logistics"
+   },
+   {
+    "slug": "expeditionary-camp-stores-account",
+    "subCategory": "Camp logistics"
+   },
+   {
+    "slug": "host-nation-support-request-manager",
+    "subCategory": "Host nation support"
+   },
+   {
+    "slug": "technical-publication-amendment-tracker",
+    "subCategory": "Technical data"
+   },
+   {
+    "slug": "equipment-lateral-transfer-manager",
+    "subCategory": "Accountability"
+   },
+   {
+    "slug": "equipment-warranty-recovery-tracker",
+    "subCategory": "Contractor support"
    }
   ],
   "price": null

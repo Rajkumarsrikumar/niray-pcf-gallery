@@ -5094,77 +5094,77 @@
    {
     "order": 1,
     "component": "RollOffDispatchBoard",
-    "slug": null,
+    "slug": "roll-off-dispatch-board",
     "subCategory": "Hauling & Dispatch",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "ScaleHouseTicketConsole",
-    "slug": null,
+    "slug": "scale-house-ticket-console",
     "subCategory": "Facilities – Scale house",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "CommercialServiceAgreementManager",
-    "slug": null,
+    "slug": "commercial-service-agreement-manager",
     "subCategory": "Sales & Contracts",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "MissedCollectionServiceRequestDesk",
-    "slug": null,
+    "slug": "missed-collection-service-request-desk",
     "subCategory": "Customer Service",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "RecyclingContaminationTaggingConsole",
-    "slug": null,
+    "slug": "recycling-contamination-tagging-console",
     "subCategory": "Recycling programmes",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "MrfBaleInventoryCommodityDesk",
-    "slug": null,
+    "slug": "mrf-bale-inventory-commodity-desk",
     "subCategory": "Recycling – MRF",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "WasteProfileApprovalManager",
-    "slug": null,
+    "slug": "waste-profile-approval-manager",
     "subCategory": "Special waste",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "ContainerAssetFleetTracker",
-    "slug": null,
+    "slug": "container-asset-fleet-tracker",
     "subCategory": "Assets",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "WasteMovementTrackingRegister",
-    "slug": null,
+    "slug": "waste-movement-tracking-register",
     "subCategory": "Compliance",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "EprPackagingDataReporter",
-    "slug": null,
+    "slug": "epr-packaging-data-reporter",
     "subCategory": "Producer responsibility",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "LandfillAirspaceCellTracker",
-    "slug": null,
+    "slug": "landfill-airspace-cell-tracker",
     "subCategory": "Landfill",
     "status": "pending-sync"
    },
@@ -5315,196 +5315,196 @@
    {
     "order": 1,
     "component": "MarketSubmissionPlacementTracker",
-    "slug": null,
+    "slug": "market-submission-placement-tracker",
     "subCategory": "Placement & Marketing",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "BrokerCommissionStatementReconciler",
-    "slug": null,
+    "slug": "broker-commission-statement-reconciler",
     "subCategory": "Revenue & Finance",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "PolicyCheckingDiscrepancyLog",
-    "slug": null,
+    "slug": "policy-checking-discrepancy-log",
     "subCategory": "E&O & Compliance",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "ClientServicePlanStewardshipManager",
-    "slug": null,
+    "slug": "client-service-plan-stewardship-manager",
     "subCategory": "Account Management",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "ProducerBookProductionTracker",
-    "slug": null,
+    "slug": "producer-book-production-tracker",
     "subCategory": "Revenue & Finance",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "ExposureScheduleOfValuesBuilder",
-    "slug": null,
+    "slug": "exposure-schedule-of-values-builder",
     "subCategory": "Placement & Marketing",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "LossRunRequestAnalyzer",
-    "slug": null,
+    "slug": "loss-run-request-analyzer",
     "subCategory": "Placement & Marketing",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "BrokerOfRecordChangeManager",
-    "slug": null,
+    "slug": "broker-of-record-change-manager",
     "subCategory": "Account Management",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "EndorsementChangeRequestDesk",
-    "slug": null,
+    "slug": "endorsement-change-request-desk",
     "subCategory": "Policy Servicing",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "CancellationNoticeMonitor",
-    "slug": null,
+    "slug": "cancellation-notice-monitor",
     "subCategory": "Policy Servicing",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "BrokerClaimsAdvocacyTracker",
-    "slug": null,
+    "slug": "broker-claims-advocacy-tracker",
     "subCategory": "Claims Advocacy",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "SurplusLinesFilingTracker",
-    "slug": null,
+    "slug": "surplus-lines-filing-tracker",
     "subCategory": "E&O & Compliance",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "ProducerLicenceAppointmentManager",
-    "slug": null,
+    "slug": "producer-licence-appointment-manager",
     "subCategory": "E&O & Compliance",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "AgencyBillReceivablesManager",
-    "slug": null,
+    "slug": "agency-bill-receivables-manager",
     "subCategory": "Revenue & Finance",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "PremiumFinanceAgreementTracker",
-    "slug": null,
+    "slug": "premium-finance-agreement-tracker",
     "subCategory": "Revenue & Finance",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "BindingAuthorityBordereauxManager",
-    "slug": null,
+    "slug": "binding-authority-bordereaux-manager",
     "subCategory": "MGA & Wholesale",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "WholesaleSubmissionClearanceDesk",
-    "slug": null,
+    "slug": "wholesale-submission-clearance-desk",
     "subCategory": "MGA & Wholesale",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "BenefitsRenewalRateAnalyzer",
-    "slug": null,
+    "slug": "benefits-renewal-rate-analyzer",
     "subCategory": "Employee Benefits",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "BenefitsOpenEnrollmentCoordinator",
-    "slug": null,
+    "slug": "benefits-open-enrollment-coordinator",
     "subCategory": "Employee Benefits",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "SlipSubscriptionLineBuilder",
-    "slug": null,
+    "slug": "slip-subscription-line-builder",
     "subCategory": "London Market",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "InsuranceProgramTowerDesigner",
-    "slug": null,
+    "slug": "insurance-program-tower-designer",
     "subCategory": "Placement & Marketing",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "CoverageGapCrossSellAnalyzer",
-    "slug": null,
+    "slug": "coverage-gap-cross-sell-analyzer",
     "subCategory": "Account Management",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "ClientFileComplianceAuditor",
-    "slug": null,
+    "slug": "client-file-compliance-auditor",
     "subCategory": "E&O & Compliance",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "ContingentCommissionTracker",
-    "slug": null,
+    "slug": "contingent-commission-tracker",
     "subCategory": "Revenue & Finance",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "CaptiveProgramAdministrationConsole",
-    "slug": null,
+    "slug": "captive-program-administration-console",
     "subCategory": "Specialty",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "CyberInsuranceReadinessAssessor",
-    "slug": null,
+    "slug": "cyber-insurance-readiness-assessor",
     "subCategory": "Specialty",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "WrapUpEnrollmentManager",
-    "slug": null,
+    "slug": "wrap-up-enrollment-manager",
     "subCategory": "Specialty",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "MarketRelationshipScorecard",
-    "slug": null,
+    "slug": "market-relationship-scorecard",
     "subCategory": "Placement & Marketing",
     "status": "pending-sync"
    },
@@ -5518,7 +5518,7 @@
    {
     "order": 30,
     "component": "ContractInsuranceRequirementsReview",
-    "slug": null,
+    "slug": "contract-insurance-requirements-review",
     "subCategory": "E&O & Compliance",
     "status": "pending-sync"
    }
@@ -6939,133 +6939,133 @@
    {
     "order": 12,
     "component": "BulkFuelStockAccountingConsole",
-    "slug": null,
+    "slug": "bulk-fuel-stock-accounting-console",
     "subCategory": "Fuel",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "FieldFeedingRationPlanner",
-    "slug": null,
+    "slug": "field-feeding-ration-planner",
     "subCategory": "Rations",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "MaterielDisposalDemilCaseManager",
-    "slug": null,
+    "slug": "materiel-disposal-demil-case-manager",
     "subCategory": "Disposal",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "ForeignMilitarySalesCaseTracker",
-    "slug": null,
+    "slug": "foreign-military-sales-case-tracker",
     "subCategory": "FMS",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "DmsmsObsolescenceCaseManager",
-    "slug": null,
+    "slug": "dmsms-obsolescence-case-manager",
     "subCategory": "Obsolescence",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "EquipmentModificationEmbodimentTracker",
-    "slug": null,
+    "slug": "equipment-modification-embodiment-tracker",
     "subCategory": "Configuration",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "PrepositionedStockRotationManager",
-    "slug": null,
+    "slug": "prepositioned-stock-rotation-manager",
     "subCategory": "War reserve",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "PackUpKitFlyAwayKitManager",
-    "slug": null,
+    "slug": "pack-up-kit-fly-away-kit-manager",
     "subCategory": "Deployable spares",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "PerformanceBasedLogisticsContractMonitor",
-    "slug": null,
+    "slug": "pbl-contract-monitor",
     "subCategory": "Contractor support",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "LossInvestigationLiabilityManager",
-    "slug": null,
+    "slug": "loss-investigation-liability-manager",
     "subCategory": "Accountability",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "IntegratedLogisticsSupportPlanTracker",
-    "slug": null,
+    "slug": "integrated-logistics-support-plan-tracker",
     "subCategory": "ILS",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "BattleDamageRepairAssessmentLog",
-    "slug": null,
+    "slug": "battle-damage-repair-assessment-log",
     "subCategory": "Maintenance",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "MilitaryVehicleDispatchManager",
-    "slug": null,
+    "slug": "military-vehicle-dispatch-manager",
     "subCategory": "Transport",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "MedicalMaterielDeploymentSetTracker",
-    "slug": null,
+    "slug": "medical-materiel-deployment-set-tracker",
     "subCategory": "Medical logistics",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "ExpeditionaryCampStoresAccount",
-    "slug": null,
+    "slug": "expeditionary-camp-stores-account",
     "subCategory": "Camp logistics",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "HostNationSupportRequestManager",
-    "slug": null,
+    "slug": "host-nation-support-request-manager",
     "subCategory": "Host nation support",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "TechnicalPublicationAmendmentTracker",
-    "slug": null,
+    "slug": "technical-publication-amendment-tracker",
     "subCategory": "Technical data",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "EquipmentLateralTransferManager",
-    "slug": null,
+    "slug": "equipment-lateral-transfer-manager",
     "subCategory": "Accountability",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "EquipmentWarrantyRecoveryTracker",
-    "slug": null,
+    "slug": "equipment-warranty-recovery-tracker",
     "subCategory": "Contractor support",
     "status": "pending-sync"
    }

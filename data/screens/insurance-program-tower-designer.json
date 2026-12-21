@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/insurance-program-tower-designer/01.webp",
+  "w": 963,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "400fac2f"
+ },
+ {
+  "src": "/screens/insurance-program-tower-designer/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "499ec5a6"
+ },
+ {
+  "src": "/screens/insurance-program-tower-designer/03.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Tower",
+  "mobile": true,
+  "v": "873fe5f1"
+ },
+ {
+  "src": "/screens/insurance-program-tower-designer/04.webp",
+  "w": 963,
+  "h": 900,
+  "caption": "Demo tower gaps",
+  "mobile": false,
+  "v": "45b501f1"
+ },
+ {
+  "src": "/screens/insurance-program-tower-designer/05.webp",
+  "w": 963,
+  "h": 900,
+  "caption": "Tower inverted rol",
+  "mobile": false,
+  "v": "d83355a7"
+ },
+ {
+  "src": "/screens/insurance-program-tower-designer/06.webp",
+  "w": 963,
+  "h": 900,
+  "caption": "Detail panel",
+  "mobile": false,
+  "v": "9224b8db"
+ }
+]

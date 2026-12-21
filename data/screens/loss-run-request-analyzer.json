@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/loss-run-request-analyzer/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "5d285cde"
+ },
+ {
+  "src": "/screens/loss-run-request-analyzer/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Request cards",
+  "mobile": true,
+  "v": "ac7494c2"
+ },
+ {
+  "src": "/screens/loss-run-request-analyzer/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "e444d687"
+ },
+ {
+  "src": "/screens/loss-run-request-analyzer/04.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Filters drawer",
+  "mobile": false,
+  "v": "a1f26edd"
+ },
+ {
+  "src": "/screens/loss-run-request-analyzer/05.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Requests grouped outstanding",
+  "mobile": false,
+  "v": "3b1444f9"
+ },
+ {
+  "src": "/screens/loss-run-request-analyzer/06.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Edit form validation",
+  "mobile": false,
+  "v": "28b2b491"
+ }
+]

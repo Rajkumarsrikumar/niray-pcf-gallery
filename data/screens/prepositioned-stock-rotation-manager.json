@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/prepositioned-stock-rotation-manager/01.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Stock sets",
+  "mobile": false,
+  "v": "8aae29cf"
+ },
+ {
+  "src": "/screens/prepositioned-stock-rotation-manager/02.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Stock lines",
+  "mobile": false,
+  "v": "a8560633"
+ },
+ {
+  "src": "/screens/prepositioned-stock-rotation-manager/03.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "4ed55ccc"
+ },
+ {
+  "src": "/screens/prepositioned-stock-rotation-manager/04.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "1bc62d13"
+ },
+ {
+  "src": "/screens/prepositioned-stock-rotation-manager/05.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Rotation forecast",
+  "mobile": false,
+  "v": "6430db1a"
+ },
+ {
+  "src": "/screens/prepositioned-stock-rotation-manager/06.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "ba2a68f0"
+ }
+]
