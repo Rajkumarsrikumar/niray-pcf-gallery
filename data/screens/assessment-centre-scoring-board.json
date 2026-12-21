@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/assessment-centre-scoring-board/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Clash solved",
+  "mobile": false,
+  "v": "99a93b3d"
+ },
+ {
+  "src": "/screens/assessment-centre-scoring-board/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Overview",
+  "mobile": true,
+  "v": "858f7ef7"
+ },
+ {
+  "src": "/screens/assessment-centre-scoring-board/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Sheet",
+  "mobile": true,
+  "v": "6e15877a"
+ },
+ {
+  "src": "/screens/assessment-centre-scoring-board/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Scoring filtered grouped",
+  "mobile": false,
+  "v": "e031c037"
+ },
+ {
+  "src": "/screens/assessment-centre-scoring-board/05.webp",
+  "w": 1364,
+  "h": 1150,
+  "caption": "Candidate ratings",
+  "mobile": false,
+  "v": "c70e7598"
+ },
+ {
+  "src": "/screens/assessment-centre-scoring-board/06.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Assessors",
+  "mobile": false,
+  "v": "74e0a340"
+ }
+]

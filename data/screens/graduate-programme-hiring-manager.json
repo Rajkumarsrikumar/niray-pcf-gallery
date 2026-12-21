@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/graduate-programme-hiring-manager/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Candidates",
+  "mobile": false,
+  "v": "8f4a86fb"
+ },
+ {
+  "src": "/screens/graduate-programme-hiring-manager/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Overview",
+  "mobile": true,
+  "v": "841d6bcf"
+ },
+ {
+  "src": "/screens/graduate-programme-hiring-manager/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Bulk invite",
+  "mobile": false,
+  "v": "51d70d09"
+ },
+ {
+  "src": "/screens/graduate-programme-hiring-manager/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Bulk skipped",
+  "mobile": false,
+  "v": "600092d1"
+ },
+ {
+  "src": "/screens/graduate-programme-hiring-manager/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Move to other day",
+  "mobile": false,
+  "v": "45ae3042"
+ },
+ {
+  "src": "/screens/graduate-programme-hiring-manager/06.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Offer needs reason",
+  "mobile": false,
+  "v": "a96bfa28"
+ }
+]
