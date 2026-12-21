@@ -7740,7 +7740,7 @@
   "industry": "Recruitment & Staffing",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 18,
+  "componentsBuilt": 23,
   "price": null,
   "components": [
    {
@@ -7872,35 +7872,35 @@
    {
     "order": 19,
     "component": "RecruiterDeskActivityBoard",
-    "slug": null,
+    "slug": "recruiter-desk-activity-board",
     "subCategory": "Front office",
     "status": "planned"
    },
    {
     "order": 20,
     "component": "ExecutiveSearchLonglistBuilder",
-    "slug": null,
+    "slug": "executive-search-longlist-builder",
     "subCategory": "Front office",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "GraduateProgrammeHiringManager",
-    "slug": null,
+    "slug": "graduate-programme-hiring-manager",
     "subCategory": "Front office",
     "status": "planned"
    },
    {
     "order": 22,
     "component": "AssessmentCentreScoringBoard",
-    "slug": null,
+    "slug": "assessment-centre-scoring-board",
     "subCategory": "Front office",
     "status": "planned"
    },
    {
     "order": 23,
     "component": "ContractorStatusDeterminationDesk",
-    "slug": null,
+    "slug": "contractor-status-determination-desk",
     "subCategory": "Back office",
     "status": "planned"
    },

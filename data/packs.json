@@ -4595,6 +4595,26 @@
    {
     "slug": "start-no-show-replacement-desk",
     "subCategory": "Middle office"
+   },
+   {
+    "slug": "recruiter-desk-activity-board",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "executive-search-longlist-builder",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "graduate-programme-hiring-manager",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "assessment-centre-scoring-board",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "contractor-status-determination-desk",
+    "subCategory": "Back office"
    }
   ],
   "price": null

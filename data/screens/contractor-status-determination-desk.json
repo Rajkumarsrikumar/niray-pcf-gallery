@@ -1,0 +1,42 @@
+[
+ {
+  "src": "/screens/contractor-status-determination-desk/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Send statement",
+  "mobile": false,
+  "v": "7e9f72ba"
+ },
+ {
+  "src": "/screens/contractor-status-determination-desk/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Facts",
+  "mobile": true,
+  "v": "4fe1650f"
+ },
+ {
+  "src": "/screens/contractor-status-determination-desk/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "a217c781"
+ },
+ {
+  "src": "/screens/contractor-status-determination-desk/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "New check required",
+  "mobile": false,
+  "v": "23f106fb"
+ },
+ {
+  "src": "/screens/contractor-status-determination-desk/05.webp",
+  "w": 318,
+  "h": 640,
+  "caption": "To do",
+  "mobile": true,
+  "v": "7ec65ab5"
+ }
+]

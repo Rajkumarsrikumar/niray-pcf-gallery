@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/recruiter-desk-activity-board/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Week counting",
+  "mobile": false,
+  "v": "e02a0647"
+ },
+ {
+  "src": "/screens/recruiter-desk-activity-board/02.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Hand in comment",
+  "mobile": false,
+  "v": "d2b4ab5e"
+ },
+ {
+  "src": "/screens/recruiter-desk-activity-board/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Team",
+  "mobile": false,
+  "v": "7882087c"
+ },
+ {
+  "src": "/screens/recruiter-desk-activity-board/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Ratios",
+  "mobile": false,
+  "v": "cb090c5d"
+ },
+ {
+  "src": "/screens/recruiter-desk-activity-board/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "What it takes",
+  "mobile": false,
+  "v": "8c27c217"
+ },
+ {
+  "src": "/screens/recruiter-desk-activity-board/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Ratios",
+  "mobile": true,
+  "v": "9883f1ed"
+ }
+]

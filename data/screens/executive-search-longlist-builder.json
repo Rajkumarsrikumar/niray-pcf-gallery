@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/executive-search-longlist-builder/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Late milestones",
+  "mobile": false,
+  "v": "a80fba83"
+ },
+ {
+  "src": "/screens/executive-search-longlist-builder/02.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Milestone needs note",
+  "mobile": false,
+  "v": "20a50d8f"
+ },
+ {
+  "src": "/screens/executive-search-longlist-builder/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Company detail",
+  "mobile": false,
+  "v": "16e25db0"
+ },
+ {
+  "src": "/screens/executive-search-longlist-builder/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "People filtered grouped",
+  "mobile": false,
+  "v": "827cdbba"
+ },
+ {
+  "src": "/screens/executive-search-longlist-builder/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Bulk privacy note",
+  "mobile": false,
+  "v": "ff6da55a"
+ },
+ {
+  "src": "/screens/executive-search-longlist-builder/06.webp",
+  "w": 318,
+  "h": 640,
+  "caption": "Assess",
+  "mobile": true,
+  "v": "578d7420"
+ }
+]
