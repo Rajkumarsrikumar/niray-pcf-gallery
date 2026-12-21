@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/chemical-material-approval-gateway/01.webp",
+  "w": 945,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "7ddab3bb"
+ },
+ {
+  "src": "/screens/chemical-material-approval-gateway/02.webp",
+  "w": 945,
+  "h": 900,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "d5ea8c8b"
+ },
+ {
+  "src": "/screens/chemical-material-approval-gateway/03.webp",
+  "w": 945,
+  "h": 900,
+  "caption": "Board refused move toast",
+  "mobile": false,
+  "v": "5db4f09a"
+ },
+ {
+  "src": "/screens/chemical-material-approval-gateway/04.webp",
+  "w": 945,
+  "h": 900,
+  "caption": "Review matrix",
+  "mobile": false,
+  "v": "6fb1fb8f"
+ },
+ {
+  "src": "/screens/chemical-material-approval-gateway/05.webp",
+  "w": 945,
+  "h": 900,
+  "caption": "Approved detail undo toast",
+  "mobile": false,
+  "v": "1184999c"
+ },
+ {
+  "src": "/screens/chemical-material-approval-gateway/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "bbecab67"
+ }
+]

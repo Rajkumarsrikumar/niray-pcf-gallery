@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/index-linked-price-contract-manager/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "IndexLinkedPriceContractManager hero",
+  "mobile": false,
+  "v": "c49a5866"
+ },
+ {
+  "src": "/screens/index-linked-price-contract-manager/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "IndexLinkedPriceContractManager",
+  "mobile": true,
+  "v": "05a33a07"
+ }
+]

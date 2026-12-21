@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/engine-shop-visit-planner/01.webp",
+  "w": 1050,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "05a6f446"
+ },
+ {
+  "src": "/screens/engine-shop-visit-planner/02.webp",
+  "w": 371,
+  "h": 752,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "6ddf5a3e"
+ },
+ {
+  "src": "/screens/engine-shop-visit-planner/03.webp",
+  "w": 371,
+  "h": 752,
+  "caption": "Engines",
+  "mobile": true,
+  "v": "9c538978"
+ },
+ {
+  "src": "/screens/engine-shop-visit-planner/04.webp",
+  "w": 1050,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "52b5b2d9"
+ },
+ {
+  "src": "/screens/engine-shop-visit-planner/05.webp",
+  "w": 1050,
+  "h": 860,
+  "caption": "Spare cover",
+  "mobile": false,
+  "v": "142a1c8c"
+ },
+ {
+  "src": "/screens/engine-shop-visit-planner/06.webp",
+  "w": 1050,
+  "h": 860,
+  "caption": "Detail past llp limit",
+  "mobile": false,
+  "v": "e033f067"
+ }
+]

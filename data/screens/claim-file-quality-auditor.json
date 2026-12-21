@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/claim-file-quality-auditor/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "ClaimFileQualityAuditor hero",
+  "mobile": false,
+  "v": "b2862eae"
+ },
+ {
+  "src": "/screens/claim-file-quality-auditor/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "ClaimFileQualityAuditor",
+  "mobile": true,
+  "v": "e908be07"
+ }
+]

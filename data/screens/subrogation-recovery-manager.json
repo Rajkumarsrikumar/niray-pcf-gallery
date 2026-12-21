@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/subrogation-recovery-manager/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Payment above outstanding",
+  "mobile": false,
+  "v": "8a85a9f1"
+ },
+ {
+  "src": "/screens/subrogation-recovery-manager/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Carriers",
+  "mobile": true,
+  "v": "47ca1660"
+ },
+ {
+  "src": "/screens/subrogation-recovery-manager/03.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Bulk unanswered selected",
+  "mobile": false,
+  "v": "89751438"
+ },
+ {
+  "src": "/screens/subrogation-recovery-manager/04.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Write off approval required",
+  "mobile": false,
+  "v": "0b59823d"
+ },
+ {
+  "src": "/screens/subrogation-recovery-manager/05.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Delete confirm",
+  "mobile": false,
+  "v": "f56f7e32"
+ },
+ {
+  "src": "/screens/subrogation-recovery-manager/06.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Own labels malformed config",
+  "mobile": false,
+  "v": "9c03fde0"
+ }
+]

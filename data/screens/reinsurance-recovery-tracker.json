@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/reinsurance-recovery-tracker/01.webp",
+  "w": 1012,
+  "h": 894,
+  "caption": "Hero",
+  "mobile": false,
+  "v": "58f0440b"
+ },
+ {
+  "src": "/screens/reinsurance-recovery-tracker/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Overview",
+  "mobile": true,
+  "v": "fd6fea04"
+ }
+]

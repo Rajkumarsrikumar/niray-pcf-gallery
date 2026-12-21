@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/additional-living-expense-tracker/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "AdditionalLivingExpenseTracker hero",
+  "mobile": false,
+  "v": "925d7310"
+ },
+ {
+  "src": "/screens/additional-living-expense-tracker/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "AdditionalLivingExpenseTracker",
+  "mobile": true,
+  "v": "64f525ae"
+ }
+]

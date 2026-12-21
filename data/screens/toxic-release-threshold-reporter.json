@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/toxic-release-threshold-reporter/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Release estimates required",
+  "mobile": false,
+  "v": "6aa088f1"
+ },
+ {
+  "src": "/screens/toxic-release-threshold-reporter/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Home",
+  "mobile": true,
+  "v": "1b707824"
+ },
+ {
+  "src": "/screens/toxic-release-threshold-reporter/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "486d3e6c"
+ },
+ {
+  "src": "/screens/toxic-release-threshold-reporter/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Copy to next year duplicate",
+  "mobile": false,
+  "v": "8a1f038e"
+ },
+ {
+  "src": "/screens/toxic-release-threshold-reporter/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Sample csv threshold check",
+  "mobile": false,
+  "v": "3a26b858"
+ },
+ {
+  "src": "/screens/toxic-release-threshold-reporter/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Sample csv facilities",
+  "mobile": false,
+  "v": "08b9bfdb"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/returnable-container-tracker/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "ReturnableContainerTracker hero",
+  "mobile": false,
+  "v": "847a885d"
+ },
+ {
+  "src": "/screens/returnable-container-tracker/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "ReturnableContainerTracker",
+  "mobile": true,
+  "v": "58933286"
+ }
+]

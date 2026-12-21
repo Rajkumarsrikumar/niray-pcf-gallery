@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/hangar-slot-capacity-planner/01.webp",
+  "w": 1019,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "b48fa6d8"
+ },
+ {
+  "src": "/screens/hangar-slot-capacity-planner/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "bf2639ca"
+ },
+ {
+  "src": "/screens/hangar-slot-capacity-planner/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Bay list",
+  "mobile": true,
+  "v": "5eb9dedd"
+ },
+ {
+  "src": "/screens/hangar-slot-capacity-planner/04.webp",
+  "w": 1019,
+  "h": 900,
+  "caption": "Bay plan selected overlap",
+  "mobile": false,
+  "v": "73897c61"
+ },
+ {
+  "src": "/screens/hangar-slot-capacity-planner/05.webp",
+  "w": 1019,
+  "h": 900,
+  "caption": "After drag reschedule",
+  "mobile": false,
+  "v": "3c2f8cad"
+ },
+ {
+  "src": "/screens/hangar-slot-capacity-planner/06.webp",
+  "w": 1019,
+  "h": 900,
+  "caption": "Visit board",
+  "mobile": false,
+  "v": "833e0025"
+ }
+]

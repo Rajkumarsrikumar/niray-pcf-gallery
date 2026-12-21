@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/shelf-life-retest-manager/01.webp",
+  "w": 1366,
+  "h": 861,
+  "caption": "ShelfLifeRetestManager hero",
+  "mobile": false,
+  "v": "8632d3e0"
+ },
+ {
+  "src": "/screens/shelf-life-retest-manager/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "ShelfLifeRetestManager",
+  "mobile": true,
+  "v": "4cc5cfdf"
+ }
+]

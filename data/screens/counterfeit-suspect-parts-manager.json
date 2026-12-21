@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/counterfeit-suspect-parts-manager/01.webp",
+  "w": 961,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "55b96d7a"
+ },
+ {
+  "src": "/screens/counterfeit-suspect-parts-manager/02.webp",
+  "w": 357,
+  "h": 700,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "a7b935ce"
+ },
+ {
+  "src": "/screens/counterfeit-suspect-parts-manager/03.webp",
+  "w": 357,
+  "h": 700,
+  "caption": "Cases",
+  "mobile": true,
+  "v": "9302c979"
+ },
+ {
+  "src": "/screens/counterfeit-suspect-parts-manager/04.webp",
+  "w": 961,
+  "h": 860,
+  "caption": "Cases",
+  "mobile": false,
+  "v": "724f9ad2"
+ },
+ {
+  "src": "/screens/counterfeit-suspect-parts-manager/05.webp",
+  "w": 961,
+  "h": 860,
+  "caption": "Late overdue",
+  "mobile": false,
+  "v": "ece8cd92"
+ },
+ {
+  "src": "/screens/counterfeit-suspect-parts-manager/06.webp",
+  "w": 961,
+  "h": 860,
+  "caption": "Grouped by supplier",
+  "mobile": false,
+  "v": "b7c38704"
+ }
+]

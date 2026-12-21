@@ -5536,210 +5536,210 @@
    {
     "order": 1,
     "component": "TechLogDeferredDefectManager",
-    "slug": null,
+    "slug": "tech-log-deferred-defect-manager",
     "subCategory": "Line Maintenance",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "AirworthinessDirectiveComplianceTracker",
-    "slug": null,
+    "slug": "ad-compliance-tracker",
     "subCategory": "Continuing Airworthiness",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "LifeLimitedPartsBackToBirthTracker",
-    "slug": null,
+    "slug": "llp-back-to-birth-tracker",
     "subCategory": "Continuing Airworthiness",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "AircraftMaintenanceForecastPlanner",
-    "slug": null,
+    "slug": "aircraft-maintenance-forecast-planner",
     "subCategory": "Maintenance Planning",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "MaintenanceTaskCardManager",
-    "slug": null,
+    "slug": "maintenance-task-card-manager",
     "subCategory": "Base Maintenance",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "AogPartsRecoveryDesk",
-    "slug": null,
+    "slug": "aog-parts-recovery-desk",
     "subCategory": "Materials & Supply",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "RotableRepairOrderTracker",
-    "slug": null,
+    "slug": "rotable-repair-order-tracker",
     "subCategory": "Materials & Supply",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "EngineShopVisitPlanner",
-    "slug": null,
+    "slug": "engine-shop-visit-planner",
     "subCategory": "Powerplant",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "CertifyingStaffAuthorisationManager",
-    "slug": null,
+    "slug": "certifying-staff-authorisation-manager",
     "subCategory": "Quality & Compliance",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "ItarExportAuthorizationTracker",
-    "slug": null,
+    "slug": "itar-export-authorization-tracker",
     "subCategory": "Defence Compliance",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "CmmcPoamRemediationTracker",
-    "slug": null,
+    "slug": "cmmc-poam-remediation-tracker",
     "subCategory": "Defence Compliance",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "CounterfeitSuspectPartsManager",
-    "slug": null,
+    "slug": "counterfeit-suspect-parts-manager",
     "subCategory": "Quality & Compliance",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "FodPreventionWalkLog",
-    "slug": null,
+    "slug": "fod-prevention-walk-log",
     "subCategory": "Safety",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "ToolCribControlManager",
-    "slug": null,
+    "slug": "tool-crib-control-manager",
     "subCategory": "Base Maintenance",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "CdrlDeliverableTracker",
-    "slug": null,
+    "slug": "cdrl-deliverable-tracker",
     "subCategory": "Defence Programmes",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "GovernmentPropertyRegister",
-    "slug": null,
+    "slug": "government-property-register",
     "subCategory": "Defence Programmes",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "EarnedValueControlAccountConsole",
-    "slug": null,
+    "slug": "earned-value-control-account-console",
     "subCategory": "Defence Programmes",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "ProgramRiskOpportunityRegister",
-    "slug": null,
+    "slug": "program-risk-opportunity-register",
     "subCategory": "Defence Programmes",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "NadcapSpecialProcessTracker",
-    "slug": null,
+    "slug": "nadcap-special-process-tracker",
     "subCategory": "Manufacturing Quality",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "FlightTestPointCardManager",
-    "slug": null,
+    "slug": "flight-test-point-card-manager",
     "subCategory": "Engineering",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "SparesProvisioningPlanner",
-    "slug": null,
+    "slug": "spares-provisioning-planner",
     "subCategory": "Integrated Logistics",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "ComponentReliabilityMonitor",
-    "slug": null,
+    "slug": "component-reliability-monitor",
     "subCategory": "Reliability",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "HangarSlotCapacityPlanner",
-    "slug": null,
+    "slug": "hangar-slot-capacity-planner",
     "subCategory": "Maintenance Planning",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "CompositeMaterialOutTimeTracker",
-    "slug": null,
+    "slug": "composite-material-out-time-tracker",
     "subCategory": "Manufacturing",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "OffsetObligationTracker",
-    "slug": null,
+    "slug": "offset-obligation-tracker",
     "subCategory": "Defence Programmes",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "AircraftWeightBalanceManager",
-    "slug": null,
+    "slug": "aircraft-weight-balance-manager",
     "subCategory": "Continuing Airworthiness",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "DfarsClauseFlowdownTracker",
-    "slug": null,
+    "slug": "dfars-clause-flowdown-tracker",
     "subCategory": "Defence Compliance",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "AircraftLeaseRedeliveryAuditor",
-    "slug": null,
+    "slug": "aircraft-lease-redelivery-auditor",
     "subCategory": "Asset Management",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "MroQuoteWorkscopeBuilder",
-    "slug": null,
+    "slug": "mro-quote-workscope-builder",
     "subCategory": "Commercial MRO",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "ConfigurationBaselineChangeBoard",
-    "slug": null,
+    "slug": "configuration-baseline-change-board",
     "subCategory": "Engineering",
     "status": "pending-sync"
    }
@@ -5757,77 +5757,77 @@
    {
     "order": 1,
     "component": "SdsAuthoringRevisionManager",
-    "slug": null,
+    "slug": "sds-authoring-revision-manager",
     "subCategory": "Product Stewardship",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "ChemicalMaterialApprovalGateway",
-    "slug": null,
+    "slug": "chemical-material-approval-gateway",
     "subCategory": "EHS",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "FormulationVersionManager",
-    "slug": null,
+    "slug": "formulation-version-manager",
     "subCategory": "R&D / Formulation",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "CertificateOfAnalysisBuilder",
-    "slug": null,
+    "slug": "certificate-of-analysis-builder",
     "subCategory": "Quality",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "QcLabSampleWorkbench",
-    "slug": null,
+    "slug": "qc-lab-sample-workbench",
     "subCategory": "Quality",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "RegulatoryListScreeningConsole",
-    "slug": null,
+    "slug": "regulatory-list-screening-console",
     "subCategory": "Product Stewardship",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "CustomerComplianceRequestDesk",
-    "slug": null,
+    "slug": "customer-compliance-request-desk",
     "subCategory": "Product Stewardship",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "GhsLabelElementsComposer",
-    "slug": null,
+    "slug": "ghs-label-elements-composer",
     "subCategory": "Product Stewardship",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "ReachRegistrationDossierTracker",
-    "slug": null,
+    "slug": "reach-registration-dossier-tracker",
     "subCategory": "Regulatory",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "HazardousStorageSegregationPlanner",
-    "slug": null,
+    "slug": "hazardous-storage-segregation-planner",
     "subCategory": "EHS",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "BatchTicketDispensingConsole",
-    "slug": null,
+    "slug": "batch-ticket-dispensing-console",
     "subCategory": "Production",
     "status": "pending-sync"
    },
@@ -5841,126 +5841,126 @@
    {
     "order": 13,
     "component": "EquipmentCleaningChangeoverMatrix",
-    "slug": null,
+    "slug": "equipment-cleaning-changeover-matrix",
     "subCategory": "Production",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "ReturnableContainerTracker",
-    "slug": null,
+    "slug": "returnable-container-tracker",
     "subCategory": "Logistics",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "RailcarIsoTankFleetManager",
-    "slug": null,
+    "slug": "railcar-iso-tank-fleet-manager",
     "subCategory": "Logistics",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "HazardousWasteAccumulationTracker",
-    "slug": null,
+    "slug": "hazardous-waste-accumulation-tracker",
     "subCategory": "Environmental",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "EmissionsPermitLimitTracker",
-    "slug": null,
+    "slug": "emissions-permit-limit-tracker",
     "subCategory": "Environmental",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "ToxicReleaseThresholdReporter",
-    "slug": null,
+    "slug": "toxic-release-threshold-reporter",
     "subCategory": "Environmental",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "PressureReliefDeviceRegister",
-    "slug": null,
+    "slug": "pressure-relief-device-register",
     "subCategory": "Mechanical Integrity",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "SafetyBypassInhibitRegister",
-    "slug": null,
+    "slug": "safety-bypass-inhibit-register",
     "subCategory": "Process Safety",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "AlarmRationalizationWorkbench",
-    "slug": null,
+    "slug": "alarm-rationalization-workbench",
     "subCategory": "Process Safety",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "IncomingMaterialCoaVerifier",
-    "slug": null,
+    "slug": "incoming-material-coa-verifier",
     "subCategory": "Quality",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "SalesRestrictionScreeningDesk",
-    "slug": null,
+    "slug": "sales-restriction-screening-desk",
     "subCategory": "Commercial Compliance",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "IndexLinkedPriceContractManager",
-    "slug": null,
+    "slug": "index-linked-price-contract-manager",
     "subCategory": "Commercial",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "TollManufacturingJobTracker",
-    "slug": null,
+    "slug": "toll-manufacturing-job-tracker",
     "subCategory": "Production",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "ProductSampleRequestManager",
-    "slug": null,
+    "slug": "product-sample-request-manager",
     "subCategory": "Sales / Technical Service",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "PilotPlantTrialManager",
-    "slug": null,
+    "slug": "pilot-plant-trial-manager",
     "subCategory": "R&D",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "ChemicalExposureMonitoringPlanner",
-    "slug": null,
+    "slug": "chemical-exposure-monitoring-planner",
     "subCategory": "Industrial Hygiene",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "CatalystLifecycleTracker",
-    "slug": null,
+    "slug": "catalyst-lifecycle-tracker",
     "subCategory": "Production",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "ShelfLifeRetestManager",
-    "slug": null,
+    "slug": "shelf-life-retest-manager",
     "subCategory": "Quality",
     "status": "pending-sync"
    }
@@ -5978,210 +5978,210 @@
    {
     "order": 1,
     "component": "AdjusterAssignmentCapacityBoard",
-    "slug": null,
+    "slug": "adjuster-assignment-capacity-board",
     "subCategory": "Claims Operations",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "SubrogationRecoveryManager",
-    "slug": null,
+    "slug": "subrogation-recovery-manager",
     "subCategory": "Recovery",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "SiuFraudReferralDesk",
-    "slug": null,
+    "slug": "siu-fraud-referral-desk",
     "subCategory": "Fraud",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "CatastropheEventCommandCentre",
-    "slug": null,
+    "slug": "catastrophe-event-command-centre",
     "subCategory": "Catastrophe",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "TotalLossSalvageManager",
-    "slug": null,
+    "slug": "total-loss-salvage-manager",
     "subCategory": "Auto Claims",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "ClaimPaymentAuthorityConsole",
-    "slug": null,
+    "slug": "claim-payment-authority-console",
     "subCategory": "Claims Finance",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "ClaimRegulatoryDeadlineMonitor",
-    "slug": null,
+    "slug": "claim-regulatory-deadline-monitor",
     "subCategory": "Compliance",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "ClaimTriageSegmentationConsole",
-    "slug": null,
+    "slug": "claim-triage-segmentation-console",
     "subCategory": "Claims Operations",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "ClaimVendorPanelDispatcher",
-    "slug": null,
+    "slug": "claim-vendor-panel-dispatcher",
     "subCategory": "Vendor Management",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "CoverageReservationOfRightsManager",
-    "slug": null,
+    "slug": "coverage-reservation-of-rights-manager",
     "subCategory": "Coverage",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "ReinsuranceRecoveryTracker",
-    "slug": null,
+    "slug": "reinsurance-recovery-tracker",
     "subCategory": "Reinsurance",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "LargeLossReportingConsole",
-    "slug": null,
+    "slug": "large-loss-reporting-console",
     "subCategory": "Claims Management",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "ClaimFileQualityAuditor",
-    "slug": null,
+    "slug": "claim-file-quality-auditor",
     "subCategory": "Quality",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "AdditionalLivingExpenseTracker",
-    "slug": null,
+    "slug": "additional-living-expense-tracker",
     "subCategory": "Property Claims",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "RentalCarCoordinationDesk",
-    "slug": null,
+    "slug": "rental-car-coordination-desk",
     "subCategory": "Auto Claims",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "WorkersCompReturnToWorkTracker",
-    "slug": null,
+    "slug": "workers-comp-return-to-work-tracker",
     "subCategory": "Workers Compensation",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "PolicyholderClaimStatusPortal",
-    "slug": null,
+    "slug": "policyholder-claim-status-portal",
     "subCategory": "Customer Experience",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "ClaimDiaryTaskManager",
-    "slug": null,
+    "slug": "claim-diary-task-manager",
     "subCategory": "Claims Operations",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "IndependentAdjusterInvoiceReviewer",
-    "slug": null,
+    "slug": "independent-adjuster-invoice-reviewer",
     "subCategory": "Claims Expense",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "WaterMitigationJobTracker",
-    "slug": null,
+    "slug": "water-mitigation-job-tracker",
     "subCategory": "Property Claims",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "SupplementApprovalQueue",
-    "slug": null,
+    "slug": "supplement-approval-queue",
     "subCategory": "Auto Claims",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "ClaimDenialAppealManager",
-    "slug": null,
+    "slug": "claim-denial-appeal-manager",
     "subCategory": "Disputes",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "LiabilityDeterminationWorkbench",
-    "slug": null,
+    "slug": "liability-determination-workbench",
     "subCategory": "Liability Claims",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "LifeDeathClaimProcessor",
-    "slug": null,
+    "slug": "life-death-claim-processor",
     "subCategory": "Life Claims",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "DisabilityIncomeClaimTracker",
-    "slug": null,
+    "slug": "disability-income-claim-tracker",
     "subCategory": "Disability Claims",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "CyberIncidentClaimCoordinator",
-    "slug": null,
+    "slug": "cyber-incident-claim-coordinator",
     "subCategory": "Specialty Claims",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "PetInsuranceClaimProcessor",
-    "slug": null,
+    "slug": "pet-insurance-claim-processor",
     "subCategory": "Specialty Claims",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "DeviceInsuranceClaimDesk",
-    "slug": null,
+    "slug": "device-insurance-claim-desk",
     "subCategory": "Specialty Claims",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "TravelClaimAssessmentDesk",
-    "slug": null,
+    "slug": "travel-claim-assessment-desk",
     "subCategory": "Specialty Claims",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "OpenClaimInventoryReviewer",
-    "slug": null,
+    "slug": "open-claim-inventory-reviewer",
     "subCategory": "Claims Management",
     "status": "pending-sync"
    }
@@ -6199,7 +6199,7 @@
    {
     "order": 1,
     "component": "PortCallCoordinationHub",
-    "slug": null,
+    "slug": "port-call-coordination-hub",
     "subCategory": "Port Operations",
     "status": "pending-sync"
    },

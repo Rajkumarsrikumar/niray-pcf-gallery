@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/pressure-relief-device-register/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "594f8e4e"
+ },
+ {
+  "src": "/screens/pressure-relief-device-register/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Schedule",
+  "mobile": true,
+  "v": "396d66e5"
+ },
+ {
+  "src": "/screens/pressure-relief-device-register/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Workshop",
+  "mobile": true,
+  "v": "fc9ba3ef"
+ },
+ {
+  "src": "/screens/pressure-relief-device-register/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "d8917151"
+ },
+ {
+  "src": "/screens/pressure-relief-device-register/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Created device detail",
+  "mobile": false,
+  "v": "298fef29"
+ },
+ {
+  "src": "/screens/pressure-relief-device-register/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Dashboard after workflow",
+  "mobile": false,
+  "v": "5ccd7950"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/hazardous-waste-accumulation-tracker/01.webp",
+  "w": 1351,
+  "h": 860,
+  "caption": "Area panel satellite volume",
+  "mobile": false,
+  "v": "63980f3d"
+ },
+ {
+  "src": "/screens/hazardous-waste-accumulation-tracker/02.webp",
+  "w": 1351,
+  "h": 860,
+  "caption": "Inspection checklist validation",
+  "mobile": false,
+  "v": "679e20a2"
+ },
+ {
+  "src": "/screens/hazardous-waste-accumulation-tracker/03.webp",
+  "w": 1351,
+  "h": 860,
+  "caption": "Mark validation",
+  "mobile": false,
+  "v": "ce9bfbc2"
+ },
+ {
+  "src": "/screens/hazardous-waste-accumulation-tracker/04.webp",
+  "w": 1351,
+  "h": 860,
+  "caption": "Label preview",
+  "mobile": false,
+  "v": "767ca2c3"
+ },
+ {
+  "src": "/screens/hazardous-waste-accumulation-tracker/05.webp",
+  "w": 1351,
+  "h": 860,
+  "caption": "Minimisation",
+  "mobile": false,
+  "v": "11ffec94"
+ },
+ {
+  "src": "/screens/hazardous-waste-accumulation-tracker/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Trends",
+  "mobile": true,
+  "v": "f9af48e4"
+ }
+]

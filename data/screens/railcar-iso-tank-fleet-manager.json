@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/railcar-iso-tank-fleet-manager/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Customer units",
+  "mobile": false,
+  "v": "5b928301"
+ },
+ {
+  "src": "/screens/railcar-iso-tank-fleet-manager/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Demurrage",
+  "mobile": true,
+  "v": "932fc7c9"
+ },
+ {
+  "src": "/screens/railcar-iso-tank-fleet-manager/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Home",
+  "mobile": true,
+  "v": "8fdab090"
+ },
+ {
+  "src": "/screens/railcar-iso-tank-fleet-manager/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Fleet board",
+  "mobile": false,
+  "v": "175e697d"
+ },
+ {
+  "src": "/screens/railcar-iso-tank-fleet-manager/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Release loaded",
+  "mobile": false,
+  "v": "4ba88db4"
+ },
+ {
+  "src": "/screens/railcar-iso-tank-fleet-manager/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Issue certificate validation",
+  "mobile": false,
+  "v": "dc73f01c"
+ }
+]

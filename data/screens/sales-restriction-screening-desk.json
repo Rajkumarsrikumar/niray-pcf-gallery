@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/sales-restriction-screening-desk/01.webp",
+  "w": 746,
+  "h": 1584,
+  "caption": "Dashboard",
+  "mobile": false,
+  "v": "cf55114e"
+ },
+ {
+  "src": "/screens/sales-restriction-screening-desk/02.webp",
+  "w": 746,
+  "h": 1584,
+  "caption": "Queue cards",
+  "mobile": false,
+  "v": "6a398eac"
+ },
+ {
+  "src": "/screens/sales-restriction-screening-desk/03.webp",
+  "w": 746,
+  "h": 1584,
+  "caption": "Board",
+  "mobile": false,
+  "v": "32a2e14f"
+ },
+ {
+  "src": "/screens/sales-restriction-screening-desk/04.webp",
+  "w": 1338,
+  "h": 860,
+  "caption": "Status changed undo toast",
+  "mobile": false,
+  "v": "098db3aa"
+ },
+ {
+  "src": "/screens/sales-restriction-screening-desk/05.webp",
+  "w": 1338,
+  "h": 860,
+  "caption": "Licences drawdown",
+  "mobile": false,
+  "v": "de6aaab0"
+ },
+ {
+  "src": "/screens/sales-restriction-screening-desk/06.webp",
+  "w": 1338,
+  "h": 860,
+  "caption": "Bulk selection",
+  "mobile": false,
+  "v": "23abaa79"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/customer-compliance-request-desk/01.webp",
+  "w": 949,
+  "h": 900,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "0c8b5f6b"
+ },
+ {
+  "src": "/screens/customer-compliance-request-desk/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "38f844e2"
+ },
+ {
+  "src": "/screens/customer-compliance-request-desk/03.webp",
+  "w": 949,
+  "h": 900,
+  "caption": "Queue grouped assignee",
+  "mobile": false,
+  "v": "82778a12"
+ },
+ {
+  "src": "/screens/customer-compliance-request-desk/04.webp",
+  "w": 949,
+  "h": 900,
+  "caption": "Library outdated answer",
+  "mobile": false,
+  "v": "846f1ea9"
+ },
+ {
+  "src": "/screens/customer-compliance-request-desk/05.webp",
+  "w": 949,
+  "h": 900,
+  "caption": "Approve blocked outdated answer",
+  "mobile": false,
+  "v": "18f41f07"
+ },
+ {
+  "src": "/screens/customer-compliance-request-desk/06.webp",
+  "w": 949,
+  "h": 900,
+  "caption": "Independent approval rule",
+  "mobile": false,
+  "v": "60110e42"
+ }
+]

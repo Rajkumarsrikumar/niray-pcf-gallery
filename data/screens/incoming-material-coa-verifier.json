@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/incoming-material-coa-verifier/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Receipt detail",
+  "mobile": false,
+  "v": "1629299e"
+ },
+ {
+  "src": "/screens/incoming-material-coa-verifier/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Receipts",
+  "mobile": true,
+  "v": "f7fd2fe4"
+ },
+ {
+  "src": "/screens/incoming-material-coa-verifier/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Add receipt validation",
+  "mobile": false,
+  "v": "4d7c4c87"
+ },
+ {
+  "src": "/screens/incoming-material-coa-verifier/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Bulk release confirm",
+  "mobile": false,
+  "v": "3a98f919"
+ },
+ {
+  "src": "/screens/incoming-material-coa-verifier/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Needs attention by supplier",
+  "mobile": false,
+  "v": "813dcc9d"
+ },
+ {
+  "src": "/screens/incoming-material-coa-verifier/06.webp",
+  "w": 1364,
+  "h": 760,
+  "caption": "Own labels and rules",
+  "mobile": false,
+  "v": "8a3c9eba"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/tool-crib-control-manager/01.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "06c24cd6"
+ },
+ {
+  "src": "/screens/tool-crib-control-manager/02.webp",
+  "w": 357,
+  "h": 700,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "6f979f34"
+ },
+ {
+  "src": "/screens/tool-crib-control-manager/03.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Tools list",
+  "mobile": false,
+  "v": "c9866ed9"
+ },
+ {
+  "src": "/screens/tool-crib-control-manager/04.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Overdue returns",
+  "mobile": false,
+  "v": "6a78142b"
+ },
+ {
+  "src": "/screens/tool-crib-control-manager/05.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Shadow boards",
+  "mobile": false,
+  "v": "841e84cf"
+ },
+ {
+  "src": "/screens/tool-crib-control-manager/06.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Out by aircraft",
+  "mobile": false,
+  "v": "47300090"
+ }
+]
