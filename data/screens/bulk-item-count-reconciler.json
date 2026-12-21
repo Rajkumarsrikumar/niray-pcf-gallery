@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/bulk-item-count-reconciler/01.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Overview",
+  "mobile": false,
+  "v": "3b8f334e"
+ },
+ {
+  "src": "/screens/bulk-item-count-reconciler/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Loads",
+  "mobile": false,
+  "v": "beb97802"
+ },
+ {
+  "src": "/screens/bulk-item-count-reconciler/03.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Customer",
+  "mobile": false,
+  "v": "0a814405"
+ },
+ {
+  "src": "/screens/bulk-item-count-reconciler/04.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Portal check a delivery",
+  "mobile": false,
+  "v": "d62a10fe"
+ },
+ {
+  "src": "/screens/bulk-item-count-reconciler/05.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Overview due and losses",
+  "mobile": false,
+  "v": "ee43be59"
+ },
+ {
+  "src": "/screens/bulk-item-count-reconciler/06.webp",
+  "w": 477,
+  "h": 960,
+  "caption": "Differences",
+  "mobile": true,
+  "v": "42a9817c"
+ }
+]

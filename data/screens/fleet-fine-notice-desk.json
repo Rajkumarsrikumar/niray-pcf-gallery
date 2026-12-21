@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/fleet-fine-notice-desk/01.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "FleetFineNoticeDesk hero",
+  "mobile": false,
+  "v": "16c41d67"
+ },
+ {
+  "src": "/screens/fleet-fine-notice-desk/02.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "FleetFineNoticeDesk",
+  "mobile": false,
+  "v": "dd956fa1"
+ }
+]

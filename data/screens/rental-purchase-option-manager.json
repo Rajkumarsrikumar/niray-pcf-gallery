@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/rental-purchase-option-manager/01.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Overview",
+  "mobile": false,
+  "v": "21dd6275"
+ },
+ {
+  "src": "/screens/rental-purchase-option-manager/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "9761b582"
+ },
+ {
+  "src": "/screens/rental-purchase-option-manager/03.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Decisions",
+  "mobile": false,
+  "v": "99671f5c"
+ },
+ {
+  "src": "/screens/rental-purchase-option-manager/04.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Customer",
+  "mobile": false,
+  "v": "7a93e05f"
+ },
+ {
+  "src": "/screens/rental-purchase-option-manager/05.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "4395b9eb"
+ },
+ {
+  "src": "/screens/rental-purchase-option-manager/06.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Approval refused",
+  "mobile": false,
+  "v": "3470cb34"
+ }
+]

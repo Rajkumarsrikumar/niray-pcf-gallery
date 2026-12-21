@@ -29,6 +29,23 @@ export const theme: Record<string, Theme> = {
   Pharmaceuticals: { color: "#5A6FB5", on: "#FFFFFF", soft: "#ECEFF8", icon: "shield", blurb: "GMP quality, clinical trials, regulatory and medical affairs." },
   "Sports & Fitness": { color: "#2E9E5B", on: "#FFFFFF", soft: "#E5F4EB", icon: "check", blurb: "Clubs, squads, athletes, gyms and match-day operations." },
   "Oil & Gas": { color: "#40464F", on: "#FFFFFF", soft: "#ECEDEE", icon: "layers", blurb: "Wells, drilling, production, pipelines and process safety." },
+  "Construction Equipment Rental": { color: "#9C5A12", on: "#FFFFFF", soft: "#F6ECE2", icon: "box", blurb: "Rental fleet, quotes, deliveries, off-hire and billing." },
+  "Pension & Retirement Administration": { color: "#2C5F7C", on: "#FFFFFF", soft: "#E5EEF3", icon: "bank", blurb: "Member records, retirements, transfers, payroll and pension casework." },
+  "Funeral Services": { color: "#5C5470", on: "#FFFFFF", soft: "#EEEDF2", icon: "heart", blurb: "Arrangements, care of the deceased, cemeteries, preneed and aftercare." },
+  "Higher Education Research": { color: "#2B7A4B", on: "#FFFFFF", soft: "#E4F1E9", icon: "cap", blurb: "Grants, protocols, compliance, labs and research administration." },
+  "Public Safety & Emergency Services": { color: "#B8322A", on: "#FFFFFF", soft: "#F7E7E6", icon: "shield", blurb: "Incidents, crews, inspections, evidence and community safety." },
+  "Aerospace & Defence": { color: "#34495E", on: "#FFFFFF", soft: "#E8ECF0", icon: "layers", blurb: "Airworthiness, MRO, programme controls and export compliance." },
+  "Insurance Claims": { color: "#7A4E8C", on: "#FFFFFF", soft: "#F1EBF4", icon: "doc", blurb: "First notice of loss, adjusting, reserves, recoveries and fraud review." },
+  "Marine & Ports": { color: "#1F5F8B", on: "#FFFFFF", soft: "#E4EDF4", icon: "arrow", blurb: "Berths, vessel calls, terminals, port safety and marine services." },
+  "Food & Beverage": { color: "#C2571A", on: "#FFFFFF", soft: "#F9EDE5", icon: "cart", blurb: "Food safety, HACCP, allergens, batches and plant hygiene." },
+  "Defence Logistics": { color: "#4B5D3A", on: "#FFFFFF", soft: "#EDF0E9", icon: "box", blurb: "Supply, equipment accountability, maintenance and readiness." },
+  "Insurance Brokerage": { color: "#3D6B8E", on: "#FFFFFF", soft: "#E7EEF4", icon: "search", blurb: "Placements, renewals, client servicing and broker compliance." },
+  "Waste & Recycling": { color: "#4E8A3E", on: "#FFFFFF", soft: "#EAF3E8", icon: "check", blurb: "Collections, dispatch, recycling, compliance and customer service." },
+  "Veterinary Practices": { color: "#2A8C8C", on: "#FFFFFF", soft: "#E3F3F3", icon: "heart", blurb: "Patients, appointments, treatments, client care and practice compliance." },
+  "Dental Practices": { color: "#4A7FB5", on: "#FFFFFF", soft: "#E8F0F7", icon: "check", blurb: "Treatment plans, recalls, insurance, sterilisation and practice operations." },
+  "Chemicals": { color: "#7D6B1E", on: "#FFFFFF", soft: "#F3F0E3", icon: "shield", blurb: "Process safety, hazardous materials, quality and regulatory compliance." },
+  "Water & Wastewater": { color: "#1B7FA6", on: "#FFFFFF", soft: "#E3F1F6", icon: "bolt", blurb: "Treatment, networks, sampling, permits and field operations." },
+  "Vehicle Leasing & Fleet Management": { color: "#5D6D7E", on: "#FFFFFF", soft: "#EDEFF1", icon: "arrow", blurb: "Lease quotes, fleet operations, maintenance and end-of-contract." },
 };
 export const themeFor = (industry: string) => theme[industry] ?? theme["Cross-industry"];
 

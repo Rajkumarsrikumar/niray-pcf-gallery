@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/rental-quote-rate-desk/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "RentalQuoteRateDesk hero",
+  "mobile": false,
+  "v": "68403bb4"
+ },
+ {
+  "src": "/screens/rental-quote-rate-desk/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "RentalQuoteRateDesk",
+  "mobile": false,
+  "v": "9f8f275b"
+ }
+]

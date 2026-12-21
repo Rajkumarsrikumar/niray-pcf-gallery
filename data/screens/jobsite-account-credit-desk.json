@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/jobsite-account-credit-desk/01.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Overview",
+  "mobile": false,
+  "v": "1ce3b92f"
+ },
+ {
+  "src": "/screens/jobsite-account-credit-desk/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Contractor",
+  "mobile": false,
+  "v": "fc610edc"
+ },
+ {
+  "src": "/screens/jobsite-account-credit-desk/03.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Open applications",
+  "mobile": false,
+  "v": "406b3327"
+ },
+ {
+  "src": "/screens/jobsite-account-credit-desk/04.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Application opened",
+  "mobile": false,
+  "v": "8c4d04ee"
+ },
+ {
+  "src": "/screens/jobsite-account-credit-desk/05.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Approval needs a reason",
+  "mobile": false,
+  "v": "dd18b4c3"
+ },
+ {
+  "src": "/screens/jobsite-account-credit-desk/06.webp",
+  "w": 477,
+  "h": 960,
+  "caption": "Jobsites",
+  "mobile": true,
+  "v": "6ac42602"
+ }
+]

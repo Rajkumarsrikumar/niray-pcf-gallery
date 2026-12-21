@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/fleet-electrification-planner/01.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Dashboard demo",
+  "mobile": false,
+  "v": "b5744534"
+ },
+ {
+  "src": "/screens/fleet-electrification-planner/02.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Vehicles",
+  "mobile": false,
+  "v": "443cf5d8"
+ },
+ {
+  "src": "/screens/fleet-electrification-planner/03.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Check list",
+  "mobile": false,
+  "v": "a212e160"
+ },
+ {
+  "src": "/screens/fleet-electrification-planner/04.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Check",
+  "mobile": false,
+  "v": "a7181e66"
+ },
+ {
+  "src": "/screens/fleet-electrification-planner/05.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Waves",
+  "mobile": false,
+  "v": "878bb263"
+ },
+ {
+  "src": "/screens/fleet-electrification-planner/06.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "f08d91ba"
+ }
+]

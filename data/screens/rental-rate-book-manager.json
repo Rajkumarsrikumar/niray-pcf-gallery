@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/rental-rate-book-manager/01.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Overview",
+  "mobile": false,
+  "v": "99fa20e9"
+ },
+ {
+  "src": "/screens/rental-rate-book-manager/02.webp",
+  "w": 560,
+  "h": 1140,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "ecdc757d"
+ },
+ {
+  "src": "/screens/rental-rate-book-manager/03.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "One rate in the table",
+  "mobile": false,
+  "v": "56f9accd"
+ },
+ {
+  "src": "/screens/rental-rate-book-manager/04.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Against the market",
+  "mobile": false,
+  "v": "bfcb58dd"
+ },
+ {
+  "src": "/screens/rental-rate-book-manager/05.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Rate table on a later day",
+  "mobile": false,
+  "v": "5142c79e"
+ },
+ {
+  "src": "/screens/rental-rate-book-manager/06.webp",
+  "w": 477,
+  "h": 960,
+  "caption": "Rate table",
+  "mobile": true,
+  "v": "3e5980ff"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/maintenance-authorisation-desk/01.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "MaintenanceAuthorisationDesk hero",
+  "mobile": false,
+  "v": "a5d0f507"
+ },
+ {
+  "src": "/screens/maintenance-authorisation-desk/02.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "MaintenanceAuthorisationDesk",
+  "mobile": false,
+  "v": "840aff80"
+ }
+]

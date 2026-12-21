@@ -1,0 +1,42 @@
+[
+ {
+  "src": "/screens/fleet-replacement-capex-planner/01.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Approve several",
+  "mobile": false,
+  "v": "a6ecea92"
+ },
+ {
+  "src": "/screens/fleet-replacement-capex-planner/02.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Two lines",
+  "mobile": false,
+  "v": "83bcee3e"
+ },
+ {
+  "src": "/screens/fleet-replacement-capex-planner/03.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "Board",
+  "mobile": false,
+  "v": "3a05f6be"
+ },
+ {
+  "src": "/screens/fleet-replacement-capex-planner/04.webp",
+  "w": 1400,
+  "h": 923,
+  "caption": "One class",
+  "mobile": false,
+  "v": "1701c6cb"
+ },
+ {
+  "src": "/screens/fleet-replacement-capex-planner/05.webp",
+  "w": 1347,
+  "h": 1350,
+  "caption": "Approvals",
+  "mobile": false,
+  "v": "fb679b05"
+ }
+]
