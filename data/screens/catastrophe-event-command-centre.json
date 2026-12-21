@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/catastrophe-event-command-centre/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Claims drilled from heatmap",
+  "mobile": false,
+  "v": "bac7eaa9"
+ },
+ {
+  "src": "/screens/catastrophe-event-command-centre/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Claim",
+  "mobile": true,
+  "v": "14ea0b71"
+ },
+ {
+  "src": "/screens/catastrophe-event-command-centre/03.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Large loss escalation opened",
+  "mobile": false,
+  "v": "51c39b4f"
+ },
+ {
+  "src": "/screens/catastrophe-event-command-centre/04.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Escalations",
+  "mobile": false,
+  "v": "9d002e69"
+ },
+ {
+  "src": "/screens/catastrophe-event-command-centre/05.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Reserves",
+  "mobile": false,
+  "v": "d0741dbc"
+ },
+ {
+  "src": "/screens/catastrophe-event-command-centre/06.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Declare event",
+  "mobile": false,
+  "v": "785b95fe"
+ }
+]

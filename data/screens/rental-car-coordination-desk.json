@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/rental-car-coordination-desk/01.webp",
+  "w": 1154,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "321c64f3"
+ },
+ {
+  "src": "/screens/rental-car-coordination-desk/02.webp",
+  "w": 1154,
+  "h": 860,
+  "caption": "Rentals register",
+  "mobile": false,
+  "v": "45537fa3"
+ },
+ {
+  "src": "/screens/rental-car-coordination-desk/03.webp",
+  "w": 1154,
+  "h": 860,
+  "caption": "Detail overdue rental",
+  "mobile": false,
+  "v": "cc2968d9"
+ },
+ {
+  "src": "/screens/rental-car-coordination-desk/04.webp",
+  "w": 1154,
+  "h": 860,
+  "caption": "Extension decision validation",
+  "mobile": false,
+  "v": "3d343f41"
+ },
+ {
+  "src": "/screens/rental-car-coordination-desk/05.webp",
+  "w": 1154,
+  "h": 860,
+  "caption": "New rental created detail",
+  "mobile": false,
+  "v": "e51b7ace"
+ },
+ {
+  "src": "/screens/rental-car-coordination-desk/06.webp",
+  "w": 318,
+  "h": 760,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "27aef620"
+ }
+]

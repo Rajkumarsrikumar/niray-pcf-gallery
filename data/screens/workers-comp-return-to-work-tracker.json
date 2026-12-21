@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/workers-comp-return-to-work-tracker/01.webp",
+  "w": 1072,
+  "h": 860,
+  "caption": "WorkersCompReturnToWorkTracker hero",
+  "mobile": false,
+  "v": "0dff1030"
+ },
+ {
+  "src": "/screens/workers-comp-return-to-work-tracker/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "WorkersCompReturnToWorkTracker",
+  "mobile": true,
+  "v": "c64656f6"
+ }
+]

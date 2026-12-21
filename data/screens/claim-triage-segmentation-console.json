@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/claim-triage-segmentation-console/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "ClaimTriageSegmentationConsole hero",
+  "mobile": false,
+  "v": "1cc02403"
+ },
+ {
+  "src": "/screens/claim-triage-segmentation-console/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "ClaimTriageSegmentationConsole",
+  "mobile": true,
+  "v": "636e0528"
+ }
+]

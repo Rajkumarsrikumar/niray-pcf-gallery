@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/qc-lab-sample-workbench/01.webp",
+  "w": 1012,
+  "h": 917,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "33390b34"
+ },
+ {
+  "src": "/screens/qc-lab-sample-workbench/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "b5319205"
+ },
+ {
+  "src": "/screens/qc-lab-sample-workbench/03.webp",
+  "w": 1012,
+  "h": 917,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "f974a779"
+ },
+ {
+  "src": "/screens/qc-lab-sample-workbench/04.webp",
+  "w": 1012,
+  "h": 917,
+  "caption": "Queue in testing grouped by analyst",
+  "mobile": false,
+  "v": "57f1bd73"
+ },
+ {
+  "src": "/screens/qc-lab-sample-workbench/05.webp",
+  "w": 1012,
+  "h": 917,
+  "caption": "Result entry live oos",
+  "mobile": false,
+  "v": "36a4331b"
+ },
+ {
+  "src": "/screens/qc-lab-sample-workbench/06.webp",
+  "w": 1012,
+  "h": 917,
+  "caption": "Retest needs oos reference",
+  "mobile": false,
+  "v": "13b95b4d"
+ }
+]

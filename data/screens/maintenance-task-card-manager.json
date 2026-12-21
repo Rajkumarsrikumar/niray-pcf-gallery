@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/maintenance-task-card-manager/01.webp",
+  "w": 986,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "69906779"
+ },
+ {
+  "src": "/screens/maintenance-task-card-manager/02.webp",
+  "w": 357,
+  "h": 700,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "5fa154f4"
+ },
+ {
+  "src": "/screens/maintenance-task-card-manager/03.webp",
+  "w": 357,
+  "h": 700,
+  "caption": "Task cards",
+  "mobile": true,
+  "v": "ca51fb51"
+ },
+ {
+  "src": "/screens/maintenance-task-card-manager/04.webp",
+  "w": 986,
+  "h": 860,
+  "caption": "Task cards",
+  "mobile": false,
+  "v": "e56f4377"
+ },
+ {
+  "src": "/screens/maintenance-task-card-manager/05.webp",
+  "w": 986,
+  "h": 860,
+  "caption": "Grouped by package",
+  "mobile": false,
+  "v": "f398d869"
+ },
+ {
+  "src": "/screens/maintenance-task-card-manager/06.webp",
+  "w": 986,
+  "h": 860,
+  "caption": "Bulk selection",
+  "mobile": false,
+  "v": "6dfca2ac"
+ }
+]

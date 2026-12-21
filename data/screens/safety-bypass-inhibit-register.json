@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/safety-bypass-inhibit-register/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Approval board",
+  "mobile": false,
+  "v": "97d49d9d"
+ },
+ {
+  "src": "/screens/safety-bypass-inhibit-register/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Apply measures and area limit",
+  "mobile": false,
+  "v": "d406d078"
+ },
+ {
+  "src": "/screens/safety-bypass-inhibit-register/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "e6f0cb15"
+ },
+ {
+  "src": "/screens/safety-bypass-inhibit-register/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Needs attention",
+  "mobile": false,
+  "v": "6ee81091"
+ },
+ {
+  "src": "/screens/safety-bypass-inhibit-register/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Sample csv dashboard",
+  "mobile": false,
+  "v": "f3bedbe4"
+ },
+ {
+  "src": "/screens/safety-bypass-inhibit-register/06.webp",
+  "w": 358,
+  "h": 720,
+  "caption": "Timeline",
+  "mobile": true,
+  "v": "4eabdf5a"
+ }
+]

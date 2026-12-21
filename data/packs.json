@@ -2989,7 +2989,128 @@
   "industry": "Aerospace & Defence",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "tech-log-deferred-defect-manager",
+    "subCategory": "Line Maintenance"
+   },
+   {
+    "slug": "ad-compliance-tracker",
+    "subCategory": "Continuing Airworthiness"
+   },
+   {
+    "slug": "llp-back-to-birth-tracker",
+    "subCategory": "Continuing Airworthiness"
+   },
+   {
+    "slug": "aircraft-maintenance-forecast-planner",
+    "subCategory": "Maintenance Planning"
+   },
+   {
+    "slug": "maintenance-task-card-manager",
+    "subCategory": "Base Maintenance"
+   },
+   {
+    "slug": "aog-parts-recovery-desk",
+    "subCategory": "Materials & Supply"
+   },
+   {
+    "slug": "rotable-repair-order-tracker",
+    "subCategory": "Materials & Supply"
+   },
+   {
+    "slug": "engine-shop-visit-planner",
+    "subCategory": "Powerplant"
+   },
+   {
+    "slug": "certifying-staff-authorisation-manager",
+    "subCategory": "Quality & Compliance"
+   },
+   {
+    "slug": "itar-export-authorization-tracker",
+    "subCategory": "Defence Compliance"
+   },
+   {
+    "slug": "cmmc-poam-remediation-tracker",
+    "subCategory": "Defence Compliance"
+   },
+   {
+    "slug": "counterfeit-suspect-parts-manager",
+    "subCategory": "Quality & Compliance"
+   },
+   {
+    "slug": "fod-prevention-walk-log",
+    "subCategory": "Safety"
+   },
+   {
+    "slug": "tool-crib-control-manager",
+    "subCategory": "Base Maintenance"
+   },
+   {
+    "slug": "cdrl-deliverable-tracker",
+    "subCategory": "Defence Programmes"
+   },
+   {
+    "slug": "government-property-register",
+    "subCategory": "Defence Programmes"
+   },
+   {
+    "slug": "earned-value-control-account-console",
+    "subCategory": "Defence Programmes"
+   },
+   {
+    "slug": "program-risk-opportunity-register",
+    "subCategory": "Defence Programmes"
+   },
+   {
+    "slug": "nadcap-special-process-tracker",
+    "subCategory": "Manufacturing Quality"
+   },
+   {
+    "slug": "flight-test-point-card-manager",
+    "subCategory": "Engineering"
+   },
+   {
+    "slug": "spares-provisioning-planner",
+    "subCategory": "Integrated Logistics"
+   },
+   {
+    "slug": "component-reliability-monitor",
+    "subCategory": "Reliability"
+   },
+   {
+    "slug": "hangar-slot-capacity-planner",
+    "subCategory": "Maintenance Planning"
+   },
+   {
+    "slug": "composite-material-out-time-tracker",
+    "subCategory": "Manufacturing"
+   },
+   {
+    "slug": "offset-obligation-tracker",
+    "subCategory": "Defence Programmes"
+   },
+   {
+    "slug": "aircraft-weight-balance-manager",
+    "subCategory": "Continuing Airworthiness"
+   },
+   {
+    "slug": "dfars-clause-flowdown-tracker",
+    "subCategory": "Defence Compliance"
+   },
+   {
+    "slug": "aircraft-lease-redelivery-auditor",
+    "subCategory": "Asset Management"
+   },
+   {
+    "slug": "mro-quote-workscope-builder",
+    "subCategory": "Commercial MRO"
+   },
+   {
+    "slug": "configuration-baseline-change-board",
+    "subCategory": "Engineering"
+   }
+  ],
   "price": null
  },
  {
@@ -2998,7 +3119,124 @@
   "industry": "Chemicals",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "sds-authoring-revision-manager",
+    "subCategory": "Product Stewardship"
+   },
+   {
+    "slug": "chemical-material-approval-gateway",
+    "subCategory": "EHS"
+   },
+   {
+    "slug": "formulation-version-manager",
+    "subCategory": "R&D / Formulation"
+   },
+   {
+    "slug": "certificate-of-analysis-builder",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "qc-lab-sample-workbench",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "regulatory-list-screening-console",
+    "subCategory": "Product Stewardship"
+   },
+   {
+    "slug": "customer-compliance-request-desk",
+    "subCategory": "Product Stewardship"
+   },
+   {
+    "slug": "ghs-label-elements-composer",
+    "subCategory": "Product Stewardship"
+   },
+   {
+    "slug": "reach-registration-dossier-tracker",
+    "subCategory": "Regulatory"
+   },
+   {
+    "slug": "hazardous-storage-segregation-planner",
+    "subCategory": "EHS"
+   },
+   {
+    "slug": "batch-ticket-dispensing-console",
+    "subCategory": "Production"
+   },
+   {
+    "slug": "equipment-cleaning-changeover-matrix",
+    "subCategory": "Production"
+   },
+   {
+    "slug": "returnable-container-tracker",
+    "subCategory": "Logistics"
+   },
+   {
+    "slug": "railcar-iso-tank-fleet-manager",
+    "subCategory": "Logistics"
+   },
+   {
+    "slug": "hazardous-waste-accumulation-tracker",
+    "subCategory": "Environmental"
+   },
+   {
+    "slug": "emissions-permit-limit-tracker",
+    "subCategory": "Environmental"
+   },
+   {
+    "slug": "toxic-release-threshold-reporter",
+    "subCategory": "Environmental"
+   },
+   {
+    "slug": "pressure-relief-device-register",
+    "subCategory": "Mechanical Integrity"
+   },
+   {
+    "slug": "safety-bypass-inhibit-register",
+    "subCategory": "Process Safety"
+   },
+   {
+    "slug": "alarm-rationalization-workbench",
+    "subCategory": "Process Safety"
+   },
+   {
+    "slug": "incoming-material-coa-verifier",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "sales-restriction-screening-desk",
+    "subCategory": "Commercial Compliance"
+   },
+   {
+    "slug": "index-linked-price-contract-manager",
+    "subCategory": "Commercial"
+   },
+   {
+    "slug": "toll-manufacturing-job-tracker",
+    "subCategory": "Production"
+   },
+   {
+    "slug": "product-sample-request-manager",
+    "subCategory": "Sales / Technical Service"
+   },
+   {
+    "slug": "pilot-plant-trial-manager",
+    "subCategory": "R&D"
+   },
+   {
+    "slug": "chemical-exposure-monitoring-planner",
+    "subCategory": "Industrial Hygiene"
+   },
+   {
+    "slug": "catalyst-lifecycle-tracker",
+    "subCategory": "Production"
+   },
+   {
+    "slug": "shelf-life-retest-manager",
+    "subCategory": "Quality"
+   }
+  ],
   "price": null
  },
  {
@@ -3007,7 +3245,128 @@
   "industry": "Insurance Claims",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "adjuster-assignment-capacity-board",
+    "subCategory": "Claims Operations"
+   },
+   {
+    "slug": "subrogation-recovery-manager",
+    "subCategory": "Recovery"
+   },
+   {
+    "slug": "siu-fraud-referral-desk",
+    "subCategory": "Fraud"
+   },
+   {
+    "slug": "catastrophe-event-command-centre",
+    "subCategory": "Catastrophe"
+   },
+   {
+    "slug": "total-loss-salvage-manager",
+    "subCategory": "Auto Claims"
+   },
+   {
+    "slug": "claim-payment-authority-console",
+    "subCategory": "Claims Finance"
+   },
+   {
+    "slug": "claim-regulatory-deadline-monitor",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "claim-triage-segmentation-console",
+    "subCategory": "Claims Operations"
+   },
+   {
+    "slug": "claim-vendor-panel-dispatcher",
+    "subCategory": "Vendor Management"
+   },
+   {
+    "slug": "coverage-reservation-of-rights-manager",
+    "subCategory": "Coverage"
+   },
+   {
+    "slug": "reinsurance-recovery-tracker",
+    "subCategory": "Reinsurance"
+   },
+   {
+    "slug": "large-loss-reporting-console",
+    "subCategory": "Claims Management"
+   },
+   {
+    "slug": "claim-file-quality-auditor",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "additional-living-expense-tracker",
+    "subCategory": "Property Claims"
+   },
+   {
+    "slug": "rental-car-coordination-desk",
+    "subCategory": "Auto Claims"
+   },
+   {
+    "slug": "workers-comp-return-to-work-tracker",
+    "subCategory": "Workers Compensation"
+   },
+   {
+    "slug": "policyholder-claim-status-portal",
+    "subCategory": "Customer Experience"
+   },
+   {
+    "slug": "claim-diary-task-manager",
+    "subCategory": "Claims Operations"
+   },
+   {
+    "slug": "independent-adjuster-invoice-reviewer",
+    "subCategory": "Claims Expense"
+   },
+   {
+    "slug": "water-mitigation-job-tracker",
+    "subCategory": "Property Claims"
+   },
+   {
+    "slug": "supplement-approval-queue",
+    "subCategory": "Auto Claims"
+   },
+   {
+    "slug": "claim-denial-appeal-manager",
+    "subCategory": "Disputes"
+   },
+   {
+    "slug": "liability-determination-workbench",
+    "subCategory": "Liability Claims"
+   },
+   {
+    "slug": "life-death-claim-processor",
+    "subCategory": "Life Claims"
+   },
+   {
+    "slug": "disability-income-claim-tracker",
+    "subCategory": "Disability Claims"
+   },
+   {
+    "slug": "cyber-incident-claim-coordinator",
+    "subCategory": "Specialty Claims"
+   },
+   {
+    "slug": "pet-insurance-claim-processor",
+    "subCategory": "Specialty Claims"
+   },
+   {
+    "slug": "device-insurance-claim-desk",
+    "subCategory": "Specialty Claims"
+   },
+   {
+    "slug": "travel-claim-assessment-desk",
+    "subCategory": "Specialty Claims"
+   },
+   {
+    "slug": "open-claim-inventory-reviewer",
+    "subCategory": "Claims Management"
+   }
+  ],
   "price": null
  },
  {
@@ -3016,7 +3375,12 @@
   "industry": "Marine & Ports",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "port-call-coordination-hub",
+    "subCategory": "Port Operations"
+   }
+  ],
   "price": null
  },
  {

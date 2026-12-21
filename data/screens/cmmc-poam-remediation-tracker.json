@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/cmmc-poam-remediation-tracker/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Requirements register",
+  "mobile": false,
+  "v": "073e9215"
+ },
+ {
+  "src": "/screens/cmmc-poam-remediation-tracker/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Register cards",
+  "mobile": true,
+  "v": "34b82d2e"
+ },
+ {
+  "src": "/screens/cmmc-poam-remediation-tracker/03.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Poam board",
+  "mobile": true,
+  "v": "d76aad06"
+ },
+ {
+  "src": "/screens/cmmc-poam-remediation-tracker/04.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "fc9c224c"
+ },
+ {
+  "src": "/screens/cmmc-poam-remediation-tracker/05.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Register gaps grouped by family",
+  "mobile": false,
+  "v": "ac1b52e8"
+ },
+ {
+  "src": "/screens/cmmc-poam-remediation-tracker/06.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Status change blocked by rules",
+  "mobile": false,
+  "v": "a6b98e96"
+ }
+]

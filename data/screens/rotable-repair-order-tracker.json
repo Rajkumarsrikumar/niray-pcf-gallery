@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/rotable-repair-order-tracker/01.webp",
+  "w": 1025,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "fad44ab8"
+ },
+ {
+  "src": "/screens/rotable-repair-order-tracker/02.webp",
+  "w": 357,
+  "h": 700,
+  "caption": "Orders",
+  "mobile": true,
+  "v": "ad5e9166"
+ },
+ {
+  "src": "/screens/rotable-repair-order-tracker/03.webp",
+  "w": 1025,
+  "h": 860,
+  "caption": "Bulk chase vendor",
+  "mobile": false,
+  "v": "9da29bbe"
+ },
+ {
+  "src": "/screens/rotable-repair-order-tracker/04.webp",
+  "w": 1025,
+  "h": 860,
+  "caption": "Approval required",
+  "mobile": false,
+  "v": "6d3b48f8"
+ },
+ {
+  "src": "/screens/rotable-repair-order-tracker/05.webp",
+  "w": 1025,
+  "h": 860,
+  "caption": "Detail removed",
+  "mobile": false,
+  "v": "4c57f526"
+ },
+ {
+  "src": "/screens/rotable-repair-order-tracker/06.webp",
+  "w": 1025,
+  "h": 860,
+  "caption": "Ship validation",
+  "mobile": false,
+  "v": "367a7e55"
+ }
+]

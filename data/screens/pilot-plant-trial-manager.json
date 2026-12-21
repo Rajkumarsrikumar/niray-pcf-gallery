@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/pilot-plant-trial-manager/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "579c2f5e"
+ },
+ {
+  "src": "/screens/pilot-plant-trial-manager/02.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Run sheets queue",
+  "mobile": false,
+  "v": "c9f59c4e"
+ },
+ {
+  "src": "/screens/pilot-plant-trial-manager/03.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Release refused open checks",
+  "mobile": false,
+  "v": "6d0b835b"
+ },
+ {
+  "src": "/screens/pilot-plant-trial-manager/04.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Rules in use",
+  "mobile": false,
+  "v": "f4aedb6f"
+ },
+ {
+  "src": "/screens/pilot-plant-trial-manager/05.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Trial detail parameters",
+  "mobile": false,
+  "v": "d961c15e"
+ },
+ {
+  "src": "/screens/pilot-plant-trial-manager/06.webp",
+  "w": 320,
+  "h": 640,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "a435a10d"
+ }
+]

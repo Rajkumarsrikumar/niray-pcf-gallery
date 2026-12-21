@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/product-sample-request-manager/01.webp",
+  "w": 1366,
+  "h": 854,
+  "caption": "ProductSampleRequestManager hero",
+  "mobile": false,
+  "v": "7707a3b8"
+ },
+ {
+  "src": "/screens/product-sample-request-manager/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "ProductSampleRequestManager",
+  "mobile": true,
+  "v": "30bec3ca"
+ }
+]

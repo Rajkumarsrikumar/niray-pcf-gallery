@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/regulatory-list-screening-console/01.webp",
+  "w": 970,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "32a1ff5a"
+ },
+ {
+  "src": "/screens/regulatory-list-screening-console/02.webp",
+  "w": 970,
+  "h": 900,
+  "caption": "Register needs attention",
+  "mobile": false,
+  "v": "db530c46"
+ },
+ {
+  "src": "/screens/regulatory-list-screening-console/03.webp",
+  "w": 970,
+  "h": 900,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "7988a54c"
+ },
+ {
+  "src": "/screens/regulatory-list-screening-console/04.webp",
+  "w": 970,
+  "h": 900,
+  "caption": "Substance threshold what if toast",
+  "mobile": false,
+  "v": "6ced185f"
+ },
+ {
+  "src": "/screens/regulatory-list-screening-console/05.webp",
+  "w": 970,
+  "h": 900,
+  "caption": "Clear refused open decision",
+  "mobile": false,
+  "v": "b8fc709a"
+ },
+ {
+  "src": "/screens/regulatory-list-screening-console/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Matrix",
+  "mobile": true,
+  "v": "1aed6152"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/device-insurance-claim-desk/01.webp",
+  "w": 1012,
+  "h": 814,
+  "caption": "Dashboard csv data",
+  "mobile": false,
+  "v": "6e448e93"
+ },
+ {
+  "src": "/screens/device-insurance-claim-desk/02.webp",
+  "w": 1012,
+  "h": 814,
+  "caption": "Queue grouped bulk",
+  "mobile": false,
+  "v": "0e904e54"
+ },
+ {
+  "src": "/screens/device-insurance-claim-desk/03.webp",
+  "w": 1012,
+  "h": 814,
+  "caption": "Queue checks failed filter",
+  "mobile": false,
+  "v": "26b7eae9"
+ },
+ {
+  "src": "/screens/device-insurance-claim-desk/04.webp",
+  "w": 1012,
+  "h": 814,
+  "caption": "Board",
+  "mobile": false,
+  "v": "234654e1"
+ },
+ {
+  "src": "/screens/device-insurance-claim-desk/05.webp",
+  "w": 1012,
+  "h": 814,
+  "caption": "Validation blocked mismatch",
+  "mobile": false,
+  "v": "d316b5c5"
+ },
+ {
+  "src": "/screens/device-insurance-claim-desk/06.webp",
+  "w": 417,
+  "h": 780,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "8cd5fb52"
+ }
+]

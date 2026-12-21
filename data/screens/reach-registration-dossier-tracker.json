@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/reach-registration-dossier-tracker/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "ReachRegistrationDossierTracker hero",
+  "mobile": false,
+  "v": "b16098d1"
+ },
+ {
+  "src": "/screens/reach-registration-dossier-tracker/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "ReachRegistrationDossierTracker",
+  "mobile": true,
+  "v": "5efd60d7"
+ }
+]

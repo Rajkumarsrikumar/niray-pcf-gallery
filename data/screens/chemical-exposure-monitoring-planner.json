@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/chemical-exposure-monitoring-planner/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "ChemicalExposureMonitoringPlanner hero",
+  "mobile": false,
+  "v": "cff3857b"
+ },
+ {
+  "src": "/screens/chemical-exposure-monitoring-planner/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "ChemicalExposureMonitoringPlanner",
+  "mobile": true,
+  "v": "dfd02443"
+ }
+]

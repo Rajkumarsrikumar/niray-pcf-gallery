@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/ad-compliance-tracker/01.webp",
+  "w": 1364,
+  "h": 1000,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "01f3861e"
+ },
+ {
+  "src": "/screens/ad-compliance-tracker/02.webp",
+  "w": 1364,
+  "h": 1000,
+  "caption": "Register overdue filter",
+  "mobile": false,
+  "v": "ae2e275c"
+ },
+ {
+  "src": "/screens/ad-compliance-tracker/03.webp",
+  "w": 1364,
+  "h": 1000,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "e8806bba"
+ },
+ {
+  "src": "/screens/ad-compliance-tracker/04.webp",
+  "w": 1364,
+  "h": 1000,
+  "caption": "Due list",
+  "mobile": false,
+  "v": "13c8d1f7"
+ },
+ {
+  "src": "/screens/ad-compliance-tracker/05.webp",
+  "w": 1364,
+  "h": 1000,
+  "caption": "Work package",
+  "mobile": false,
+  "v": "31937214"
+ },
+ {
+  "src": "/screens/ad-compliance-tracker/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Matrix",
+  "mobile": true,
+  "v": "1f47c63f"
+ }
+]

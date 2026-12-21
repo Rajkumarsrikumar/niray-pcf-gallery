@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/fod-prevention-walk-log/01.webp",
+  "w": 1037,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "7090b6a6"
+ },
+ {
+  "src": "/screens/fod-prevention-walk-log/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Areas",
+  "mobile": true,
+  "v": "e45e5a2e"
+ },
+ {
+  "src": "/screens/fod-prevention-walk-log/03.webp",
+  "w": 1037,
+  "h": 900,
+  "caption": "Grouped by category",
+  "mobile": false,
+  "v": "b57b11c4"
+ },
+ {
+  "src": "/screens/fod-prevention-walk-log/04.webp",
+  "w": 1037,
+  "h": 900,
+  "caption": "Board finds",
+  "mobile": false,
+  "v": "df95a2e0"
+ },
+ {
+  "src": "/screens/fod-prevention-walk-log/05.webp",
+  "w": 1037,
+  "h": 900,
+  "caption": "Board lost tools",
+  "mobile": false,
+  "v": "7f55466d"
+ },
+ {
+  "src": "/screens/fod-prevention-walk-log/06.webp",
+  "w": 329,
+  "h": 309,
+  "caption": "Hotspot heatmap",
+  "mobile": true,
+  "v": "e6da7816"
+ }
+]
