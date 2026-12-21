@@ -4615,6 +4615,10 @@
    {
     "slug": "contractor-status-determination-desk",
     "subCategory": "Back office"
+   },
+   {
+    "slug": "applicant-knockout-screening-desk",
+    "subCategory": "Front office"
    }
   ],
   "price": null
