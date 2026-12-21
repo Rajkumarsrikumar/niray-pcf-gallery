@@ -3,6 +3,7 @@ import Icon from "./Icon";
 import ProductCard from "./ProductCard";
 import Hero, { type HeroPick } from "./Hero";
 import Reveal from "./Reveal";
+import IndustryFinder from "./IndustryFinder";
 import { PRICE, allComponents, allPacks, cardItem, formatPrice, industries, industrySlug, isAvailable, packComponents, screensFor, themeFor } from "@/lib/catalog";
 
 export const metadata = { alternates: { canonical: "/" } };
@@ -88,22 +89,7 @@ export default function Home() {
       </Reveal>
 
       <Reveal className="mx-auto max-w-7xl px-4 pt-20">
-        <h2 className="text-3xl font-extrabold tracking-[-0.03em] text-ink sm:text-4xl">Shop by industry</h2>
-        <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-          {industries.map((ind) => {
-            const t = themeFor(ind);
-            return (
-              <Link key={ind} href={`/components?industry=${industrySlug(ind)}`}
-                className="group flex items-center gap-4 rounded-2xl border border-line bg-white p-4 transition-colors hover:border-ink lg:flex-col lg:items-start lg:p-5">
-                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl" style={{ background: t.soft, color: t.color === "#8DC63F" ? "#3E7A12" : t.color }}><Icon name={t.icon} className="h-6 w-6" /></span>
-                <span className="min-w-0 flex-1">
-                  <span className="block font-bold leading-snug text-ink">{ind}</span>
-                  <span className="text-sm text-ink-faint">{counts[ind]} components</span>
-                </span>
-              </Link>
-            );
-          })}
-        </div>
+        <IndustryFinder industries={industries} counts={counts} total={allComponents.length} />
       </Reveal>
 
       <Reveal className="mx-auto mt-20 max-w-7xl px-4">
