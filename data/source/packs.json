@@ -7637,7 +7637,7 @@
    {
     "order": 17,
     "component": "NewPatientCallConversionTracker",
-    "slug": null,
+    "slug": "new-patient-call-conversion-tracker",
     "subCategory": "Growth",
     "status": "pending-sync"
    },
