@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/service-due-booking-coordinator/01.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "To book",
+  "mobile": false,
+  "v": "ae609990"
+ },
+ {
+  "src": "/screens/service-due-booking-coordinator/02.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Vehicles",
+  "mobile": false,
+  "v": "eab25edd"
+ },
+ {
+  "src": "/screens/service-due-booking-coordinator/03.webp",
+  "w": 750,
+  "h": 1520,
+  "caption": "Portal",
+  "mobile": false,
+  "v": "15cc54d0"
+ },
+ {
+  "src": "/screens/service-due-booking-coordinator/04.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Detail warranty at risk",
+  "mobile": false,
+  "v": "f0cce2f7"
+ },
+ {
+  "src": "/screens/service-due-booking-coordinator/05.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Detail service book",
+  "mobile": false,
+  "v": "a0297b6b"
+ },
+ {
+  "src": "/screens/service-due-booking-coordinator/06.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Status change done",
+  "mobile": false,
+  "v": "c9bd5936"
+ }
+]

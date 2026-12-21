@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/repair-network-performance-manager/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Dashboard demo",
+  "mobile": false,
+  "v": "617cf563"
+ },
+ {
+  "src": "/screens/repair-network-performance-manager/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Suppliers",
+  "mobile": true,
+  "v": "b5c0b34f"
+ },
+ {
+  "src": "/screens/repair-network-performance-manager/03.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Supplier score",
+  "mobile": true,
+  "v": "a6a7f957"
+ },
+ {
+  "src": "/screens/repair-network-performance-manager/04.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Job",
+  "mobile": true,
+  "v": "d45d05dd"
+ },
+ {
+  "src": "/screens/repair-network-performance-manager/05.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Invoices",
+  "mobile": true,
+  "v": "bc5d8d9d"
+ },
+ {
+  "src": "/screens/repair-network-performance-manager/06.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "More views",
+  "mobile": true,
+  "v": "6cf8cda1"
+ }
+]

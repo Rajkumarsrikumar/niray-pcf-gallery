@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/hazmat-facility-tier-ii-register/01.webp",
+  "w": 1364,
+  "h": 800,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "ab6722cf"
+ },
+ {
+  "src": "/screens/hazmat-facility-tier-ii-register/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "198ee089"
+ },
+ {
+  "src": "/screens/hazmat-facility-tier-ii-register/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "2e871748"
+ },
+ {
+  "src": "/screens/hazmat-facility-tier-ii-register/04.webp",
+  "w": 1364,
+  "h": 800,
+  "caption": "Quick filter ehs",
+  "mobile": false,
+  "v": "0fe9bb38"
+ },
+ {
+  "src": "/screens/hazmat-facility-tier-ii-register/05.webp",
+  "w": 1364,
+  "h": 800,
+  "caption": "Board rule blocked",
+  "mobile": false,
+  "v": "8a861be1"
+ },
+ {
+  "src": "/screens/hazmat-facility-tier-ii-register/06.webp",
+  "w": 1364,
+  "h": 800,
+  "caption": "Chemicals ehs only",
+  "mobile": false,
+  "v": "d309663c"
+ }
+]

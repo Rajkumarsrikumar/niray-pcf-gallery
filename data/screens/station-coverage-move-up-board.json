@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/station-coverage-move-up-board/01.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "StationCoverageMoveUpBoard hero",
+  "mobile": false,
+  "v": "a2d6fabf"
+ },
+ {
+  "src": "/screens/station-coverage-move-up-board/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "StationCoverageMoveUpBoard",
+  "mobile": true,
+  "v": "a5e32b4e"
+ }
+]

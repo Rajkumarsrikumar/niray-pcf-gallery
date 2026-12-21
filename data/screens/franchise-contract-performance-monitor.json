@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/franchise-contract-performance-monitor/01.webp",
+  "w": 906,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "f22c9aa5"
+ },
+ {
+  "src": "/screens/franchise-contract-performance-monitor/02.webp",
+  "w": 906,
+  "h": 820,
+  "caption": "Register",
+  "mobile": false,
+  "v": "a4d44387"
+ },
+ {
+  "src": "/screens/franchise-contract-performance-monitor/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "a04d9eed"
+ },
+ {
+  "src": "/screens/franchise-contract-performance-monitor/04.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Register",
+  "mobile": true,
+  "v": "999703d1"
+ },
+ {
+  "src": "/screens/franchise-contract-performance-monitor/05.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "c9815390"
+ },
+ {
+  "src": "/screens/franchise-contract-performance-monitor/06.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Damages",
+  "mobile": true,
+  "v": "2ac79356"
+ }
+]

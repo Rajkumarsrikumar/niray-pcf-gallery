@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/disposal-ticket-reconciler/01.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "d2165449"
+ },
+ {
+  "src": "/screens/disposal-ticket-reconciler/02.webp",
+  "w": 746,
+  "h": 1440,
+  "caption": "Dashboard",
+  "mobile": false,
+  "v": "a8083247"
+ },
+ {
+  "src": "/screens/disposal-ticket-reconciler/03.webp",
+  "w": 746,
+  "h": 1440,
+  "caption": "Reconcile cards",
+  "mobile": false,
+  "v": "b09a3c6f"
+ },
+ {
+  "src": "/screens/disposal-ticket-reconciler/04.webp",
+  "w": 746,
+  "h": 1440,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "2107b594"
+ },
+ {
+  "src": "/screens/disposal-ticket-reconciler/05.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Reconcile grid",
+  "mobile": false,
+  "v": "984c13c2"
+ },
+ {
+  "src": "/screens/disposal-ticket-reconciler/06.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Reconcile grouped by site",
+  "mobile": false,
+  "v": "2960b716"
+ }
+]

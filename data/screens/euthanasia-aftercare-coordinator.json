@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/euthanasia-aftercare-coordinator/01.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "5b8ea7c1"
+ },
+ {
+  "src": "/screens/euthanasia-aftercare-coordinator/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Journey",
+  "mobile": true,
+  "v": "5342cd76"
+ },
+ {
+  "src": "/screens/euthanasia-aftercare-coordinator/03.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Aftercare",
+  "mobile": true,
+  "v": "adff0029"
+ },
+ {
+  "src": "/screens/euthanasia-aftercare-coordinator/04.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Cases grid",
+  "mobile": false,
+  "v": "eba82e15"
+ },
+ {
+  "src": "/screens/euthanasia-aftercare-coordinator/05.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Detail panel",
+  "mobile": false,
+  "v": "e29c44f1"
+ },
+ {
+  "src": "/screens/euthanasia-aftercare-coordinator/06.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Status change toast",
+  "mobile": false,
+  "v": "9a63f2f4"
+ }
+]

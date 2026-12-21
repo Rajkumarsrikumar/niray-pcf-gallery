@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/inpatient-treatment-sheet-board/01.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Demo treatment sheet",
+  "mobile": false,
+  "v": "ae456782"
+ },
+ {
+  "src": "/screens/inpatient-treatment-sheet-board/02.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Patient flow board",
+  "mobile": false,
+  "v": "e76c4384"
+ },
+ {
+  "src": "/screens/inpatient-treatment-sheet-board/03.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Shift handover",
+  "mobile": false,
+  "v": "7ae22421"
+ },
+ {
+  "src": "/screens/inpatient-treatment-sheet-board/04.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Record validation message",
+  "mobile": false,
+  "v": "74b35f91"
+ },
+ {
+  "src": "/screens/inpatient-treatment-sheet-board/05.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Recorded done toast undo",
+  "mobile": false,
+  "v": "cdf13522"
+ },
+ {
+  "src": "/screens/inpatient-treatment-sheet-board/06.webp",
+  "w": 320,
+  "h": 620,
+  "caption": "Charges",
+  "mobile": true,
+  "v": "e36c4689"
+ }
+]

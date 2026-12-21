@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/pool-car-booking-desk/01.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Dashboard demo",
+  "mobile": false,
+  "v": "d96d8380"
+ },
+ {
+  "src": "/screens/pool-car-booking-desk/02.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Dashboard",
+  "mobile": false,
+  "v": "4d9fc473"
+ },
+ {
+  "src": "/screens/pool-car-booking-desk/03.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Planner",
+  "mobile": false,
+  "v": "45158639"
+ },
+ {
+  "src": "/screens/pool-car-booking-desk/04.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Key desk",
+  "mobile": false,
+  "v": "3b23cb4c"
+ },
+ {
+  "src": "/screens/pool-car-booking-desk/05.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Dashboard today and next",
+  "mobile": false,
+  "v": "7050fea7"
+ },
+ {
+  "src": "/screens/pool-car-booking-desk/06.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Message to the driver",
+  "mobile": false,
+  "v": "3e546f5e"
+ }
+]

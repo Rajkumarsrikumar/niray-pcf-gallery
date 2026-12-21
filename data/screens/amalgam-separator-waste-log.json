@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/amalgam-separator-waste-log/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "eb5a48d4"
+ },
+ {
+  "src": "/screens/amalgam-separator-waste-log/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "653692f1"
+ },
+ {
+  "src": "/screens/amalgam-separator-waste-log/03.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Menu",
+  "mobile": true,
+  "v": "766c5384"
+ },
+ {
+  "src": "/screens/amalgam-separator-waste-log/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Separator detail repair overdue",
+  "mobile": false,
+  "v": "33a3a17c"
+ },
+ {
+  "src": "/screens/amalgam-separator-waste-log/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Inspection issue found",
+  "mobile": false,
+  "v": "f8f83ba4"
+ },
+ {
+  "src": "/screens/amalgam-separator-waste-log/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Manifests",
+  "mobile": false,
+  "v": "31b0bd5d"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/ortho-contract-billing-manager/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "35994bd8"
+ },
+ {
+  "src": "/screens/ortho-contract-billing-manager/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "44a5de72"
+ },
+ {
+  "src": "/screens/ortho-contract-billing-manager/03.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Contract cards",
+  "mobile": true,
+  "v": "98c2ceb7"
+ },
+ {
+  "src": "/screens/ortho-contract-billing-manager/04.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Contract detail",
+  "mobile": true,
+  "v": "7e8dbc23"
+ },
+ {
+  "src": "/screens/ortho-contract-billing-manager/05.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Collections",
+  "mobile": true,
+  "v": "041ecc5a"
+ },
+ {
+  "src": "/screens/ortho-contract-billing-manager/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Contracts grouped by ageing",
+  "mobile": false,
+  "v": "590d51cd"
+ }
+]
