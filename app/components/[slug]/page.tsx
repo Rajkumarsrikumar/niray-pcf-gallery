@@ -42,7 +42,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     url: `https://niraypcfgallery.com/components/${c.slug}`,
     ...(shots[0] ? { image: shots.map((s) => new URL(s.src, "https://niraypcfgallery.com").href) } : {}),
     publisher: { "@type": "Organization", name: "Niray IT Solutions Pte. Ltd.", url: "https://www.nirayitsolutions.com" },
-    ...(isAvailable(c) ? { offers: { "@type": "Offer", price: PRICE.component, priceCurrency: "SGD", availability: "https://schema.org/InStock", url: `https://niraypcfgallery.com/components/${c.slug}` } } : {}),
+    ...(isAvailable(c) ? { offers: { "@type": "Offer", price: PRICE.component, priceCurrency: "USD", availability: "https://schema.org/InStock", url: `https://niraypcfgallery.com/components/${c.slug}` } } : {}),
   };
   const crumbsLd = {
     "@context": "https://schema.org", "@type": "BreadcrumbList",

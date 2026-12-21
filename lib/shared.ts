@@ -35,7 +35,7 @@ export const themeFor = (industry: string) => theme[industry] ?? theme["Cross-in
 export const HEALTH_NOTICE = "UI/documentation aid – not a medical device; validate clinically before use.";
 export const CONTACT = "info@nirayitsolutions.com";
 
-/** Licence prices in Singapore dollars (set by Niray, Nov 2026). */
-export const PRICE = { component: 15, pack: 250 } as const;
-export const formatPrice = (sgd: number) => `S$${sgd}`;
+/** Licence prices in US dollars (set by Niray, Dec 2026). */
+export const PRICE = { component: 50, pack: 1000 } as const;
+export const formatPrice = (usd: number) => `US$${usd.toLocaleString("en-US")}`;
 export const priceOf = (kind: "component" | "pack") => (kind === "pack" ? PRICE.pack : PRICE.component);
