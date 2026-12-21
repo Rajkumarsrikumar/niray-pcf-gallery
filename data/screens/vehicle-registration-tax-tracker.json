@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/vehicle-registration-tax-tracker/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "VehicleRegistrationTaxTracker hero",
+  "mobile": false,
+  "v": "1061f054"
+ },
+ {
+  "src": "/screens/vehicle-registration-tax-tracker/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "VehicleRegistrationTaxTracker",
+  "mobile": true,
+  "v": "15ec2e8a"
+ }
+]

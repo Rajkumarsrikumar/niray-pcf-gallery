@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/new-client-registration-hub/01.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Dashboard demo",
+  "mobile": false,
+  "v": "d61decd1"
+ },
+ {
+  "src": "/screens/new-client-registration-hub/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Pipeline",
+  "mobile": true,
+  "v": "fe6cc306"
+ },
+ {
+  "src": "/screens/new-client-registration-hub/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Menu",
+  "mobile": true,
+  "v": "6ad00e99"
+ },
+ {
+  "src": "/screens/new-client-registration-hub/04.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Form validation",
+  "mobile": true,
+  "v": "2c8374ad"
+ },
+ {
+  "src": "/screens/new-client-registration-hub/05.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Register grouped stage",
+  "mobile": false,
+  "v": "6411f01c"
+ },
+ {
+  "src": "/screens/new-client-registration-hub/06.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "History received toast",
+  "mobile": false,
+  "v": "2fc5ef6e"
+ }
+]

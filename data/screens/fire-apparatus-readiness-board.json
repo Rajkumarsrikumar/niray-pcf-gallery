@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/fire-apparatus-readiness-board/01.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "dcf2f377"
+ },
+ {
+  "src": "/screens/fire-apparatus-readiness-board/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "7ed2b0a1"
+ },
+ {
+  "src": "/screens/fire-apparatus-readiness-board/03.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Status board",
+  "mobile": false,
+  "v": "f215e48f"
+ },
+ {
+  "src": "/screens/fire-apparatus-readiness-board/04.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Move validation",
+  "mobile": false,
+  "v": "6465ca14"
+ },
+ {
+  "src": "/screens/fire-apparatus-readiness-board/05.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Status change undo",
+  "mobile": false,
+  "v": "184e6304"
+ },
+ {
+  "src": "/screens/fire-apparatus-readiness-board/06.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "fb9da7d6"
+ }
+]

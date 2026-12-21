@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/residual-value-risk-monitor/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Dashboard demo",
+  "mobile": false,
+  "v": "38e05862"
+ },
+ {
+  "src": "/screens/residual-value-risk-monitor/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Position",
+  "mobile": true,
+  "v": "99d4da11"
+ },
+ {
+  "src": "/screens/residual-value-risk-monitor/03.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Vehicles",
+  "mobile": true,
+  "v": "5780a6cc"
+ },
+ {
+  "src": "/screens/residual-value-risk-monitor/04.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "ef63f0da"
+ },
+ {
+  "src": "/screens/residual-value-risk-monitor/05.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Action is done",
+  "mobile": true,
+  "v": "90b9df2f"
+ },
+ {
+  "src": "/screens/residual-value-risk-monitor/06.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Price test",
+  "mobile": true,
+  "v": "bd4b7ddf"
+ }
+]

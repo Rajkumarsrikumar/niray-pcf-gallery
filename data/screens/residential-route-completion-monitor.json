@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/residential-route-completion-monitor/01.webp",
+  "w": 1298,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "71eb589a"
+ },
+ {
+  "src": "/screens/residential-route-completion-monitor/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Route detail",
+  "mobile": true,
+  "v": "8c10e0f7"
+ },
+ {
+  "src": "/screens/residential-route-completion-monitor/03.webp",
+  "w": 1298,
+  "h": 820,
+  "caption": "Routes board",
+  "mobile": false,
+  "v": "bb9f71a0"
+ },
+ {
+  "src": "/screens/residential-route-completion-monitor/04.webp",
+  "w": 1298,
+  "h": 820,
+  "caption": "Route detail behind",
+  "mobile": false,
+  "v": "fa1101e0"
+ },
+ {
+  "src": "/screens/residential-route-completion-monitor/05.webp",
+  "w": 1298,
+  "h": 820,
+  "caption": "After reassign undo toast",
+  "mobile": false,
+  "v": "c968625d"
+ },
+ {
+  "src": "/screens/residential-route-completion-monitor/06.webp",
+  "w": 1298,
+  "h": 820,
+  "caption": "Stops grouped table",
+  "mobile": false,
+  "v": "6d5e9444"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/dental-insurance-eligibility-desk/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Detail benefits estimate",
+  "mobile": false,
+  "v": "ad6b6172"
+ },
+ {
+  "src": "/screens/dental-insurance-eligibility-desk/02.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Status verified undo toast",
+  "mobile": false,
+  "v": "13950b89"
+ }
+]

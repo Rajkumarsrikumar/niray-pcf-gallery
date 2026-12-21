@@ -3015,6 +3015,82 @@
    {
     "slug": "landfill-airspace-cell-tracker",
     "subCategory": "Landfill"
+   },
+   {
+    "slug": "landfill-environmental-monitoring-log",
+    "subCategory": "Landfill"
+   },
+   {
+    "slug": "transfer-station-load-out-planner",
+    "subCategory": "Facilities – Transfer station"
+   },
+   {
+    "slug": "disposal-ticket-reconciler",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "residential-route-completion-monitor",
+    "subCategory": "Hauling & Dispatch"
+   },
+   {
+    "slug": "bulky-item-collection-scheduler",
+    "subCategory": "Customer Service"
+   },
+   {
+    "slug": "commodity-rebate-pricing-manager",
+    "subCategory": "Recycling – MRF"
+   },
+   {
+    "slug": "franchise-contract-performance-monitor",
+    "subCategory": "Municipal contracts"
+   },
+   {
+    "slug": "tipping-fee-price-book-manager",
+    "subCategory": "Facilities – Scale house"
+   },
+   {
+    "slug": "collection-billing-exceptions-desk",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "scrap-metal-buy-ticket-desk",
+    "subCategory": "Scrap & metals"
+   },
+   {
+    "slug": "ewaste-asset-disposition-tracker",
+    "subCategory": "E-waste & ITAD"
+   },
+   {
+    "slug": "certificate-of-destruction-manager",
+    "subCategory": "E-waste & ITAD"
+   },
+   {
+    "slug": "organics-compost-windrow-tracker",
+    "subCategory": "Organics"
+   },
+   {
+    "slug": "zero-waste-diversion-reporter",
+    "subCategory": "Customer reporting"
+   },
+   {
+    "slug": "waste-characterization-audit-planner",
+    "subCategory": "Recycling programmes"
+   },
+   {
+    "slug": "household-hazardous-waste-event-manager",
+    "subCategory": "Municipal programmes"
+   },
+   {
+    "slug": "deposit-return-redemption-reconciler",
+    "subCategory": "Producer responsibility"
+   },
+   {
+    "slug": "landfill-gas-wellfield-tuning-log",
+    "subCategory": "Landfill"
+   },
+   {
+    "slug": "truck-payload-overload-monitor",
+    "subCategory": "Fleet"
    }
   ],
   "price": null
@@ -3137,6 +3213,10 @@
    {
     "slug": "market-relationship-scorecard",
     "subCategory": "Placement & Marketing"
+   },
+   {
+    "slug": "broker-fee-agreement-manager",
+    "subCategory": "Revenue & Finance"
    },
    {
     "slug": "contract-insurance-requirements-review",
@@ -4055,6 +4135,46 @@
   "planned": 30,
   "components": [
    {
+    "slug": "fire-apparatus-readiness-board",
+    "subCategory": "Fire – Apparatus & Equipment"
+   },
+   {
+    "slug": "fire-hydrant-inspection-flow-test",
+    "subCategory": "Fire – Water Supply"
+   },
+   {
+    "slug": "pre-incident-plan-manager",
+    "subCategory": "Fire – Operations"
+   },
+   {
+    "slug": "fire-inspection-occupancy-manager",
+    "subCategory": "Fire Prevention"
+   },
+   {
+    "slug": "evidence-property-room-manager",
+    "subCategory": "Law Enforcement – Property & Evidence"
+   },
+   {
+    "slug": "eoc-resource-request-tracker",
+    "subCategory": "Emergency Management"
+   },
+   {
+    "slug": "controlled-substance-log-manager",
+    "subCategory": "EMS – Medications"
+   },
+   {
+    "slug": "turnout-gear-ppe-tracker",
+    "subCategory": "Fire – PPE"
+   },
+   {
+    "slug": "scba-air-pack-maintenance-tracker",
+    "subCategory": "Fire – PPE"
+   },
+   {
+    "slug": "station-coverage-move-up-board",
+    "subCategory": "Fire/EMS – Deployment"
+   },
+   {
     "slug": "incident-accountability-board",
     "subCategory": "Incident Command"
    },
@@ -4065,6 +4185,34 @@
    {
     "slug": "ems-recertification-ce-tracker",
     "subCategory": "EMS – Workforce"
+   },
+   {
+    "slug": "use-of-force-review-manager",
+    "subCategory": "Law Enforcement – Accountability"
+   },
+   {
+    "slug": "citizen-complaint-investigation-tracker",
+    "subCategory": "Law Enforcement – Accountability"
+   },
+   {
+    "slug": "alarm-permit-false-alarm-manager",
+    "subCategory": "Public Safety – Alarms"
+   },
+   {
+    "slug": "mutual-aid-agreement-tracker",
+    "subCategory": "Emergency Management"
+   },
+   {
+    "slug": "public-alert-message-composer",
+    "subCategory": "Emergency Communications"
+   },
+   {
+    "slug": "hazmat-facility-tier-ii-register",
+    "subCategory": "Hazmat"
+   },
+   {
+    "slug": "special-event-safety-planner",
+    "subCategory": "Event Safety"
    },
    {
     "slug": "community-risk-reduction-program-tracker",
@@ -4159,6 +4307,82 @@
    {
     "slug": "fleet-accident-repair-case-desk",
     "subCategory": "Accident management"
+   },
+   {
+    "slug": "replacement-vehicle-desk",
+    "subCategory": "Driver services"
+   },
+   {
+    "slug": "vehicle-off-road-downtime-board",
+    "subCategory": "Service, maintenance & repair"
+   },
+   {
+    "slug": "pool-car-booking-desk",
+    "subCategory": "Corporate fleet"
+   },
+   {
+    "slug": "business-mileage-claim-desk",
+    "subCategory": "Corporate fleet"
+   },
+   {
+    "slug": "grey-fleet-compliance-register",
+    "subCategory": "Corporate fleet"
+   },
+   {
+    "slug": "driver-licence-check-desk",
+    "subCategory": "Driver & compliance"
+   },
+   {
+    "slug": "salary-sacrifice-scheme-manager",
+    "subCategory": "Sales"
+   },
+   {
+    "slug": "residual-value-risk-monitor",
+    "subCategory": "Portfolio risk"
+   },
+   {
+    "slug": "fleet-policy-exception-desk",
+    "subCategory": "Corporate fleet"
+   },
+   {
+    "slug": "lease-invoice-reconciliation-desk",
+    "subCategory": "Fleet finance"
+   },
+   {
+    "slug": "vehicle-registration-tax-tracker",
+    "subCategory": "Driver & compliance"
+   },
+   {
+    "slug": "service-due-booking-coordinator",
+    "subCategory": "Service, maintenance & repair"
+   },
+   {
+    "slug": "repair-network-performance-manager",
+    "subCategory": "Supplier management"
+   },
+   {
+    "slug": "driver-safety-coaching-programme",
+    "subCategory": "Driver & compliance"
+   },
+   {
+    "slug": "van-conversion-build-tracker",
+    "subCategory": "Vehicle supply"
+   },
+   {
+    "slug": "driver-change-reallocation-desk",
+    "subCategory": "Corporate fleet"
+   },
+   {
+    "slug": "fleet-cost-per-kilometre-analyzer",
+    "subCategory": "Fleet finance"
+   },
+   {
+    "slug": "fleet-account-review-builder",
+    "subCategory": "Account management"
+   },
+   {
+    "slug": "lessee-credit-exposure-monitor",
+    "subCategory": "Portfolio risk"
    }
   ],
   "price": null
@@ -4169,7 +4393,124 @@
   "industry": "Dental Practices",
   "status": "in progress",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "dental-treatment-plan-case-acceptance",
+    "subCategory": "Treatment & revenue"
+   },
+   {
+    "slug": "dental-pre-authorization-tracker",
+    "subCategory": "Insurance"
+   },
+   {
+    "slug": "dental-lab-case-tracker",
+    "subCategory": "Clinical operations"
+   },
+   {
+    "slug": "sterilization-cycle-spore-log",
+    "subCategory": "Infection control"
+   },
+   {
+    "slug": "hygiene-recare-recall-console",
+    "subCategory": "Patient retention"
+   },
+   {
+    "slug": "dental-insurance-eligibility-desk",
+    "subCategory": "Insurance"
+   },
+   {
+    "slug": "dental-claims-aging-denial-manager",
+    "subCategory": "Insurance"
+   },
+   {
+    "slug": "dental-morning-huddle-board",
+    "subCategory": "Practice management"
+   },
+   {
+    "slug": "dental-production-collections-tracker",
+    "subCategory": "Practice management"
+   },
+   {
+    "slug": "periodontal-charting-recorder",
+    "subCategory": "Clinical"
+   },
+   {
+    "slug": "orthodontic-treatment-progress-tracker",
+    "subCategory": "Clinical"
+   },
+   {
+    "slug": "implant-case-journey-tracker",
+    "subCategory": "Clinical operations"
+   },
+   {
+    "slug": "ortho-contract-billing-manager",
+    "subCategory": "Revenue"
+   },
+   {
+    "slug": "dental-radiograph-frequency-tracker",
+    "subCategory": "Clinical compliance"
+   },
+   {
+    "slug": "dental-waterline-testing-log",
+    "subCategory": "Infection control"
+   },
+   {
+    "slug": "dental-supply-budget-tracker",
+    "subCategory": "Operations"
+   },
+   {
+    "slug": "dental-asap-short-notice-list",
+    "subCategory": "Scheduling"
+   },
+   {
+    "slug": "dental-provider-credentialing-tracker",
+    "subCategory": "Practice management"
+   },
+   {
+    "slug": "dental-fee-schedule-comparator",
+    "subCategory": "Revenue"
+   },
+   {
+    "slug": "hygiene-department-performance-tracker",
+    "subCategory": "Practice management"
+   },
+   {
+    "slug": "dental-patient-complaint-desk",
+    "subCategory": "Governance"
+   },
+   {
+    "slug": "nhs-uda-contract-tracker",
+    "subCategory": "Contracts"
+   },
+   {
+    "slug": "dental-practice-compliance-calendar",
+    "subCategory": "Governance"
+   },
+   {
+    "slug": "amalgam-separator-waste-log",
+    "subCategory": "Environmental"
+   },
+   {
+    "slug": "school-sealant-program-manager",
+    "subCategory": "Public health dentistry"
+   },
+   {
+    "slug": "dental-associate-compensation-calculator",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "dental-era-payment-posting-console",
+    "subCategory": "Insurance"
+   },
+   {
+    "slug": "dental-school-clinic-requirements-tracker",
+    "subCategory": "Education"
+   },
+   {
+    "slug": "endodontic-treatment-record",
+    "subCategory": "Clinical"
+   }
+  ],
   "price": null
  }
 ]

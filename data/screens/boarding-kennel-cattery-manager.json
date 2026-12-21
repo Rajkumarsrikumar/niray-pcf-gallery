@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/boarding-kennel-cattery-manager/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Runs and pens",
+  "mobile": false,
+  "v": "06deb9a2"
+ },
+ {
+  "src": "/screens/boarding-kennel-cattery-manager/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Calendar",
+  "mobile": true,
+  "v": "e1738602"
+ },
+ {
+  "src": "/screens/boarding-kennel-cattery-manager/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Occupancy calendar",
+  "mobile": false,
+  "v": "82da01b5"
+ },
+ {
+  "src": "/screens/boarding-kennel-cattery-manager/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Care rounds medication",
+  "mobile": false,
+  "v": "c0d8c164"
+ },
+ {
+  "src": "/screens/boarding-kennel-cattery-manager/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Bookings list",
+  "mobile": false,
+  "v": "6cad8005"
+ },
+ {
+  "src": "/screens/boarding-kennel-cattery-manager/06.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Stay detail in house",
+  "mobile": false,
+  "v": "5341f913"
+ }
+]

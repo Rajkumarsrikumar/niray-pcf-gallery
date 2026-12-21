@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/grey-fleet-compliance-register/01.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Check",
+  "mobile": false,
+  "v": "a822a95e"
+ },
+ {
+  "src": "/screens/grey-fleet-compliance-register/02.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Cars",
+  "mobile": false,
+  "v": "274bb029"
+ },
+ {
+  "src": "/screens/grey-fleet-compliance-register/03.webp",
+  "w": 746,
+  "h": 1520,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "f45fdd2c"
+ },
+ {
+  "src": "/screens/grey-fleet-compliance-register/04.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Dashboard forecast and reasons",
+  "mobile": false,
+  "v": "fe6200ce"
+ },
+ {
+  "src": "/screens/grey-fleet-compliance-register/05.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Approve validation",
+  "mobile": false,
+  "v": "c9cde20c"
+ },
+ {
+  "src": "/screens/grey-fleet-compliance-register/06.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Exception validation",
+  "mobile": false,
+  "v": "2052d1cf"
+ }
+]

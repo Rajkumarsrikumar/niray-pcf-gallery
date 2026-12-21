@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/fire-inspection-occupancy-manager/01.webp",
+  "w": 965,
+  "h": 899,
+  "caption": "FireInspectionOccupancyManager hero",
+  "mobile": false,
+  "v": "091742af"
+ },
+ {
+  "src": "/screens/fire-inspection-occupancy-manager/02.webp",
+  "w": 385,
+  "h": 772,
+  "caption": "FireInspectionOccupancyManager",
+  "mobile": true,
+  "v": "90ac44c1"
+ }
+]

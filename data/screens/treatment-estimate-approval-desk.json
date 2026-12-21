@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/treatment-estimate-approval-desk/01.webp",
+  "w": 1400,
+  "h": 778,
+  "caption": "Portal staff itemsjson",
+  "mobile": false,
+  "v": "e9d584a6"
+ },
+ {
+  "src": "/screens/treatment-estimate-approval-desk/02.webp",
+  "w": 1400,
+  "h": 840,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "0ffc5d0e"
+ }
+]

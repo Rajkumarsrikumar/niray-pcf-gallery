@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/pre-incident-plan-manager/01.webp",
+  "w": 1351,
+  "h": 879,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "6354827b"
+ },
+ {
+  "src": "/screens/pre-incident-plan-manager/02.webp",
+  "w": 387,
+  "h": 785,
+  "caption": "Plans",
+  "mobile": true,
+  "v": "cf099176"
+ },
+ {
+  "src": "/screens/pre-incident-plan-manager/03.webp",
+  "w": 387,
+  "h": 779,
+  "caption": "Filters",
+  "mobile": true,
+  "v": "875d3f65"
+ },
+ {
+  "src": "/screens/pre-incident-plan-manager/04.webp",
+  "w": 1351,
+  "h": 879,
+  "caption": "Review board",
+  "mobile": false,
+  "v": "344181b7"
+ },
+ {
+  "src": "/screens/pre-incident-plan-manager/05.webp",
+  "w": 1351,
+  "h": 885,
+  "caption": "Board move blocked validation",
+  "mobile": false,
+  "v": "5c7e7ac7"
+ },
+ {
+  "src": "/screens/pre-incident-plan-manager/06.webp",
+  "w": 1351,
+  "h": 885,
+  "caption": "Board after approve undo",
+  "mobile": false,
+  "v": "1f404793"
+ }
+]

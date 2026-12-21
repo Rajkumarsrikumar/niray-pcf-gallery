@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/microchip-registration-tracker/01.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Detail panel",
+  "mobile": false,
+  "v": "f62548c8"
+ },
+ {
+  "src": "/screens/microchip-registration-tracker/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "94cec5d5"
+ },
+ {
+  "src": "/screens/microchip-registration-tracker/03.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Scan",
+  "mobile": true,
+  "v": "1e046644"
+ },
+ {
+  "src": "/screens/microchip-registration-tracker/04.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Followup",
+  "mobile": true,
+  "v": "9c4b9e51"
+ },
+ {
+  "src": "/screens/microchip-registration-tracker/05.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Transition validation",
+  "mobile": false,
+  "v": "e4c12a4f"
+ },
+ {
+  "src": "/screens/microchip-registration-tracker/06.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Implant duplicate chip",
+  "mobile": false,
+  "v": "44937cc4"
+ }
+]

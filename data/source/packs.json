@@ -5171,133 +5171,133 @@
    {
     "order": 12,
     "component": "LandfillEnvironmentalMonitoringLog",
-    "slug": null,
+    "slug": "landfill-environmental-monitoring-log",
     "subCategory": "Landfill",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "TransferStationLoadOutPlanner",
-    "slug": null,
+    "slug": "transfer-station-load-out-planner",
     "subCategory": "Facilities – Transfer station",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "DisposalTicketReconciler",
-    "slug": null,
+    "slug": "disposal-ticket-reconciler",
     "subCategory": "Finance",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "ResidentialRouteCompletionMonitor",
-    "slug": null,
+    "slug": "residential-route-completion-monitor",
     "subCategory": "Hauling & Dispatch",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "BulkyItemCollectionScheduler",
-    "slug": null,
+    "slug": "bulky-item-collection-scheduler",
     "subCategory": "Customer Service",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "CommodityRebatePricingManager",
-    "slug": null,
+    "slug": "commodity-rebate-pricing-manager",
     "subCategory": "Recycling – MRF",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "FranchiseContractPerformanceMonitor",
-    "slug": null,
+    "slug": "franchise-contract-performance-monitor",
     "subCategory": "Municipal contracts",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "TippingFeePriceBookManager",
-    "slug": null,
+    "slug": "tipping-fee-price-book-manager",
     "subCategory": "Facilities – Scale house",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "CollectionBillingExceptionsDesk",
-    "slug": null,
+    "slug": "collection-billing-exceptions-desk",
     "subCategory": "Finance",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "ScrapMetalBuyTicketDesk",
-    "slug": null,
+    "slug": "scrap-metal-buy-ticket-desk",
     "subCategory": "Scrap & metals",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "EWasteAssetDispositionTracker",
-    "slug": null,
+    "slug": "ewaste-asset-disposition-tracker",
     "subCategory": "E-waste & ITAD",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "CertificateOfDestructionManager",
-    "slug": null,
+    "slug": "certificate-of-destruction-manager",
     "subCategory": "E-waste & ITAD",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "OrganicsCompostWindrowTracker",
-    "slug": null,
+    "slug": "organics-compost-windrow-tracker",
     "subCategory": "Organics",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "ZeroWasteDiversionReporter",
-    "slug": null,
+    "slug": "zero-waste-diversion-reporter",
     "subCategory": "Customer reporting",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "WasteCharacterizationAuditPlanner",
-    "slug": null,
+    "slug": "waste-characterization-audit-planner",
     "subCategory": "Recycling programmes",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "HouseholdHazardousWasteEventManager",
-    "slug": null,
+    "slug": "household-hazardous-waste-event-manager",
     "subCategory": "Municipal programmes",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "DepositReturnRedemptionReconciler",
-    "slug": null,
+    "slug": "deposit-return-redemption-reconciler",
     "subCategory": "Producer responsibility",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "LandfillGasWellfieldTuningLog",
-    "slug": null,
+    "slug": "landfill-gas-wellfield-tuning-log",
     "subCategory": "Landfill",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "TruckPayloadOverloadMonitor",
-    "slug": null,
+    "slug": "truck-payload-overload-monitor",
     "subCategory": "Fleet",
     "status": "pending-sync"
    }
@@ -5511,7 +5511,7 @@
    {
     "order": 29,
     "component": "BrokerFeeAgreementManager",
-    "slug": null,
+    "slug": "broker-fee-agreement-manager",
     "subCategory": "Revenue & Finance",
     "status": "pending-sync"
    },
@@ -7083,70 +7083,70 @@
    {
     "order": 1,
     "component": "FireApparatusReadinessBoard",
-    "slug": null,
+    "slug": "fire-apparatus-readiness-board",
     "subCategory": "Fire – Apparatus & Equipment",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "FireHydrantInspectionFlowTest",
-    "slug": null,
+    "slug": "fire-hydrant-inspection-flow-test",
     "subCategory": "Fire – Water Supply",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "PreIncidentPlanManager",
-    "slug": null,
+    "slug": "pre-incident-plan-manager",
     "subCategory": "Fire – Operations",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "FireInspectionOccupancyManager",
-    "slug": null,
+    "slug": "fire-inspection-occupancy-manager",
     "subCategory": "Fire Prevention",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "EvidencePropertyRoomManager",
-    "slug": null,
+    "slug": "evidence-property-room-manager",
     "subCategory": "Law Enforcement – Property & Evidence",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "EocResourceRequestTracker",
-    "slug": null,
+    "slug": "eoc-resource-request-tracker",
     "subCategory": "Emergency Management",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "ControlledSubstanceLogManager",
-    "slug": null,
+    "slug": "controlled-substance-log-manager",
     "subCategory": "EMS – Medications",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "TurnoutGearPpeTracker",
-    "slug": null,
+    "slug": "turnout-gear-ppe-tracker",
     "subCategory": "Fire – PPE",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "ScbaAirPackMaintenanceTracker",
-    "slug": null,
+    "slug": "scba-air-pack-maintenance-tracker",
     "subCategory": "Fire – PPE",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "StationCoverageMoveUpBoard",
-    "slug": null,
+    "slug": "station-coverage-move-up-board",
     "subCategory": "Fire/EMS – Deployment",
     "status": "pending-sync"
    },
@@ -7174,49 +7174,49 @@
    {
     "order": 14,
     "component": "UseOfForceReviewManager",
-    "slug": null,
+    "slug": "use-of-force-review-manager",
     "subCategory": "Law Enforcement – Accountability",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "CitizenComplaintInvestigationTracker",
-    "slug": null,
+    "slug": "citizen-complaint-investigation-tracker",
     "subCategory": "Law Enforcement – Accountability",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "AlarmPermitFalseAlarmManager",
-    "slug": null,
+    "slug": "alarm-permit-false-alarm-manager",
     "subCategory": "Public Safety – Alarms",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "MutualAidAgreementTracker",
-    "slug": null,
+    "slug": "mutual-aid-agreement-tracker",
     "subCategory": "Emergency Management",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "PublicAlertMessageComposer",
-    "slug": null,
+    "slug": "public-alert-message-composer",
     "subCategory": "Emergency Communications",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "HazmatFacilityTierTwoRegister",
-    "slug": null,
+    "slug": "hazmat-facility-tier-ii-register",
     "subCategory": "Hazmat",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "SpecialEventSafetyPlanner",
-    "slug": null,
+    "slug": "special-event-safety-planner",
     "subCategory": "Event Safety",
     "status": "pending-sync"
    },
@@ -7381,133 +7381,133 @@
    {
     "order": 12,
     "component": "ReplacementVehicleDesk",
-    "slug": null,
+    "slug": "replacement-vehicle-desk",
     "subCategory": "Driver services",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "VehicleOffRoadDowntimeBoard",
-    "slug": null,
+    "slug": "vehicle-off-road-downtime-board",
     "subCategory": "Service, maintenance & repair",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "PoolCarBookingDesk",
-    "slug": null,
+    "slug": "pool-car-booking-desk",
     "subCategory": "Corporate fleet",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "BusinessMileageClaimDesk",
-    "slug": null,
+    "slug": "business-mileage-claim-desk",
     "subCategory": "Corporate fleet",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "GreyFleetComplianceRegister",
-    "slug": null,
+    "slug": "grey-fleet-compliance-register",
     "subCategory": "Corporate fleet",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "DriverLicenceCheckDesk",
-    "slug": null,
+    "slug": "driver-licence-check-desk",
     "subCategory": "Driver & compliance",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "SalarySacrificeSchemeManager",
-    "slug": null,
+    "slug": "salary-sacrifice-scheme-manager",
     "subCategory": "Sales",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "ResidualValueRiskMonitor",
-    "slug": null,
+    "slug": "residual-value-risk-monitor",
     "subCategory": "Portfolio risk",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "FleetPolicyExceptionDesk",
-    "slug": null,
+    "slug": "fleet-policy-exception-desk",
     "subCategory": "Corporate fleet",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "LeaseInvoiceReconciliationDesk",
-    "slug": null,
+    "slug": "lease-invoice-reconciliation-desk",
     "subCategory": "Fleet finance",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "VehicleRegistrationTaxTracker",
-    "slug": null,
+    "slug": "vehicle-registration-tax-tracker",
     "subCategory": "Driver & compliance",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "ServiceDueBookingCoordinator",
-    "slug": null,
+    "slug": "service-due-booking-coordinator",
     "subCategory": "Service, maintenance & repair",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "RepairNetworkPerformanceManager",
-    "slug": null,
+    "slug": "repair-network-performance-manager",
     "subCategory": "Supplier management",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "DriverSafetyCoachingProgramme",
-    "slug": null,
+    "slug": "driver-safety-coaching-programme",
     "subCategory": "Driver & compliance",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "VanConversionBuildTracker",
-    "slug": null,
+    "slug": "van-conversion-build-tracker",
     "subCategory": "Vehicle supply",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "DriverChangeReallocationDesk",
-    "slug": null,
+    "slug": "driver-change-reallocation-desk",
     "subCategory": "Corporate fleet",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "FleetCostPerKilometreAnalyzer",
-    "slug": null,
+    "slug": "fleet-cost-per-kilometre-analyzer",
     "subCategory": "Fleet finance",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "FleetAccountReviewBuilder",
-    "slug": null,
+    "slug": "fleet-account-review-builder",
     "subCategory": "Account management",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "LesseeCreditExposureMonitor",
-    "slug": null,
+    "slug": "lessee-credit-exposure-monitor",
     "subCategory": "Portfolio risk",
     "status": "pending-sync"
    }
@@ -7525,112 +7525,112 @@
    {
     "order": 1,
     "component": "DentalTreatmentPlanCaseAcceptance",
-    "slug": null,
+    "slug": "dental-treatment-plan-case-acceptance",
     "subCategory": "Treatment & revenue",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "DentalPreAuthorizationTracker",
-    "slug": null,
+    "slug": "dental-pre-authorization-tracker",
     "subCategory": "Insurance",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "DentalLabCaseTracker",
-    "slug": null,
+    "slug": "dental-lab-case-tracker",
     "subCategory": "Clinical operations",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "SterilizationCycleSporeLog",
-    "slug": null,
+    "slug": "sterilization-cycle-spore-log",
     "subCategory": "Infection control",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "HygieneRecareRecallConsole",
-    "slug": null,
+    "slug": "hygiene-recare-recall-console",
     "subCategory": "Patient retention",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "DentalInsuranceEligibilityDesk",
-    "slug": null,
+    "slug": "dental-insurance-eligibility-desk",
     "subCategory": "Insurance",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "DentalClaimsAgingDenialManager",
-    "slug": null,
+    "slug": "dental-claims-aging-denial-manager",
     "subCategory": "Insurance",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "DentalMorningHuddleBoard",
-    "slug": null,
+    "slug": "dental-morning-huddle-board",
     "subCategory": "Practice management",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "DentalProductionCollectionsTracker",
-    "slug": null,
+    "slug": "dental-production-collections-tracker",
     "subCategory": "Practice management",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "PeriodontalChartingRecorder",
-    "slug": null,
+    "slug": "periodontal-charting-recorder",
     "subCategory": "Clinical",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "OrthodonticTreatmentProgressTracker",
-    "slug": null,
+    "slug": "orthodontic-treatment-progress-tracker",
     "subCategory": "Clinical",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "ImplantCaseJourneyTracker",
-    "slug": null,
+    "slug": "implant-case-journey-tracker",
     "subCategory": "Clinical operations",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "OrthoContractBillingManager",
-    "slug": null,
+    "slug": "ortho-contract-billing-manager",
     "subCategory": "Revenue",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "DentalRadiographFrequencyTracker",
-    "slug": null,
+    "slug": "dental-radiograph-frequency-tracker",
     "subCategory": "Clinical compliance",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "DentalWaterlineTestingLog",
-    "slug": null,
+    "slug": "dental-waterline-testing-log",
     "subCategory": "Infection control",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "DentalSupplyBudgetTracker",
-    "slug": null,
+    "slug": "dental-supply-budget-tracker",
     "subCategory": "Operations",
     "status": "pending-sync"
    },
@@ -7644,91 +7644,91 @@
    {
     "order": 18,
     "component": "DentalAsapShortNoticeList",
-    "slug": null,
+    "slug": "dental-asap-short-notice-list",
     "subCategory": "Scheduling",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "DentalProviderCredentialingTracker",
-    "slug": null,
+    "slug": "dental-provider-credentialing-tracker",
     "subCategory": "Practice management",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "DentalFeeScheduleComparator",
-    "slug": null,
+    "slug": "dental-fee-schedule-comparator",
     "subCategory": "Revenue",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "HygieneDepartmentPerformanceTracker",
-    "slug": null,
+    "slug": "hygiene-department-performance-tracker",
     "subCategory": "Practice management",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "DentalPatientComplaintDesk",
-    "slug": null,
+    "slug": "dental-patient-complaint-desk",
     "subCategory": "Governance",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "NhsUdaContractTracker",
-    "slug": null,
+    "slug": "nhs-uda-contract-tracker",
     "subCategory": "Contracts",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "DentalPracticeComplianceCalendar",
-    "slug": null,
+    "slug": "dental-practice-compliance-calendar",
     "subCategory": "Governance",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "AmalgamWasteSeparatorLog",
-    "slug": null,
+    "slug": "amalgam-separator-waste-log",
     "subCategory": "Environmental",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "SchoolSealantProgramManager",
-    "slug": null,
+    "slug": "school-sealant-program-manager",
     "subCategory": "Public health dentistry",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "DentalAssociateCompensationCalculator",
-    "slug": null,
+    "slug": "dental-associate-compensation-calculator",
     "subCategory": "Finance",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "DentalEraPaymentPostingConsole",
-    "slug": null,
+    "slug": "dental-era-payment-posting-console",
     "subCategory": "Insurance",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "DentalSchoolClinicRequirementsTracker",
-    "slug": null,
+    "slug": "dental-school-clinic-requirements-tracker",
     "subCategory": "Education",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "EndodonticTreatmentRecord",
-    "slug": null,
+    "slug": "endodontic-treatment-record",
     "subCategory": "Clinical",
     "status": "pending-sync"
    }

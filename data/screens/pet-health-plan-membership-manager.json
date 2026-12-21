@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/pet-health-plan-membership-manager/01.webp",
+  "w": 1298,
+  "h": 860,
+  "caption": "PetHealthPlanMembershipManager hero",
+  "mobile": false,
+  "v": "ac7b6b32"
+ },
+ {
+  "src": "/screens/pet-health-plan-membership-manager/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "PetHealthPlanMembershipManager",
+  "mobile": true,
+  "v": "4b0fada1"
+ }
+]

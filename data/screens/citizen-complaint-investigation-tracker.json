@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/citizen-complaint-investigation-tracker/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "e4ed124b"
+ },
+ {
+  "src": "/screens/citizen-complaint-investigation-tracker/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Cases cards",
+  "mobile": true,
+  "v": "80687d94"
+ },
+ {
+  "src": "/screens/citizen-complaint-investigation-tracker/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Cases list all",
+  "mobile": false,
+  "v": "bfcb66f2"
+ },
+ {
+  "src": "/screens/citizen-complaint-investigation-tracker/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Cases grouped by unit",
+  "mobile": false,
+  "v": "2a3169ff"
+ },
+ {
+  "src": "/screens/citizen-complaint-investigation-tracker/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Bulk actions",
+  "mobile": false,
+  "v": "bf6c727a"
+ },
+ {
+  "src": "/screens/citizen-complaint-investigation-tracker/06.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Assign blocked involved officer",
+  "mobile": false,
+  "v": "a69a30d7"
+ }
+]

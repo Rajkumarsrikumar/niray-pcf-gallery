@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/practice-insurance-claim-desk/01.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Detail panel",
+  "mobile": false,
+  "v": "e9704a2f"
+ },
+ {
+  "src": "/screens/practice-insurance-claim-desk/02.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "01712416"
+ },
+ {
+  "src": "/screens/practice-insurance-claim-desk/03.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Claims",
+  "mobile": true,
+  "v": "85b2fec2"
+ },
+ {
+  "src": "/screens/practice-insurance-claim-desk/04.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Chase",
+  "mobile": true,
+  "v": "b57dfb3c"
+ },
+ {
+  "src": "/screens/practice-insurance-claim-desk/05.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Status change toast",
+  "mobile": false,
+  "v": "42f48007"
+ },
+ {
+  "src": "/screens/practice-insurance-claim-desk/06.webp",
+  "w": 1340,
+  "h": 800,
+  "caption": "Documents signed ready",
+  "mobile": false,
+  "v": "811ae2b7"
+ }
+]

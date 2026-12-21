@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/driver-safety-coaching-programme/01.webp",
+  "w": 1366,
+  "h": 900,
+  "caption": "DriverSafetyCoachingProgramme hero",
+  "mobile": false,
+  "v": "7d6f67d7"
+ },
+ {
+  "src": "/screens/driver-safety-coaching-programme/02.webp",
+  "w": 375,
+  "h": 780,
+  "caption": "DriverSafetyCoachingProgramme",
+  "mobile": true,
+  "v": "6fdb1f8f"
+ }
+]
