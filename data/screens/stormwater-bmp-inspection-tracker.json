@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/stormwater-bmp-inspection-tracker/01.webp",
+  "w": 1326,
+  "h": 820,
+  "caption": "StormwaterBmpInspectionTracker hero",
+  "mobile": false,
+  "v": "f12417fc"
+ },
+ {
+  "src": "/screens/stormwater-bmp-inspection-tracker/02.webp",
+  "w": 375,
+  "h": 792,
+  "caption": "StormwaterBmpInspectionTracker",
+  "mobile": true,
+  "v": "81012851"
+ }
+]

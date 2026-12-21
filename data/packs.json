@@ -3379,6 +3379,122 @@
    {
     "slug": "port-call-coordination-hub",
     "subCategory": "Port Operations"
+   },
+   {
+    "slug": "disbursement-account-reviewer",
+    "subCategory": "Port Agency"
+   },
+   {
+    "slug": "tug-pilot-dispatch-board",
+    "subCategory": "Marine Services"
+   },
+   {
+    "slug": "marina-slip-reservation-manager",
+    "subCategory": "Marinas"
+   },
+   {
+    "slug": "vessel-planned-maintenance-manager",
+    "subCategory": "Ship Management"
+   },
+   {
+    "slug": "crew-certificate-rotation-planner",
+    "subCategory": "Ship Management"
+   },
+   {
+    "slug": "harbour-dues-invoicing-console",
+    "subCategory": "Port Finance"
+   },
+   {
+    "slug": "bunker-delivery-note-tracker",
+    "subCategory": "Ship Operations"
+   },
+   {
+    "slug": "port-state-control-readiness-manager",
+    "subCategory": "Ship Management"
+   },
+   {
+    "slug": "terminal-gate-transaction-monitor",
+    "subCategory": "Terminals"
+   },
+   {
+    "slug": "reefer-container-monitoring-desk",
+    "subCategory": "Terminals"
+   },
+   {
+    "slug": "laytime-demurrage-statement-builder",
+    "subCategory": "Chartering"
+   },
+   {
+    "slug": "ship-vetting-inspection-tracker",
+    "subCategory": "Tankers"
+   },
+   {
+    "slug": "isps-facility-security-log",
+    "subCategory": "Port Security"
+   },
+   {
+    "slug": "ship-waste-reception-manager",
+    "subCategory": "Environment"
+   },
+   {
+    "slug": "dredging-survey-programme-tracker",
+    "subCategory": "Port Infrastructure"
+   },
+   {
+    "slug": "navigation-aid-maintenance-register",
+    "subCategory": "Port Infrastructure"
+   },
+   {
+    "slug": "port-lease-concession-manager",
+    "subCategory": "Port Estate"
+   },
+   {
+    "slug": "quay-crane-productivity-console",
+    "subCategory": "Terminals"
+   },
+   {
+    "slug": "empty-container-repositioning-planner",
+    "subCategory": "Container Lines"
+   },
+   {
+    "slug": "ship-supply-order-desk",
+    "subCategory": "Ship Supply"
+   },
+   {
+    "slug": "dry-dock-project-planner",
+    "subCategory": "Ship Repair"
+   },
+   {
+    "slug": "hull-biofouling-management-planner",
+    "subCategory": "Environment"
+   },
+   {
+    "slug": "shore-power-connection-scheduler",
+    "subCategory": "Environment"
+   },
+   {
+    "slug": "cruise-turnaround-operations-board",
+    "subCategory": "Cruise"
+   },
+   {
+    "slug": "ferry-sailing-capacity-manager",
+    "subCategory": "Ferries"
+   },
+   {
+    "slug": "voyage-charter-fixture-manager",
+    "subCategory": "Chartering"
+   },
+   {
+    "slug": "marine-incident-near-miss-log",
+    "subCategory": "Marine Safety"
+   },
+   {
+    "slug": "stevedore-gang-allocation-board",
+    "subCategory": "Terminals"
+   },
+   {
+    "slug": "port-emissions-inventory-tracker",
+    "subCategory": "Environment"
    }
   ],
   "price": null
@@ -3389,7 +3505,124 @@
   "industry": "Water & Wastewater",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "lead-service-line-inventory-manager",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "npdes-discharge-monitoring-console",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "sewer-cctv-inspection-reviewer",
+    "subCategory": "Asset Management"
+   },
+   {
+    "slug": "district-metered-area-leak-manager",
+    "subCategory": "Water Loss"
+   },
+   {
+    "slug": "sanitary-sewer-overflow-incident-log",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "industrial-pretreatment-permit-manager",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "compliance-sample-site-scheduler",
+    "subCategory": "Water Quality"
+   },
+   {
+    "slug": "fog-grease-trap-inspection-tracker",
+    "subCategory": "Wastewater"
+   },
+   {
+    "slug": "water-quality-complaint-desk",
+    "subCategory": "Customer Service"
+   },
+   {
+    "slug": "boil-water-notice-manager",
+    "subCategory": "Water Quality"
+   },
+   {
+    "slug": "capital-pipe-renewal-prioritiser",
+    "subCategory": "Asset Management"
+   },
+   {
+    "slug": "treatment-chemical-inventory-manager",
+    "subCategory": "Operations"
+   },
+   {
+    "slug": "unidirectional-flushing-planner",
+    "subCategory": "Distribution"
+   },
+   {
+    "slug": "stormwater-bmp-inspection-tracker",
+    "subCategory": "Stormwater"
+   },
+   {
+    "slug": "reservoir-tank-inspection-planner",
+    "subCategory": "Asset Management"
+   },
+   {
+    "slug": "biosolids-land-application-tracker",
+    "subCategory": "Wastewater"
+   },
+   {
+    "slug": "water-allocation-rights-ledger",
+    "subCategory": "Resources"
+   },
+   {
+    "slug": "consumer-confidence-report-builder",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "development-capacity-review-desk",
+    "subCategory": "Planning"
+   },
+   {
+    "slug": "infiltration-inflow-study-tracker",
+    "subCategory": "Wastewater"
+   },
+   {
+    "slug": "filter-performance-log",
+    "subCategory": "Operations"
+   },
+   {
+    "slug": "valve-shutdown-isolation-planner",
+    "subCategory": "Distribution"
+   },
+   {
+    "slug": "emergency-response-exercise-tracker",
+    "subCategory": "Resilience"
+   },
+   {
+    "slug": "wellfield-monitoring-console",
+    "subCategory": "Resources"
+   },
+   {
+    "slug": "lift-station-inspection-manager",
+    "subCategory": "Wastewater"
+   },
+   {
+    "slug": "sewer-manhole-inspection-register",
+    "subCategory": "Asset Management"
+   },
+   {
+    "slug": "trade-waste-charge-calculator",
+    "subCategory": "Billing"
+   },
+   {
+    "slug": "drought-restriction-enforcement-desk",
+    "subCategory": "Customer Service"
+   },
+   {
+    "slug": "pump-energy-optimisation-scheduler",
+    "subCategory": "Operations"
+   }
+  ],
   "price": null
  },
  {
@@ -3398,7 +3631,128 @@
   "industry": "Food & Beverage",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "haccp-ccp-monitoring-console",
+    "subCategory": "Food safety – HACCP"
+   },
+   {
+    "slug": "food-traceability-kde-cte-recorder",
+    "subCategory": "Traceability – FSMA 204"
+   },
+   {
+    "slug": "pathogen-environmental-monitoring-program",
+    "subCategory": "Food safety – EMP"
+   },
+   {
+    "slug": "allergen-changeover-validation-manager",
+    "subCategory": "Food safety – Allergens"
+   },
+   {
+    "slug": "sanitation-master-schedule-manager",
+    "subCategory": "Hygiene"
+   },
+   {
+    "slug": "foreign-body-detection-verification-log",
+    "subCategory": "Food safety – Foreign body"
+   },
+   {
+    "slug": "mock-recall-exercise-manager",
+    "subCategory": "Recall readiness"
+   },
+   {
+    "slug": "ingredient-supplier-risk-approval-hub",
+    "subCategory": "Supplier assurance"
+   },
+   {
+    "slug": "food-fraud-vulnerability-assessment",
+    "subCategory": "Food fraud / VACCP"
+   },
+   {
+    "slug": "food-defense-plan-manager",
+    "subCategory": "Food defense / TACCP"
+   },
+   {
+    "slug": "nutrition-label-panel-builder",
+    "subCategory": "Labelling"
+   },
+   {
+    "slug": "finished-product-hold-release-console",
+    "subCategory": "Quality release"
+   },
+   {
+    "slug": "pack-weight-giveaway-monitor",
+    "subCategory": "Packing"
+   },
+   {
+    "slug": "brewhouse-fermentation-tank-board",
+    "subCategory": "Beverage – Brewing"
+   },
+   {
+    "slug": "winery-cellar-operations-manager",
+    "subCategory": "Beverage – Wine"
+   },
+   {
+    "slug": "distillery-cask-inventory-manager",
+    "subCategory": "Beverage – Spirits"
+   },
+   {
+    "slug": "bonded-warehouse-excise-ledger",
+    "subCategory": "Beverage – Excise"
+   },
+   {
+    "slug": "consumer-complaint-food-safety-desk",
+    "subCategory": "Complaints"
+   },
+   {
+    "slug": "pest-control-activity-log",
+    "subCategory": "Prerequisites"
+   },
+   {
+    "slug": "glass-brittle-plastic-register",
+    "subCategory": "Prerequisites"
+   },
+   {
+    "slug": "thermal-process-record-reviewer",
+    "subCategory": "Process control"
+   },
+   {
+    "slug": "line-start-label-verification",
+    "subCategory": "Packing"
+   },
+   {
+    "slug": "retailer-deduction-dispute-manager",
+    "subCategory": "Commercial – CPG"
+   },
+   {
+    "slug": "dsd-route-settlement-console",
+    "subCategory": "Beverage – DSD"
+   },
+   {
+    "slug": "sensory-panel-evaluation-manager",
+    "subCategory": "Product quality"
+   },
+   {
+    "slug": "food-safety-culture-plan-tracker",
+    "subCategory": "Culture"
+   },
+   {
+    "slug": "specialty-certification-mass-balance",
+    "subCategory": "Certification"
+   },
+   {
+    "slug": "cip-cycle-verification-log",
+    "subCategory": "Hygiene"
+   },
+   {
+    "slug": "product-specification-sheet-builder",
+    "subCategory": "Specifications"
+   },
+   {
+    "slug": "nutrient-reformulation-target-tracker",
+    "subCategory": "Product development"
+   }
+  ],
   "price": null
  },
  {
@@ -3407,7 +3761,52 @@
   "industry": "Defence Logistics",
   "status": "complete",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "fleet-readiness-serviceability-board",
+    "subCategory": "Readiness"
+   },
+   {
+    "slug": "sustainment-logstat-console",
+    "subCategory": "Logistics status"
+   },
+   {
+    "slug": "supply-requisition-priority-tracker",
+    "subCategory": "Supply"
+   },
+   {
+    "slug": "hand-receipt-accountability-manager",
+    "subCategory": "Property accountability"
+   },
+   {
+    "slug": "unit-deployment-load-planner",
+    "subCategory": "Deployment"
+   },
+   {
+    "slug": "convoy-movement-control-planner",
+    "subCategory": "Movement control"
+   },
+   {
+    "slug": "nsn-codification-request-tracker",
+    "subCategory": "Codification"
+   },
+   {
+    "slug": "controlled-exchange-cannibalisation-register",
+    "subCategory": "Maintenance"
+   },
+   {
+    "slug": "ammunition-lot-surveillance-manager",
+    "subCategory": "Ammunition"
+   },
+   {
+    "slug": "training-ammunition-allocation-tracker",
+    "subCategory": "Ammunition"
+   },
+   {
+    "slug": "sensitive-items-armoury-issue-log",
+    "subCategory": "Security"
+   }
+  ],
   "price": null
  },
  {

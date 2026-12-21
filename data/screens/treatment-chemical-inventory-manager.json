@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/treatment-chemical-inventory-manager/01.webp",
+  "w": 1326,
+  "h": 820,
+  "caption": "TreatmentChemicalInventoryManager hero",
+  "mobile": false,
+  "v": "6493a256"
+ },
+ {
+  "src": "/screens/treatment-chemical-inventory-manager/02.webp",
+  "w": 375,
+  "h": 792,
+  "caption": "TreatmentChemicalInventoryManager",
+  "mobile": true,
+  "v": "331284f3"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/shore-power-connection-scheduler/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Berth schedule 48h",
+  "mobile": false,
+  "v": "e1011165"
+ },
+ {
+  "src": "/screens/shore-power-connection-scheduler/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "M form",
+  "mobile": true,
+  "v": "5f8361b3"
+ },
+ {
+  "src": "/screens/shore-power-connection-scheduler/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Bookings",
+  "mobile": false,
+  "v": "e04cb386"
+ },
+ {
+  "src": "/screens/shore-power-connection-scheduler/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Compatibility checks",
+  "mobile": false,
+  "v": "3a0e4584"
+ },
+ {
+  "src": "/screens/shore-power-connection-scheduler/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Moved berth compatible",
+  "mobile": false,
+  "v": "0c4072f6"
+ },
+ {
+  "src": "/screens/shore-power-connection-scheduler/06.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Status blocked confirm",
+  "mobile": false,
+  "v": "1c24cb22"
+ }
+]

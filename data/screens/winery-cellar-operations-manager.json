@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/winery-cellar-operations-manager/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Demo cellar map",
+  "mobile": false,
+  "v": "4476d24d"
+ },
+ {
+  "src": "/screens/winery-cellar-operations-manager/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "c808eea4"
+ },
+ {
+  "src": "/screens/winery-cellar-operations-manager/03.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Lots",
+  "mobile": true,
+  "v": "adbc603b"
+ },
+ {
+  "src": "/screens/winery-cellar-operations-manager/04.webp",
+  "w": 1220,
+  "h": 860,
+  "caption": "Detail stuck ferment chart",
+  "mobile": false,
+  "v": "62c4070c"
+ },
+ {
+  "src": "/screens/winery-cellar-operations-manager/05.webp",
+  "w": 1220,
+  "h": 860,
+  "caption": "Rule blocked not dry",
+  "mobile": false,
+  "v": "e3bbe57f"
+ },
+ {
+  "src": "/screens/winery-cellar-operations-manager/06.webp",
+  "w": 1220,
+  "h": 860,
+  "caption": "Cellar after rack",
+  "mobile": false,
+  "v": "bb3c752f"
+ }
+]

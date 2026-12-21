@@ -6206,203 +6206,203 @@
    {
     "order": 2,
     "component": "DisbursementAccountReviewer",
-    "slug": null,
+    "slug": "disbursement-account-reviewer",
     "subCategory": "Port Agency",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "TugPilotageDispatchBoard",
-    "slug": null,
+    "slug": "tug-pilot-dispatch-board",
     "subCategory": "Marine Services",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "MarinaSlipReservationManager",
-    "slug": null,
+    "slug": "marina-slip-reservation-manager",
     "subCategory": "Marinas",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "VesselPlannedMaintenanceManager",
-    "slug": null,
+    "slug": "vessel-planned-maintenance-manager",
     "subCategory": "Ship Management",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "CrewCertificateRotationPlanner",
-    "slug": null,
+    "slug": "crew-certificate-rotation-planner",
     "subCategory": "Ship Management",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "HarbourDuesInvoicingConsole",
-    "slug": null,
+    "slug": "harbour-dues-invoicing-console",
     "subCategory": "Port Finance",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "BunkerDeliveryNoteTracker",
-    "slug": null,
+    "slug": "bunker-delivery-note-tracker",
     "subCategory": "Ship Operations",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "PortStateControlReadinessManager",
-    "slug": null,
+    "slug": "port-state-control-readiness-manager",
     "subCategory": "Ship Management",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "TerminalGateTransactionMonitor",
-    "slug": null,
+    "slug": "terminal-gate-transaction-monitor",
     "subCategory": "Terminals",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "ReeferContainerMonitoringDesk",
-    "slug": null,
+    "slug": "reefer-container-monitoring-desk",
     "subCategory": "Terminals",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "LaytimeDemurrageStatementBuilder",
-    "slug": null,
+    "slug": "laytime-demurrage-statement-builder",
     "subCategory": "Chartering",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "ShipVettingInspectionTracker",
-    "slug": null,
+    "slug": "ship-vetting-inspection-tracker",
     "subCategory": "Tankers",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "IspsFacilitySecurityLog",
-    "slug": null,
+    "slug": "isps-facility-security-log",
     "subCategory": "Port Security",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "ShipWasteReceptionManager",
-    "slug": null,
+    "slug": "ship-waste-reception-manager",
     "subCategory": "Environment",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "DredgingSurveyProgrammeTracker",
-    "slug": null,
+    "slug": "dredging-survey-programme-tracker",
     "subCategory": "Port Infrastructure",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "NavigationAidMaintenanceRegister",
-    "slug": null,
+    "slug": "navigation-aid-maintenance-register",
     "subCategory": "Port Infrastructure",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "PortLeaseConcessionManager",
-    "slug": null,
+    "slug": "port-lease-concession-manager",
     "subCategory": "Port Estate",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "QuayCraneProductivityConsole",
-    "slug": null,
+    "slug": "quay-crane-productivity-console",
     "subCategory": "Terminals",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "EmptyContainerRepositioningPlanner",
-    "slug": null,
+    "slug": "empty-container-repositioning-planner",
     "subCategory": "Container Lines",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "ShipSupplyOrderDesk",
-    "slug": null,
+    "slug": "ship-supply-order-desk",
     "subCategory": "Ship Supply",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "DryDockProjectPlanner",
-    "slug": null,
+    "slug": "dry-dock-project-planner",
     "subCategory": "Ship Repair",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "HullBiofoulingManagementPlanner",
-    "slug": null,
+    "slug": "hull-biofouling-management-planner",
     "subCategory": "Environment",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "ShorePowerConnectionScheduler",
-    "slug": null,
+    "slug": "shore-power-connection-scheduler",
     "subCategory": "Environment",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "CruiseTurnaroundOperationsBoard",
-    "slug": null,
+    "slug": "cruise-turnaround-operations-board",
     "subCategory": "Cruise",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "FerrySailingCapacityManager",
-    "slug": null,
+    "slug": "ferry-sailing-capacity-manager",
     "subCategory": "Ferries",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "VoyageCharterFixtureManager",
-    "slug": null,
+    "slug": "voyage-charter-fixture-manager",
     "subCategory": "Chartering",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "MarineIncidentNearMissLog",
-    "slug": null,
+    "slug": "marine-incident-near-miss-log",
     "subCategory": "Marine Safety",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "StevedoreGangAllocationBoard",
-    "slug": null,
+    "slug": "stevedore-gang-allocation-board",
     "subCategory": "Terminals",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "PortEmissionsInventoryTracker",
-    "slug": null,
+    "slug": "port-emissions-inventory-tracker",
     "subCategory": "Environment",
     "status": "pending-sync"
    }
@@ -6420,14 +6420,14 @@
    {
     "order": 1,
     "component": "LeadServiceLineInventoryManager",
-    "slug": null,
+    "slug": "lead-service-line-inventory-manager",
     "subCategory": "Compliance",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "NpdesDischargeMonitoringConsole",
-    "slug": null,
+    "slug": "npdes-discharge-monitoring-console",
     "subCategory": "Compliance",
     "status": "pending-sync"
    },
@@ -6441,189 +6441,189 @@
    {
     "order": 4,
     "component": "SewerCctvInspectionReviewer",
-    "slug": null,
+    "slug": "sewer-cctv-inspection-reviewer",
     "subCategory": "Asset Management",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "DistrictMeteredAreaLeakManager",
-    "slug": null,
+    "slug": "district-metered-area-leak-manager",
     "subCategory": "Water Loss",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "SanitarySewerOverflowIncidentLog",
-    "slug": null,
+    "slug": "sanitary-sewer-overflow-incident-log",
     "subCategory": "Compliance",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "IndustrialPretreatmentPermitManager",
-    "slug": null,
+    "slug": "industrial-pretreatment-permit-manager",
     "subCategory": "Compliance",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "ComplianceSampleSiteScheduler",
-    "slug": null,
+    "slug": "compliance-sample-site-scheduler",
     "subCategory": "Water Quality",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "FogGreaseTrapInspectionTracker",
-    "slug": null,
+    "slug": "fog-grease-trap-inspection-tracker",
     "subCategory": "Wastewater",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "WaterQualityComplaintDesk",
-    "slug": null,
+    "slug": "water-quality-complaint-desk",
     "subCategory": "Customer Service",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "BoilWaterNoticeManager",
-    "slug": null,
+    "slug": "boil-water-notice-manager",
     "subCategory": "Water Quality",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "CapitalPipeRenewalPrioritiser",
-    "slug": null,
+    "slug": "capital-pipe-renewal-prioritiser",
     "subCategory": "Asset Management",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "TreatmentChemicalInventoryManager",
-    "slug": null,
+    "slug": "treatment-chemical-inventory-manager",
     "subCategory": "Operations",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "UnidirectionalFlushingPlanner",
-    "slug": null,
+    "slug": "unidirectional-flushing-planner",
     "subCategory": "Distribution",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "StormwaterBmpInspectionTracker",
-    "slug": null,
+    "slug": "stormwater-bmp-inspection-tracker",
     "subCategory": "Stormwater",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "ReservoirTankInspectionPlanner",
-    "slug": null,
+    "slug": "reservoir-tank-inspection-planner",
     "subCategory": "Asset Management",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "BiosolidsLandApplicationTracker",
-    "slug": null,
+    "slug": "biosolids-land-application-tracker",
     "subCategory": "Wastewater",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "WaterAllocationRightsLedger",
-    "slug": null,
+    "slug": "water-allocation-rights-ledger",
     "subCategory": "Resources",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "ConsumerConfidenceReportBuilder",
-    "slug": null,
+    "slug": "consumer-confidence-report-builder",
     "subCategory": "Compliance",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "DevelopmentCapacityReviewDesk",
-    "slug": null,
+    "slug": "development-capacity-review-desk",
     "subCategory": "Planning",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "InfiltrationInflowStudyTracker",
-    "slug": null,
+    "slug": "infiltration-inflow-study-tracker",
     "subCategory": "Wastewater",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "FilterPerformanceLog",
-    "slug": null,
+    "slug": "filter-performance-log",
     "subCategory": "Operations",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "ValveShutdownIsolationPlanner",
-    "slug": null,
+    "slug": "valve-shutdown-isolation-planner",
     "subCategory": "Distribution",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "EmergencyResponseExerciseTracker",
-    "slug": null,
+    "slug": "emergency-response-exercise-tracker",
     "subCategory": "Resilience",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "WellfieldMonitoringConsole",
-    "slug": null,
+    "slug": "wellfield-monitoring-console",
     "subCategory": "Resources",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "LiftStationInspectionManager",
-    "slug": null,
+    "slug": "lift-station-inspection-manager",
     "subCategory": "Wastewater",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "SewerManholeInspectionRegister",
-    "slug": null,
+    "slug": "sewer-manhole-inspection-register",
     "subCategory": "Asset Management",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "TradeWasteChargeCalculator",
-    "slug": null,
+    "slug": "trade-waste-charge-calculator",
     "subCategory": "Billing",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "DroughtRestrictionEnforcementDesk",
-    "slug": null,
+    "slug": "drought-restriction-enforcement-desk",
     "subCategory": "Customer Service",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "PumpEnergyOptimisationScheduler",
-    "slug": null,
+    "slug": "pump-energy-optimisation-scheduler",
     "subCategory": "Operations",
     "status": "pending-sync"
    }
@@ -6641,210 +6641,210 @@
    {
     "order": 1,
     "component": "HaccpCcpMonitoringConsole",
-    "slug": null,
+    "slug": "haccp-ccp-monitoring-console",
     "subCategory": "Food safety – HACCP",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "FoodTraceabilityKdeCteRecorder",
-    "slug": null,
+    "slug": "food-traceability-kde-cte-recorder",
     "subCategory": "Traceability – FSMA 204",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "PathogenEnvironmentalMonitoringProgram",
-    "slug": null,
+    "slug": "pathogen-environmental-monitoring-program",
     "subCategory": "Food safety – EMP",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "AllergenChangeoverValidationManager",
-    "slug": null,
+    "slug": "allergen-changeover-validation-manager",
     "subCategory": "Food safety – Allergens",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "SanitationMasterScheduleManager",
-    "slug": null,
+    "slug": "sanitation-master-schedule-manager",
     "subCategory": "Hygiene",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "ForeignBodyDetectionVerificationLog",
-    "slug": null,
+    "slug": "foreign-body-detection-verification-log",
     "subCategory": "Food safety – Foreign body",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "MockRecallExerciseManager",
-    "slug": null,
+    "slug": "mock-recall-exercise-manager",
     "subCategory": "Recall readiness",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "IngredientSupplierRiskApprovalHub",
-    "slug": null,
+    "slug": "ingredient-supplier-risk-approval-hub",
     "subCategory": "Supplier assurance",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "FoodFraudVulnerabilityAssessment",
-    "slug": null,
+    "slug": "food-fraud-vulnerability-assessment",
     "subCategory": "Food fraud / VACCP",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "FoodDefensePlanManager",
-    "slug": null,
+    "slug": "food-defense-plan-manager",
     "subCategory": "Food defense / TACCP",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "NutritionLabelPanelBuilder",
-    "slug": null,
+    "slug": "nutrition-label-panel-builder",
     "subCategory": "Labelling",
     "status": "pending-sync"
    },
    {
     "order": 12,
     "component": "FinishedProductHoldReleaseConsole",
-    "slug": null,
+    "slug": "finished-product-hold-release-console",
     "subCategory": "Quality release",
     "status": "pending-sync"
    },
    {
     "order": 13,
     "component": "PackWeightGiveawayMonitor",
-    "slug": null,
+    "slug": "pack-weight-giveaway-monitor",
     "subCategory": "Packing",
     "status": "pending-sync"
    },
    {
     "order": 14,
     "component": "BrewhouseFermentationTankBoard",
-    "slug": null,
+    "slug": "brewhouse-fermentation-tank-board",
     "subCategory": "Beverage – Brewing",
     "status": "pending-sync"
    },
    {
     "order": 15,
     "component": "WineryCellarOperationsManager",
-    "slug": null,
+    "slug": "winery-cellar-operations-manager",
     "subCategory": "Beverage – Wine",
     "status": "pending-sync"
    },
    {
     "order": 16,
     "component": "DistilleryCaskInventoryManager",
-    "slug": null,
+    "slug": "distillery-cask-inventory-manager",
     "subCategory": "Beverage – Spirits",
     "status": "pending-sync"
    },
    {
     "order": 17,
     "component": "BondedWarehouseExciseLedger",
-    "slug": null,
+    "slug": "bonded-warehouse-excise-ledger",
     "subCategory": "Beverage – Excise",
     "status": "pending-sync"
    },
    {
     "order": 18,
     "component": "ConsumerComplaintFoodSafetyDesk",
-    "slug": null,
+    "slug": "consumer-complaint-food-safety-desk",
     "subCategory": "Complaints",
     "status": "pending-sync"
    },
    {
     "order": 19,
     "component": "PestControlActivityLog",
-    "slug": null,
+    "slug": "pest-control-activity-log",
     "subCategory": "Prerequisites",
     "status": "pending-sync"
    },
    {
     "order": 20,
     "component": "GlassBrittlePlasticRegister",
-    "slug": null,
+    "slug": "glass-brittle-plastic-register",
     "subCategory": "Prerequisites",
     "status": "pending-sync"
    },
    {
     "order": 21,
     "component": "ThermalProcessRecordReviewer",
-    "slug": null,
+    "slug": "thermal-process-record-reviewer",
     "subCategory": "Process control",
     "status": "pending-sync"
    },
    {
     "order": 22,
     "component": "LineStartLabelVerification",
-    "slug": null,
+    "slug": "line-start-label-verification",
     "subCategory": "Packing",
     "status": "pending-sync"
    },
    {
     "order": 23,
     "component": "RetailerDeductionDisputeManager",
-    "slug": null,
+    "slug": "retailer-deduction-dispute-manager",
     "subCategory": "Commercial – CPG",
     "status": "pending-sync"
    },
    {
     "order": 24,
     "component": "DsdRouteSettlementConsole",
-    "slug": null,
+    "slug": "dsd-route-settlement-console",
     "subCategory": "Beverage – DSD",
     "status": "pending-sync"
    },
    {
     "order": 25,
     "component": "SensoryPanelEvaluationManager",
-    "slug": null,
+    "slug": "sensory-panel-evaluation-manager",
     "subCategory": "Product quality",
     "status": "pending-sync"
    },
    {
     "order": 26,
     "component": "FoodSafetyCulturePlanTracker",
-    "slug": null,
+    "slug": "food-safety-culture-plan-tracker",
     "subCategory": "Culture",
     "status": "pending-sync"
    },
    {
     "order": 27,
     "component": "SpecialtyCertificationMassBalance",
-    "slug": null,
+    "slug": "specialty-certification-mass-balance",
     "subCategory": "Certification",
     "status": "pending-sync"
    },
    {
     "order": 28,
     "component": "CipCycleVerificationLog",
-    "slug": null,
+    "slug": "cip-cycle-verification-log",
     "subCategory": "Hygiene",
     "status": "pending-sync"
    },
    {
     "order": 29,
     "component": "ProductSpecificationSheetBuilder",
-    "slug": null,
+    "slug": "product-specification-sheet-builder",
     "subCategory": "Specifications",
     "status": "pending-sync"
    },
    {
     "order": 30,
     "component": "NutrientReformulationTargetTracker",
-    "slug": null,
+    "slug": "nutrient-reformulation-target-tracker",
     "subCategory": "Product development",
     "status": "pending-sync"
    }
@@ -6862,77 +6862,77 @@
    {
     "order": 1,
     "component": "FleetReadinessServiceabilityBoard",
-    "slug": null,
+    "slug": "fleet-readiness-serviceability-board",
     "subCategory": "Readiness",
     "status": "pending-sync"
    },
    {
     "order": 2,
     "component": "SustainmentLogstatConsole",
-    "slug": null,
+    "slug": "sustainment-logstat-console",
     "subCategory": "Logistics status",
     "status": "pending-sync"
    },
    {
     "order": 3,
     "component": "SupplyRequisitionPriorityTracker",
-    "slug": null,
+    "slug": "supply-requisition-priority-tracker",
     "subCategory": "Supply",
     "status": "pending-sync"
    },
    {
     "order": 4,
     "component": "HandReceiptAccountabilityManager",
-    "slug": null,
+    "slug": "hand-receipt-accountability-manager",
     "subCategory": "Property accountability",
     "status": "pending-sync"
    },
    {
     "order": 5,
     "component": "UnitDeploymentLoadPlanner",
-    "slug": null,
+    "slug": "unit-deployment-load-planner",
     "subCategory": "Deployment",
     "status": "pending-sync"
    },
    {
     "order": 6,
     "component": "ConvoyMovementControlPlanner",
-    "slug": null,
+    "slug": "convoy-movement-control-planner",
     "subCategory": "Movement control",
     "status": "pending-sync"
    },
    {
     "order": 7,
     "component": "NsnCodificationRequestTracker",
-    "slug": null,
+    "slug": "nsn-codification-request-tracker",
     "subCategory": "Codification",
     "status": "pending-sync"
    },
    {
     "order": 8,
     "component": "ControlledExchangeCannibalisationRegister",
-    "slug": null,
+    "slug": "controlled-exchange-cannibalisation-register",
     "subCategory": "Maintenance",
     "status": "pending-sync"
    },
    {
     "order": 9,
     "component": "AmmunitionLotSurveillanceManager",
-    "slug": null,
+    "slug": "ammunition-lot-surveillance-manager",
     "subCategory": "Ammunition",
     "status": "pending-sync"
    },
    {
     "order": 10,
     "component": "TrainingAmmunitionAllocationTracker",
-    "slug": null,
+    "slug": "training-ammunition-allocation-tracker",
     "subCategory": "Ammunition",
     "status": "pending-sync"
    },
    {
     "order": 11,
     "component": "SensitiveItemsArmouryIssueLog",
-    "slug": null,
+    "slug": "sensitive-items-armoury-issue-log",
     "subCategory": "Security",
     "status": "pending-sync"
    },

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/reefer-container-monitoring-desk/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "2c1613d9"
+ },
+ {
+  "src": "/screens/reefer-container-monitoring-desk/02.webp",
+  "w": 375,
+  "h": 780,
+  "caption": "Rounds",
+  "mobile": true,
+  "v": "2e6ff67f"
+ },
+ {
+  "src": "/screens/reefer-container-monitoring-desk/03.webp",
+  "w": 375,
+  "h": 780,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "26604999"
+ },
+ {
+  "src": "/screens/reefer-container-monitoring-desk/04.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Rounds escalations",
+  "mobile": false,
+  "v": "7d9c68d4"
+ },
+ {
+  "src": "/screens/reefer-container-monitoring-desk/05.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Detail trend",
+  "mobile": false,
+  "v": "7ad89336"
+ },
+ {
+  "src": "/screens/reefer-container-monitoring-desk/06.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Status change clear alarm",
+  "mobile": false,
+  "v": "dbff6a2d"
+ }
+]
