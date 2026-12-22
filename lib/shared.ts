@@ -47,6 +47,7 @@ export const theme: Record<string, Theme> = {
   "Water & Wastewater": { color: "#1B7FA6", on: "#FFFFFF", soft: "#E3F1F6", icon: "bolt", blurb: "Treatment, networks, sampling, permits and field operations." },
   "Vehicle Leasing & Fleet Management": { color: "#5D6D7E", on: "#FFFFFF", soft: "#EDEFF1", icon: "arrow", blurb: "Lease quotes, fleet operations, maintenance and end-of-contract." },
   "Recruitment & Staffing": { color: "#8E4585", on: "#FFFFFF", soft: "#F4E9F1", icon: "search", blurb: "Job orders, candidates, interviews, timesheets and placements." },
+  "Childcare & Early Learning": { color: "#E86A92", on: "#FFFFFF", soft: "#FDEDF2", icon: "heart", blurb: "Enrolments, waitlists, sign-in and sign-out, ratios and parent updates." },
 };
 export const themeFor = (industry: string) => theme[industry] ?? theme["Cross-industry"];
 
