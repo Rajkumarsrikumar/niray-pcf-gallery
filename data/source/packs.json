@@ -7961,7 +7961,7 @@
   "industry": "Childcare & Early Learning",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 2,
+  "componentsBuilt": 7,
   "price": null,
   "components": [
    {
@@ -7981,35 +7981,35 @@
    {
     "order": 3,
     "component": "ChildcareFeeSubsidyBillingDesk",
-    "slug": null,
+    "slug": "childcare-fee-subsidy-billing-desk",
     "subCategory": "Finance",
     "status": "reserved"
    },
    {
     "order": 4,
     "component": "PreschoolEnrolmentApplicationDesk",
-    "slug": null,
+    "slug": "preschool-enrolment-application-desk",
     "subCategory": "Enrolment & capacity",
     "status": "planned"
    },
    {
     "order": 5,
     "component": "CentreEnquiryTourBooker",
-    "slug": null,
+    "slug": "centre-enquiry-tour-booker",
     "subCategory": "Enrolment & capacity",
     "status": "planned"
    },
    {
     "order": 6,
     "component": "RoomStaffDeploymentPlanner",
-    "slug": null,
+    "slug": "room-staff-deployment-planner",
     "subCategory": "Staffing",
     "status": "planned"
    },
    {
     "order": 7,
     "component": "InfantCareRoutineLog",
-    "slug": null,
+    "slug": "infant-care-routine-log",
     "subCategory": "Daily care",
     "status": "planned"
    },

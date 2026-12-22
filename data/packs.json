@@ -4645,6 +4645,26 @@
    {
     "slug": "child-sign-in-out-ratio-monitor",
     "subCategory": "Daily operations"
+   },
+   {
+    "slug": "childcare-fee-subsidy-billing-desk",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "preschool-enrolment-application-desk",
+    "subCategory": "Enrolment & capacity"
+   },
+   {
+    "slug": "centre-enquiry-tour-booker",
+    "subCategory": "Enrolment & capacity"
+   },
+   {
+    "slug": "room-staff-deployment-planner",
+    "subCategory": "Staffing"
+   },
+   {
+    "slug": "infant-care-routine-log",
+    "subCategory": "Daily care"
    }
   ],
   "price": null

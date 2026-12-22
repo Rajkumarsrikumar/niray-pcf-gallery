@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/centre-enquiry-tour-booker/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Multiselect bulk actions",
+  "mobile": false,
+  "v": "914b9973"
+ },
+ {
+  "src": "/screens/centre-enquiry-tour-booker/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "List",
+  "mobile": true,
+  "v": "551bb092"
+ },
+ {
+  "src": "/screens/centre-enquiry-tour-booker/03.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Calendar book slot",
+  "mobile": false,
+  "v": "01430a76"
+ },
+ {
+  "src": "/screens/centre-enquiry-tour-booker/04.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Tour detail from calendar",
+  "mobile": false,
+  "v": "6b6aee3c"
+ },
+ {
+  "src": "/screens/centre-enquiry-tour-booker/05.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Create form valid",
+  "mobile": false,
+  "v": "f37b9518"
+ },
+ {
+  "src": "/screens/centre-enquiry-tour-booker/06.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Settings warnings",
+  "mobile": false,
+  "v": "03dadea0"
+ }
+]

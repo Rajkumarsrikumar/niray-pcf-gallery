@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/room-staff-deployment-planner/01.webp",
+  "w": 750,
+  "h": 1520,
+  "caption": "Deployment agenda",
+  "mobile": false,
+  "v": "9d2f2836"
+ },
+ {
+  "src": "/screens/room-staff-deployment-planner/02.webp",
+  "w": 1400,
+  "h": 819,
+  "caption": "Bulk actions",
+  "mobile": false,
+  "v": "8772d75e"
+ },
+ {
+  "src": "/screens/room-staff-deployment-planner/03.webp",
+  "w": 1400,
+  "h": 819,
+  "caption": "Gaps cover options",
+  "mobile": false,
+  "v": "7bcd0645"
+ },
+ {
+  "src": "/screens/room-staff-deployment-planner/04.webp",
+  "w": 1400,
+  "h": 819,
+  "caption": "Dashboard after cover",
+  "mobile": false,
+  "v": "983a4fa2"
+ },
+ {
+  "src": "/screens/room-staff-deployment-planner/05.webp",
+  "w": 1400,
+  "h": 614,
+  "caption": "B map your columns",
+  "mobile": false,
+  "v": "d8c79d74"
+ },
+ {
+  "src": "/screens/room-staff-deployment-planner/06.webp",
+  "w": 640,
+  "h": 1360,
+  "caption": "Gaps",
+  "mobile": false,
+  "v": "e3bb352d"
+ }
+]
