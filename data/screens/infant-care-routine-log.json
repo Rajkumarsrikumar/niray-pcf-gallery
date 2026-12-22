@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/infant-care-routine-log/01.webp",
+  "w": 1238,
+  "h": 820,
+  "caption": "Children cards",
+  "mobile": false,
+  "v": "59f2e393"
+ },
+ {
+  "src": "/screens/infant-care-routine-log/02.webp",
+  "w": 1238,
+  "h": 820,
+  "caption": "Bottle form validation",
+  "mobile": false,
+  "v": "68b0e1d7"
+ },
+ {
+  "src": "/screens/infant-care-routine-log/03.webp",
+  "w": 1238,
+  "h": 820,
+  "caption": "Create nappy form",
+  "mobile": false,
+  "v": "a18fd905"
+ },
+ {
+  "src": "/screens/infant-care-routine-log/04.webp",
+  "w": 1238,
+  "h": 820,
+  "caption": "Entry detail panel",
+  "mobile": false,
+  "v": "4fe93c86"
+ },
+ {
+  "src": "/screens/infant-care-routine-log/05.webp",
+  "w": 1238,
+  "h": 820,
+  "caption": "Filter settings drawer",
+  "mobile": false,
+  "v": "1c8ba1e1"
+ },
+ {
+  "src": "/screens/infant-care-routine-log/06.webp",
+  "w": 358,
+  "h": 760,
+  "caption": "Timeline agenda",
+  "mobile": true,
+  "v": "2ea973a3"
+ }
+]
