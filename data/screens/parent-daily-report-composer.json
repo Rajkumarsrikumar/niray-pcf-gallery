@@ -1,0 +1,26 @@
+[
+ {
+  "src": "/screens/parent-daily-report-composer/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Board drag to review",
+  "mobile": false,
+  "v": "79c80d84"
+ },
+ {
+  "src": "/screens/parent-daily-report-composer/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Composer validation",
+  "mobile": false,
+  "v": "f97a630f"
+ },
+ {
+  "src": "/screens/parent-daily-report-composer/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Csv board",
+  "mobile": false,
+  "v": "92b4db5c"
+ }
+]

@@ -4681,6 +4681,46 @@
    {
     "slug": "authorised-collector-manager",
     "subCategory": "Safety"
+   },
+   {
+    "slug": "learning-story-portfolio-builder",
+    "subCategory": "Learning"
+   },
+   {
+    "slug": "developmental-milestone-tracker",
+    "subCategory": "Learning"
+   },
+   {
+    "slug": "room-transition-planner",
+    "subCategory": "Enrolment & capacity"
+   },
+   {
+    "slug": "centre-menu-dietary-planner",
+    "subCategory": "Nutrition"
+   },
+   {
+    "slug": "parent-daily-report-composer",
+    "subCategory": "Parent engagement"
+   },
+   {
+    "slug": "emergency-drill-roll-call-register",
+    "subCategory": "Safety"
+   },
+   {
+    "slug": "excursion-risk-ratio-planner",
+    "subCategory": "Safety"
+   },
+   {
+    "slug": "centre-daily-safety-check-manager",
+    "subCategory": "Safety"
+   },
+   {
+    "slug": "educator-certification-register",
+    "subCategory": "Staffing"
+   },
+   {
+    "slug": "child-health-screening-exclusion-log",
+    "subCategory": "Health (UI aid)"
    }
   ],
   "price": null
