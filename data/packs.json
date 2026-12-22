@@ -4521,7 +4521,7 @@
   "slug": "recruitment-and-staffing-pcf-pack",
   "name": "Niray Recruitment & Staffing PCF Pack",
   "industry": "Recruitment & Staffing",
-  "status": "in progress",
+  "status": "complete",
   "planned": 30,
   "components": [
    {
@@ -4619,6 +4619,32 @@
    {
     "slug": "applicant-knockout-screening-desk",
     "subCategory": "Front office"
+   },
+   {
+    "slug": "staffing-supplier-scorecard",
+    "subCategory": "MSP"
+   },
+   {
+    "slug": "candidate-application-status-portal",
+    "subCategory": "Candidate experience"
+   }
+  ],
+  "price": null
+ },
+ {
+  "slug": "childcare-and-early-learning-pcf-pack",
+  "name": "Niray Childcare & Early Learning PCF Pack",
+  "industry": "Childcare & Early Learning",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "childcare-vacancy-waitlist-allocator",
+    "subCategory": "Enrolment & capacity"
+   },
+   {
+    "slug": "child-sign-in-out-ratio-monitor",
+    "subCategory": "Daily operations"
    }
   ],
   "price": null

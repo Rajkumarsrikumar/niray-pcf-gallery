@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/child-sign-in-out-ratio-monitor/01.webp",
+  "w": 1334,
+  "h": 860,
+  "caption": "Demo live",
+  "mobile": false,
+  "v": "824f85f8"
+ },
+ {
+  "src": "/screens/child-sign-in-out-ratio-monitor/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Live bottom bar",
+  "mobile": true,
+  "v": "118c2224"
+ },
+ {
+  "src": "/screens/child-sign-in-out-ratio-monitor/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Register",
+  "mobile": true,
+  "v": "acc9591a"
+ },
+ {
+  "src": "/screens/child-sign-in-out-ratio-monitor/04.webp",
+  "w": 1334,
+  "h": 860,
+  "caption": "Ratio breach confirmation required",
+  "mobile": false,
+  "v": "81c2bb8b"
+ },
+ {
+  "src": "/screens/child-sign-in-out-ratio-monitor/05.webp",
+  "w": 1334,
+  "h": 860,
+  "caption": "Filtered multi select bulk bar",
+  "mobile": false,
+  "v": "e4568e1c"
+ },
+ {
+  "src": "/screens/child-sign-in-out-ratio-monitor/06.webp",
+  "w": 1334,
+  "h": 860,
+  "caption": "Rooms board",
+  "mobile": false,
+  "v": "18947431"
+ }
+]

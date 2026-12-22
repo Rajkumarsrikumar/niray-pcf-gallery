@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/staffing-supplier-scorecard/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Ranking",
+  "mobile": false,
+  "v": "748057be"
+ },
+ {
+  "src": "/screens/staffing-supplier-scorecard/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Ranking",
+  "mobile": true,
+  "v": "d31bc65f"
+ },
+ {
+  "src": "/screens/staffing-supplier-scorecard/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Tier plan required",
+  "mobile": false,
+  "v": "0b7a6ca4"
+ },
+ {
+  "src": "/screens/staffing-supplier-scorecard/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Tiers after moves",
+  "mobile": false,
+  "v": "57d3f085"
+ },
+ {
+  "src": "/screens/staffing-supplier-scorecard/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Detail",
+  "mobile": false,
+  "v": "09d7e44b"
+ },
+ {
+  "src": "/screens/staffing-supplier-scorecard/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Bulk submit",
+  "mobile": false,
+  "v": "43aac3d4"
+ }
+]

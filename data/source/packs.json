@@ -7738,9 +7738,9 @@
   "packName": "Niray Recruitment & Staffing PCF Pack",
   "slug": "recruitment-and-staffing-pcf-pack",
   "industry": "Recruitment & Staffing",
-  "status": "in progress",
+  "status": "complete",
   "componentsPlanned": 30,
-  "componentsBuilt": 28,
+  "componentsBuilt": 30,
   "price": null,
   "components": [
    {
@@ -7942,15 +7942,236 @@
    {
     "order": 29,
     "component": "StaffingSupplierScorecard",
-    "slug": null,
+    "slug": "staffing-supplier-scorecard",
     "subCategory": "MSP",
     "status": "planned"
    },
    {
     "order": 30,
     "component": "CandidateApplicationStatusPortal",
-    "slug": null,
+    "slug": "candidate-application-status-portal",
     "subCategory": "Candidate experience",
+    "status": "planned"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Childcare & Early Learning PCF Pack",
+  "slug": "childcare-and-early-learning-pcf-pack",
+  "industry": "Childcare & Early Learning",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 2,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "ChildcareVacancyWaitlistAllocator",
+    "slug": "childcare-vacancy-waitlist-allocator",
+    "subCategory": "Enrolment & capacity",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "ChildSignInOutRatioMonitor",
+    "slug": "child-sign-in-out-ratio-monitor",
+    "subCategory": "Daily operations",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "ChildcareFeeSubsidyBillingDesk",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "reserved"
+   },
+   {
+    "order": 4,
+    "component": "PreschoolEnrolmentApplicationDesk",
+    "slug": null,
+    "subCategory": "Enrolment & capacity",
+    "status": "planned"
+   },
+   {
+    "order": 5,
+    "component": "CentreEnquiryTourBooker",
+    "slug": null,
+    "subCategory": "Enrolment & capacity",
+    "status": "planned"
+   },
+   {
+    "order": 6,
+    "component": "RoomStaffDeploymentPlanner",
+    "slug": null,
+    "subCategory": "Staffing",
+    "status": "planned"
+   },
+   {
+    "order": 7,
+    "component": "InfantCareRoutineLog",
+    "slug": null,
+    "subCategory": "Daily care",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "SleepCheckMonitor",
+    "slug": null,
+    "subCategory": "Daily care",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "ChildIncidentInjuryIllnessReporter",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "ChildMedicationAuthorisationRecord",
+    "slug": null,
+    "subCategory": "Health (UI aid)",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "AuthorisedCollectorManager",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "LearningStoryPortfolioBuilder",
+    "slug": null,
+    "subCategory": "Learning",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "DevelopmentalMilestoneTracker",
+    "slug": null,
+    "subCategory": "Learning",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "RoomTransitionPlanner",
+    "slug": null,
+    "subCategory": "Enrolment & capacity",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "CentreMenuDietaryPlanner",
+    "slug": null,
+    "subCategory": "Nutrition",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "ParentDailyReportComposer",
+    "slug": null,
+    "subCategory": "Parent engagement",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "EmergencyDrillRollCallRegister",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "ExcursionRiskRatioPlanner",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "CentreDailySafetyCheckManager",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "EducatorCertificationRegister",
+    "slug": null,
+    "subCategory": "Staffing",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "ChildHealthScreeningExclusionLog",
+    "slug": null,
+    "subCategory": "Health (UI aid)",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "ParentConsentFormsManager",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "SchoolReadinessReportBuilder",
+    "slug": null,
+    "subCategory": "Learning",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "LicensingSelfAuditChecklist",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "MultiCentreOccupancyDashboard",
+    "slug": null,
+    "subCategory": "Management",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "HolidayProgrammeSessionBooker",
+    "slug": null,
+    "subCategory": "Programmes",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "EnrichmentVendorClassScheduler",
+    "slug": null,
+    "subCategory": "Programmes",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "ParentFeedbackComplaintDesk",
+    "slug": null,
+    "subCategory": "Parent engagement",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "ChildcareGrantClaimTracker",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "ChildAbsenceLeaveNotifier",
+    "slug": null,
+    "subCategory": "Daily operations",
     "status": "planned"
    }
   ]

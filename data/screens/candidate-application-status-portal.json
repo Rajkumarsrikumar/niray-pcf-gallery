@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/candidate-application-status-portal/01.webp",
+  "w": 1313,
+  "h": 860,
+  "caption": "Detail choose slot",
+  "mobile": false,
+  "v": "4f2b6948"
+ },
+ {
+  "src": "/screens/candidate-application-status-portal/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "List",
+  "mobile": true,
+  "v": "aef54f15"
+ },
+ {
+  "src": "/screens/candidate-application-status-portal/03.webp",
+  "w": 1313,
+  "h": 860,
+  "caption": "Offer blocked documents",
+  "mobile": false,
+  "v": "085c286b"
+ },
+ {
+  "src": "/screens/candidate-application-status-portal/04.webp",
+  "w": 1313,
+  "h": 860,
+  "caption": "Offer accepted status",
+  "mobile": false,
+  "v": "c2705b9c"
+ },
+ {
+  "src": "/screens/candidate-application-status-portal/05.webp",
+  "w": 1313,
+  "h": 860,
+  "caption": "Withdrawn undo toast",
+  "mobile": false,
+  "v": "e73db440"
+ },
+ {
+  "src": "/screens/candidate-application-status-portal/06.webp",
+  "w": 1313,
+  "h": 860,
+  "caption": "Interviews agenda",
+  "mobile": false,
+  "v": "045903c4"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/childcare-vacancy-waitlist-allocator/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Declined undo toast",
+  "mobile": false,
+  "v": "4107d6e6"
+ },
+ {
+  "src": "/screens/childcare-vacancy-waitlist-allocator/02.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Dashboard after changes",
+  "mobile": false,
+  "v": "1ed48080"
+ },
+ {
+  "src": "/screens/childcare-vacancy-waitlist-allocator/03.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Keyboard focus row",
+  "mobile": false,
+  "v": "c06a37a8"
+ },
+ {
+  "src": "/screens/childcare-vacancy-waitlist-allocator/04.webp",
+  "w": 360,
+  "h": 780,
+  "caption": "Allocation",
+  "mobile": true,
+  "v": "b414ef20"
+ }
+]
