@@ -7961,7 +7961,7 @@
   "industry": "Childcare & Early Learning",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 11,
+  "componentsBuilt": 21,
   "price": null,
   "components": [
    {
@@ -8044,70 +8044,70 @@
    {
     "order": 12,
     "component": "LearningStoryPortfolioBuilder",
-    "slug": null,
+    "slug": "learning-story-portfolio-builder",
     "subCategory": "Learning",
     "status": "planned"
    },
    {
     "order": 13,
     "component": "DevelopmentalMilestoneTracker",
-    "slug": null,
+    "slug": "developmental-milestone-tracker",
     "subCategory": "Learning",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "RoomTransitionPlanner",
-    "slug": null,
+    "slug": "room-transition-planner",
     "subCategory": "Enrolment & capacity",
     "status": "planned"
    },
    {
     "order": 15,
     "component": "CentreMenuDietaryPlanner",
-    "slug": null,
+    "slug": "centre-menu-dietary-planner",
     "subCategory": "Nutrition",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "ParentDailyReportComposer",
-    "slug": null,
+    "slug": "parent-daily-report-composer",
     "subCategory": "Parent engagement",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "EmergencyDrillRollCallRegister",
-    "slug": null,
+    "slug": "emergency-drill-roll-call-register",
     "subCategory": "Safety",
     "status": "planned"
    },
    {
     "order": 18,
     "component": "ExcursionRiskRatioPlanner",
-    "slug": null,
+    "slug": "excursion-risk-ratio-planner",
     "subCategory": "Safety",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "CentreDailySafetyCheckManager",
-    "slug": null,
+    "slug": "centre-daily-safety-check-manager",
     "subCategory": "Safety",
     "status": "planned"
    },
    {
     "order": 20,
     "component": "EducatorCertificationRegister",
-    "slug": null,
+    "slug": "educator-certification-register",
     "subCategory": "Staffing",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "ChildHealthScreeningExclusionLog",
-    "slug": null,
+    "slug": "child-health-screening-exclusion-log",
     "subCategory": "Health (UI aid)",
     "status": "planned"
    },

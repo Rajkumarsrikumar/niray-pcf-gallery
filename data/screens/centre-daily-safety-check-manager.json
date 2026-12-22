@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/centre-daily-safety-check-manager/01.webp",
+  "w": 1297,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "da6ccb60"
+ },
+ {
+  "src": "/screens/centre-daily-safety-check-manager/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "d054f568"
+ },
+ {
+  "src": "/screens/centre-daily-safety-check-manager/03.webp",
+  "w": 1297,
+  "h": 860,
+  "caption": "Bulk select",
+  "mobile": false,
+  "v": "47efc220"
+ },
+ {
+  "src": "/screens/centre-daily-safety-check-manager/04.webp",
+  "w": 1297,
+  "h": 860,
+  "caption": "Action validation",
+  "mobile": false,
+  "v": "b54bd075"
+ },
+ {
+  "src": "/screens/centre-daily-safety-check-manager/05.webp",
+  "w": 1297,
+  "h": 860,
+  "caption": "Resolve blocked four eyes",
+  "mobile": false,
+  "v": "6f118545"
+ },
+ {
+  "src": "/screens/centre-daily-safety-check-manager/06.webp",
+  "w": 1297,
+  "h": 860,
+  "caption": "Resolved",
+  "mobile": false,
+  "v": "8ee20d69"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/educator-certification-register/01.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Bulk select",
+  "mobile": false,
+  "v": "1c0efbe3"
+ },
+ {
+  "src": "/screens/educator-certification-register/02.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Matrix",
+  "mobile": false,
+  "v": "9102a3f7"
+ },
+ {
+  "src": "/screens/educator-certification-register/03.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Book renewal",
+  "mobile": false,
+  "v": "66f3b01f"
+ },
+ {
+  "src": "/screens/educator-certification-register/04.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Edit unsaved",
+  "mobile": false,
+  "v": "ad868651"
+ },
+ {
+  "src": "/screens/educator-certification-register/05.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Config warnings",
+  "mobile": false,
+  "v": "5f63372b"
+ },
+ {
+  "src": "/screens/educator-certification-register/06.webp",
+  "w": 318,
+  "h": 680,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "8b576962"
+ }
+]

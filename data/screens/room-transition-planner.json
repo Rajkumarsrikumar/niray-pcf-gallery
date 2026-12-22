@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/room-transition-planner/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "List attention by target room",
+  "mobile": false,
+  "v": "57870745"
+ },
+ {
+  "src": "/screens/room-transition-planner/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Transition cards",
+  "mobile": true,
+  "v": "e4cd3fe0"
+ },
+ {
+  "src": "/screens/room-transition-planner/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Parent notice preview",
+  "mobile": false,
+  "v": "4aaac37a"
+ },
+ {
+  "src": "/screens/room-transition-planner/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Status rule blocked",
+  "mobile": false,
+  "v": "1aa9cc0b"
+ },
+ {
+  "src": "/screens/room-transition-planner/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Drag refused",
+  "mobile": false,
+  "v": "97a53e82"
+ },
+ {
+  "src": "/screens/room-transition-planner/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Calendar jan",
+  "mobile": false,
+  "v": "424c38bf"
+ }
+]

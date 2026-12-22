@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/excursion-risk-ratio-planner/01.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "f7049257"
+ },
+ {
+  "src": "/screens/excursion-risk-ratio-planner/02.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Calendar month",
+  "mobile": false,
+  "v": "0caf12ae"
+ },
+ {
+  "src": "/screens/excursion-risk-ratio-planner/03.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Excursions list",
+  "mobile": false,
+  "v": "dcce81e8"
+ },
+ {
+  "src": "/screens/excursion-risk-ratio-planner/04.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Bulk submit blocked",
+  "mobile": false,
+  "v": "049f690e"
+ },
+ {
+  "src": "/screens/excursion-risk-ratio-planner/05.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Plan transport savebar",
+  "mobile": false,
+  "v": "a3ef4c8e"
+ },
+ {
+  "src": "/screens/excursion-risk-ratio-planner/06.webp",
+  "w": 1400,
+  "h": 882,
+  "caption": "Plan saved ready",
+  "mobile": false,
+  "v": "96a45803"
+ }
+]

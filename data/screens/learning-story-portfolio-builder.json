@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/learning-story-portfolio-builder/01.webp",
+  "w": 1134,
+  "h": 860,
+  "caption": "Detail share blocked group photo",
+  "mobile": false,
+  "v": "49681842"
+ },
+ {
+  "src": "/screens/learning-story-portfolio-builder/02.webp",
+  "w": 1134,
+  "h": 860,
+  "caption": "Review board",
+  "mobile": false,
+  "v": "6e3fbced"
+ },
+ {
+  "src": "/screens/learning-story-portfolio-builder/03.webp",
+  "w": 1134,
+  "h": 860,
+  "caption": "New story form filled",
+  "mobile": false,
+  "v": "dbda1de7"
+ },
+ {
+  "src": "/screens/learning-story-portfolio-builder/04.webp",
+  "w": 1134,
+  "h": 860,
+  "caption": "Portfolio chloe",
+  "mobile": false,
+  "v": "127fb2aa"
+ },
+ {
+  "src": "/screens/learning-story-portfolio-builder/05.webp",
+  "w": 1134,
+  "h": 860,
+  "caption": "Archive confirmation",
+  "mobile": false,
+  "v": "4a4a8369"
+ },
+ {
+  "src": "/screens/learning-story-portfolio-builder/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Board column chips",
+  "mobile": true,
+  "v": "ed44b3a6"
+ }
+]
