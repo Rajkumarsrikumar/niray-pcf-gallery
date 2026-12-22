@@ -1,0 +1,42 @@
+[
+ {
+  "src": "/screens/child-medication-authorisation-record/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Demo today",
+  "mobile": false,
+  "v": "d5bf7ef5"
+ },
+ {
+  "src": "/screens/child-medication-authorisation-record/02.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Board view",
+  "mobile": false,
+  "v": "e30d2cd8"
+ },
+ {
+  "src": "/screens/child-medication-authorisation-record/03.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Expiry view",
+  "mobile": false,
+  "v": "d07229b4"
+ },
+ {
+  "src": "/screens/child-medication-authorisation-record/04.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Created pending register",
+  "mobile": false,
+  "v": "807794bf"
+ },
+ {
+  "src": "/screens/child-medication-authorisation-record/05.webp",
+  "w": 360,
+  "h": 740,
+  "caption": "Board column chips",
+  "mobile": true,
+  "v": "19e50c1c"
+ }
+]

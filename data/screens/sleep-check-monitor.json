@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/sleep-check-monitor/01.webp",
+  "w": 1048,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "49ab83be"
+ },
+ {
+  "src": "/screens/sleep-check-monitor/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "bc5453d6"
+ },
+ {
+  "src": "/screens/sleep-check-monitor/03.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Check validation",
+  "mobile": true,
+  "v": "6e2e037f"
+ },
+ {
+  "src": "/screens/sleep-check-monitor/04.webp",
+  "w": 1048,
+  "h": 860,
+  "caption": "Roster grouped by room",
+  "mobile": false,
+  "v": "6af3421d"
+ },
+ {
+  "src": "/screens/sleep-check-monitor/05.webp",
+  "w": 1048,
+  "h": 860,
+  "caption": "Signoff view",
+  "mobile": false,
+  "v": "1a4d25db"
+ },
+ {
+  "src": "/screens/sleep-check-monitor/06.webp",
+  "w": 1048,
+  "h": 860,
+  "caption": "New sleeper validation",
+  "mobile": false,
+  "v": "b2842388"
+ }
+]

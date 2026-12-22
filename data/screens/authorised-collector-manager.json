@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/authorised-collector-manager/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Demo pickup desk",
+  "mobile": false,
+  "v": "2c874f3d"
+ },
+ {
+  "src": "/screens/authorised-collector-manager/02.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Release validation",
+  "mobile": false,
+  "v": "b6b7459e"
+ },
+ {
+  "src": "/screens/authorised-collector-manager/03.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Register restrictions filter",
+  "mobile": false,
+  "v": "c60f42dd"
+ },
+ {
+  "src": "/screens/authorised-collector-manager/04.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Board view",
+  "mobile": false,
+  "v": "f35d000e"
+ },
+ {
+  "src": "/screens/authorised-collector-manager/05.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Filters settings drawer",
+  "mobile": false,
+  "v": "c72817d5"
+ },
+ {
+  "src": "/screens/authorised-collector-manager/06.webp",
+  "w": 360,
+  "h": 740,
+  "caption": "Board column chips",
+  "mobile": true,
+  "v": "f106cfe6"
+ }
+]
