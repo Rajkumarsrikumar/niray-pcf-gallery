@@ -4681,6 +4681,26 @@
    {
     "slug": "authorised-collector-manager",
     "subCategory": "Safety"
+   },
+   {
+    "slug": "learning-story-portfolio-builder",
+    "subCategory": "Learning"
+   },
+   {
+    "slug": "developmental-milestone-tracker",
+    "subCategory": "Learning"
+   },
+   {
+    "slug": "room-transition-planner",
+    "subCategory": "Enrolment & capacity"
+   },
+   {
+    "slug": "centre-menu-dietary-planner",
+    "subCategory": "Nutrition"
+   },
+   {
+    "slug": "parent-daily-report-composer",
+    "subCategory": "Parent engagement"
    }
   ],
   "price": null

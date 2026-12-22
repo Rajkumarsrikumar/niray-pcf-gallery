@@ -7961,7 +7961,7 @@
   "industry": "Childcare & Early Learning",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 11,
+  "componentsBuilt": 16,
   "price": null,
   "components": [
    {
@@ -8044,35 +8044,35 @@
    {
     "order": 12,
     "component": "LearningStoryPortfolioBuilder",
-    "slug": null,
+    "slug": "learning-story-portfolio-builder",
     "subCategory": "Learning",
     "status": "planned"
    },
    {
     "order": 13,
     "component": "DevelopmentalMilestoneTracker",
-    "slug": null,
+    "slug": "developmental-milestone-tracker",
     "subCategory": "Learning",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "RoomTransitionPlanner",
-    "slug": null,
+    "slug": "room-transition-planner",
     "subCategory": "Enrolment & capacity",
     "status": "planned"
    },
    {
     "order": 15,
     "component": "CentreMenuDietaryPlanner",
-    "slug": null,
+    "slug": "centre-menu-dietary-planner",
     "subCategory": "Nutrition",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "ParentDailyReportComposer",
-    "slug": null,
+    "slug": "parent-daily-report-composer",
     "subCategory": "Parent engagement",
     "status": "planned"
    },
