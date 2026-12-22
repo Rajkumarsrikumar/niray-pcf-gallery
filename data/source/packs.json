@@ -7961,7 +7961,7 @@
   "industry": "Childcare & Early Learning",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 7,
+  "componentsBuilt": 11,
   "price": null,
   "components": [
    {
@@ -8016,28 +8016,28 @@
    {
     "order": 8,
     "component": "SleepCheckMonitor",
-    "slug": null,
+    "slug": "sleep-check-monitor",
     "subCategory": "Daily care",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "ChildIncidentInjuryIllnessReporter",
-    "slug": null,
+    "slug": "child-incident-injury-illness-reporter",
     "subCategory": "Safety",
     "status": "planned"
    },
    {
     "order": 10,
     "component": "ChildMedicationAuthorisationRecord",
-    "slug": null,
+    "slug": "child-medication-authorisation-record",
     "subCategory": "Health (UI aid)",
     "status": "planned"
    },
    {
     "order": 11,
     "component": "AuthorisedCollectorManager",
-    "slug": null,
+    "slug": "authorised-collector-manager",
     "subCategory": "Safety",
     "status": "planned"
    },

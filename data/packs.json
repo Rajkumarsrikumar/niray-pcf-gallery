@@ -4665,6 +4665,22 @@
    {
     "slug": "infant-care-routine-log",
     "subCategory": "Daily care"
+   },
+   {
+    "slug": "sleep-check-monitor",
+    "subCategory": "Daily care"
+   },
+   {
+    "slug": "child-incident-injury-illness-reporter",
+    "subCategory": "Safety"
+   },
+   {
+    "slug": "child-medication-authorisation-record",
+    "subCategory": "Health (UI aid)"
+   },
+   {
+    "slug": "authorised-collector-manager",
+    "subCategory": "Safety"
    }
   ],
   "price": null
