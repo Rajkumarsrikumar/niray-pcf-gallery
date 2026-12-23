@@ -8182,7 +8182,7 @@
   "industry": "Beauty & Wellness Salons",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 9,
+  "componentsBuilt": 14,
   "price": null,
   "components": [
    {
@@ -8251,35 +8251,35 @@
    {
     "order": 10,
     "component": "SalonServiceMenuPriceManager",
-    "slug": null,
+    "slug": "salon-service-menu-price-manager",
     "subCategory": "Operations",
     "status": "planned"
    },
    {
     "order": 11,
     "component": "WalkInQueueTurnManager",
-    "slug": null,
+    "slug": "walk-in-queue-stylist-turn-manager",
     "subCategory": "Front desk",
     "status": "planned"
    },
    {
     "order": 12,
     "component": "BeautyMembershipCreditsManager",
-    "slug": null,
+    "slug": "beauty-membership-credits-manager",
     "subCategory": "Packages & payments",
     "status": "planned"
    },
    {
     "order": 13,
     "component": "GiftCardVoucherRegister",
-    "slug": null,
+    "slug": "gift-card-voucher-register",
     "subCategory": "Packages & payments",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "BridalEventBookingPlanner",
-    "slug": null,
+    "slug": "bridal-event-booking-planner",
     "subCategory": "Sales",
     "status": "planned"
    },

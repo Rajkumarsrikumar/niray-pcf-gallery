@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/gift-card-voucher-register/01.webp",
+  "w": 1346,
+  "h": 808,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "282abffa"
+ },
+ {
+  "src": "/screens/gift-card-voucher-register/02.webp",
+  "w": 381,
+  "h": 768,
+  "caption": "Detail sheet",
+  "mobile": true,
+  "v": "aa1a16a5"
+ },
+ {
+  "src": "/screens/gift-card-voucher-register/03.webp",
+  "w": 1346,
+  "h": 808,
+  "caption": "Redeem desk expired card",
+  "mobile": false,
+  "v": "394af055"
+ },
+ {
+  "src": "/screens/gift-card-voucher-register/04.webp",
+  "w": 1346,
+  "h": 808,
+  "caption": "Expiry view",
+  "mobile": false,
+  "v": "6584a2ec"
+ },
+ {
+  "src": "/screens/gift-card-voucher-register/05.webp",
+  "w": 1346,
+  "h": 808,
+  "caption": "Liability report",
+  "mobile": false,
+  "v": "73ea7577"
+ },
+ {
+  "src": "/screens/gift-card-voucher-register/06.webp",
+  "w": 1346,
+  "h": 808,
+  "caption": "Issue form filled",
+  "mobile": false,
+  "v": "47efd854"
+ }
+]

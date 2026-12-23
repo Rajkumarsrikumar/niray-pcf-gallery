@@ -4803,6 +4803,26 @@
    {
     "slug": "client-rebooking-retention-console",
     "subCategory": "Marketing & retention"
+   },
+   {
+    "slug": "salon-service-menu-price-manager",
+    "subCategory": "Operations"
+   },
+   {
+    "slug": "walk-in-queue-stylist-turn-manager",
+    "subCategory": "Front desk"
+   },
+   {
+    "slug": "beauty-membership-credits-manager",
+    "subCategory": "Packages & payments"
+   },
+   {
+    "slug": "gift-card-voucher-register",
+    "subCategory": "Packages & payments"
+   },
+   {
+    "slug": "bridal-event-booking-planner",
+    "subCategory": "Sales"
    }
   ],
   "price": null
