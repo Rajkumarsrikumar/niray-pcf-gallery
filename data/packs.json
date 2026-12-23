@@ -4767,7 +4767,24 @@
   "industry": "Beauty & Wellness Salons",
   "status": "in progress",
   "planned": 30,
-  "components": [],
+  "components": [
+   {
+    "slug": "prepaid-package-ledger-manager",
+    "subCategory": "Packages & payments"
+   },
+   {
+    "slug": "salon-chair-appointment-diary",
+    "subCategory": "Front desk"
+   },
+   {
+    "slug": "colour-formula-patch-test-record",
+    "subCategory": "Client records"
+   },
+   {
+    "slug": "stylist-commission-payout-calculator",
+    "subCategory": "Staff & pay"
+   }
+  ],
   "price": null
  }
 ]

@@ -1,0 +1,26 @@
+[
+ {
+  "src": "/screens/stylist-commission-payout-calculator/01.webp",
+  "w": 1400,
+  "h": 881,
+  "caption": "Status change approve with undo",
+  "mobile": false,
+  "v": "bda3b568"
+ },
+ {
+  "src": "/screens/stylist-commission-payout-calculator/02.webp",
+  "w": 1400,
+  "h": 881,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "ab841423"
+ },
+ {
+  "src": "/screens/stylist-commission-payout-calculator/03.webp",
+  "w": 1400,
+  "h": 881,
+  "caption": "Lock confirmation",
+  "mobile": false,
+  "v": "f6cbf3f8"
+ }
+]
