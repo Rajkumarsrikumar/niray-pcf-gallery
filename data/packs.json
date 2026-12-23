@@ -4721,6 +4721,26 @@
    {
     "slug": "child-health-screening-exclusion-log",
     "subCategory": "Health (UI aid)"
+   },
+   {
+    "slug": "parent-consent-forms-manager",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "school-readiness-report-builder",
+    "subCategory": "Learning"
+   },
+   {
+    "slug": "licensing-self-audit-checklist",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "multi-centre-occupancy-dashboard",
+    "subCategory": "Management"
+   },
+   {
+    "slug": "holiday-programme-session-booker",
+    "subCategory": "Programmes"
    }
   ],
   "price": null

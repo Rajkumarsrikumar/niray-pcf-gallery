@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/multi-centre-occupancy-dashboard/01.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "8b65fe42"
+ },
+ {
+  "src": "/screens/multi-centre-occupancy-dashboard/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Centres cards",
+  "mobile": true,
+  "v": "b6a40b99"
+ },
+ {
+  "src": "/screens/multi-centre-occupancy-dashboard/03.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Csv dashboard",
+  "mobile": false,
+  "v": "82cfd353"
+ },
+ {
+  "src": "/screens/multi-centre-occupancy-dashboard/04.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Bulk select",
+  "mobile": false,
+  "v": "fa29e60e"
+ },
+ {
+  "src": "/screens/multi-centre-occupancy-dashboard/05.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Alerts board",
+  "mobile": false,
+  "v": "9fb4c327"
+ },
+ {
+  "src": "/screens/multi-centre-occupancy-dashboard/06.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Settings drawer",
+  "mobile": false,
+  "v": "4b5ff0bf"
+ }
+]

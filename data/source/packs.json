@@ -7961,7 +7961,7 @@
   "industry": "Childcare & Early Learning",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 21,
+  "componentsBuilt": 26,
   "price": null,
   "components": [
    {
@@ -8114,35 +8114,35 @@
    {
     "order": 22,
     "component": "ParentConsentFormsManager",
-    "slug": null,
+    "slug": "parent-consent-forms-manager",
     "subCategory": "Compliance",
     "status": "planned"
    },
    {
     "order": 23,
     "component": "SchoolReadinessReportBuilder",
-    "slug": null,
+    "slug": "school-readiness-report-builder",
     "subCategory": "Learning",
     "status": "planned"
    },
    {
     "order": 24,
     "component": "LicensingSelfAuditChecklist",
-    "slug": null,
+    "slug": "licensing-self-audit-checklist",
     "subCategory": "Compliance",
     "status": "planned"
    },
    {
     "order": 25,
     "component": "MultiCentreOccupancyDashboard",
-    "slug": null,
+    "slug": "multi-centre-occupancy-dashboard",
     "subCategory": "Management",
     "status": "planned"
    },
    {
     "order": 26,
     "component": "HolidayProgrammeSessionBooker",
-    "slug": null,
+    "slug": "holiday-programme-session-booker",
     "subCategory": "Programmes",
     "status": "planned"
    },
