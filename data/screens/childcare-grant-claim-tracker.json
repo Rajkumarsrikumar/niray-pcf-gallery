@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/childcare-grant-claim-tracker/01.webp",
+  "w": 1312,
+  "h": 772,
+  "caption": "Deadline calendar",
+  "mobile": false,
+  "v": "2b92f941"
+ },
+ {
+  "src": "/screens/childcare-grant-claim-tracker/02.webp",
+  "w": 360,
+  "h": 679,
+  "caption": "Overview",
+  "mobile": true,
+  "v": "d03bb2f9"
+ },
+ {
+  "src": "/screens/childcare-grant-claim-tracker/03.webp",
+  "w": 360,
+  "h": 679,
+  "caption": "Claims",
+  "mobile": true,
+  "v": "6c726fd4"
+ },
+ {
+  "src": "/screens/childcare-grant-claim-tracker/04.webp",
+  "w": 360,
+  "h": 679,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "4b1cf3cd"
+ },
+ {
+  "src": "/screens/childcare-grant-claim-tracker/05.webp",
+  "w": 1312,
+  "h": 772,
+  "caption": "Payments reconciliation",
+  "mobile": false,
+  "v": "20408be8"
+ },
+ {
+  "src": "/screens/childcare-grant-claim-tracker/06.webp",
+  "w": 1312,
+  "h": 772,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "0aa5f4a1"
+ }
+]
