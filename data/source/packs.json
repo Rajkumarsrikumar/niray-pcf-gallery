@@ -7959,9 +7959,9 @@
   "packName": "Niray Childcare & Early Learning PCF Pack",
   "slug": "childcare-and-early-learning-pcf-pack",
   "industry": "Childcare & Early Learning",
-  "status": "in progress",
+  "status": "complete",
   "componentsPlanned": 30,
-  "componentsBuilt": 26,
+  "componentsBuilt": 30,
   "price": null,
   "components": [
    {
@@ -8149,29 +8149,250 @@
    {
     "order": 27,
     "component": "EnrichmentVendorClassScheduler",
-    "slug": null,
+    "slug": "enrichment-vendor-class-scheduler",
     "subCategory": "Programmes",
     "status": "planned"
    },
    {
     "order": 28,
     "component": "ParentFeedbackComplaintDesk",
-    "slug": null,
+    "slug": "parent-feedback-complaint-desk",
     "subCategory": "Parent engagement",
     "status": "planned"
    },
    {
     "order": 29,
     "component": "ChildcareGrantClaimTracker",
-    "slug": null,
+    "slug": "childcare-grant-claim-tracker",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 30,
     "component": "ChildAbsenceLeaveNotifier",
-    "slug": null,
+    "slug": "child-absence-leave-notifier",
     "subCategory": "Daily operations",
+    "status": "planned"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Beauty & Wellness Salons PCF Pack",
+  "slug": "beauty-and-wellness-salons-pcf-pack",
+  "industry": "Beauty & Wellness Salons",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 0,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "PrepaidPackageLedgerManager",
+    "slug": null,
+    "subCategory": "Packages & payments",
+    "status": "reserved"
+   },
+   {
+    "order": 2,
+    "component": "SalonChairAppointmentDiary",
+    "slug": null,
+    "subCategory": "Front desk",
+    "status": "planned"
+   },
+   {
+    "order": 3,
+    "component": "ColourFormulaPatchTestRecord",
+    "slug": null,
+    "subCategory": "Client records",
+    "status": "planned"
+   },
+   {
+    "order": 4,
+    "component": "StylistCommissionPayoutCalculator",
+    "slug": null,
+    "subCategory": "Staff & pay",
+    "status": "planned"
+   },
+   {
+    "order": 5,
+    "component": "BackbarUsageCostTracker",
+    "slug": null,
+    "subCategory": "Stock & cost",
+    "status": "planned"
+   },
+   {
+    "order": 6,
+    "component": "ClientConsultationIntakeDesk",
+    "slug": null,
+    "subCategory": "Client records",
+    "status": "planned"
+   },
+   {
+    "order": 7,
+    "component": "NoShowDepositPolicyManager",
+    "slug": null,
+    "subCategory": "Front desk",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "SalonRetailStockReorderDesk",
+    "slug": null,
+    "subCategory": "Stock & cost",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "ClientRebookingRetentionConsole",
+    "slug": null,
+    "subCategory": "Marketing & retention",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "SalonServiceMenuPriceManager",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "WalkInQueueTurnManager",
+    "slug": null,
+    "subCategory": "Front desk",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "BeautyMembershipCreditsManager",
+    "slug": null,
+    "subCategory": "Packages & payments",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "GiftCardVoucherRegister",
+    "slug": null,
+    "subCategory": "Packages & payments",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "BridalEventBookingPlanner",
+    "slug": null,
+    "subCategory": "Sales",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "StylistCareerLevelTracker",
+    "slug": null,
+    "subCategory": "Staff & pay",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "FranchiseOutletRoyaltyConsole",
+    "slug": null,
+    "subCategory": "Multi-outlet",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "SalonHygieneSterilisationLog",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "HomeServiceBeauticianDispatch",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "AestheticTreatmentCourseTracker",
+    "slug": null,
+    "subCategory": "Treatments",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "TherapistServiceCertificationMatrix",
+    "slug": null,
+    "subCategory": "Staff & pay",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "SalonComplaintRedoManager",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "OutletPerformanceLeagueTable",
+    "slug": null,
+    "subCategory": "Multi-outlet",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "SalonDayEndTillReconciler",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "BoothRentalChairLeaseManager",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "SalonPromotionCampaignPlanner",
+    "slug": null,
+    "subCategory": "Marketing & retention",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "DailyTargetsHuddleBoard",
+    "slug": null,
+    "subCategory": "Staff & pay",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "ApprenticeTrainingLogbook",
+    "slug": null,
+    "subCategory": "Staff & pay",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "SkincareRegimenHomeCarePlanner",
+    "slug": null,
+    "subCategory": "Treatments",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "ClientReviewReputationDesk",
+    "slug": null,
+    "subCategory": "Marketing & retention",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "LashBrowInfillCycleTracker",
+    "slug": null,
+    "subCategory": "Treatments",
     "status": "planned"
    }
   ]

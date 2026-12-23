@@ -4635,7 +4635,7 @@
   "slug": "childcare-and-early-learning-pcf-pack",
   "name": "Niray Childcare & Early Learning PCF Pack",
   "industry": "Childcare & Early Learning",
-  "status": "in progress",
+  "status": "complete",
   "planned": 30,
   "components": [
    {
@@ -4741,8 +4741,33 @@
    {
     "slug": "holiday-programme-session-booker",
     "subCategory": "Programmes"
+   },
+   {
+    "slug": "enrichment-vendor-class-scheduler",
+    "subCategory": "Programmes"
+   },
+   {
+    "slug": "parent-feedback-complaint-desk",
+    "subCategory": "Parent engagement"
+   },
+   {
+    "slug": "childcare-grant-claim-tracker",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "child-absence-leave-notifier",
+    "subCategory": "Daily operations"
    }
   ],
+  "price": null
+ },
+ {
+  "slug": "beauty-and-wellness-salons-pcf-pack",
+  "name": "Niray Beauty & Wellness Salons PCF Pack",
+  "industry": "Beauty & Wellness Salons",
+  "status": "in progress",
+  "planned": 30,
+  "components": [],
   "price": null
  }
 ]
