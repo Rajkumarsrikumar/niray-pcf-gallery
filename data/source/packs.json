@@ -8182,34 +8182,34 @@
   "industry": "Beauty & Wellness Salons",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 0,
+  "componentsBuilt": 4,
   "price": null,
   "components": [
    {
     "order": 1,
     "component": "PrepaidPackageLedgerManager",
-    "slug": null,
+    "slug": "prepaid-package-ledger-manager",
     "subCategory": "Packages & payments",
     "status": "reserved"
    },
    {
     "order": 2,
     "component": "SalonChairAppointmentDiary",
-    "slug": null,
+    "slug": "salon-chair-appointment-diary",
     "subCategory": "Front desk",
     "status": "planned"
    },
    {
     "order": 3,
     "component": "ColourFormulaPatchTestRecord",
-    "slug": null,
+    "slug": "colour-formula-patch-test-record",
     "subCategory": "Client records",
     "status": "planned"
    },
    {
     "order": 4,
     "component": "StylistCommissionPayoutCalculator",
-    "slug": null,
+    "slug": "stylist-commission-payout-calculator",
     "subCategory": "Staff & pay",
     "status": "planned"
    },

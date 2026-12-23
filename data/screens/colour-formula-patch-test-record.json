@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/colour-formula-patch-test-record/01.webp",
+  "w": 1300,
+  "h": 820,
+  "caption": "Clients gate",
+  "mobile": false,
+  "v": "42b5b1aa"
+ },
+ {
+  "src": "/screens/colour-formula-patch-test-record/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Clients",
+  "mobile": true,
+  "v": "139a6dfc"
+ },
+ {
+  "src": "/screens/colour-formula-patch-test-record/03.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Detail sheet",
+  "mobile": true,
+  "v": "55861406"
+ },
+ {
+  "src": "/screens/colour-formula-patch-test-record/04.webp",
+  "w": 1300,
+  "h": 820,
+  "caption": "Copy last visit",
+  "mobile": false,
+  "v": "27ba1505"
+ },
+ {
+  "src": "/screens/colour-formula-patch-test-record/05.webp",
+  "w": 1300,
+  "h": 820,
+  "caption": "B status change and save",
+  "mobile": false,
+  "v": "4aeaed15"
+ },
+ {
+  "src": "/screens/colour-formula-patch-test-record/06.webp",
+  "w": 1300,
+  "h": 820,
+  "caption": "Allergy alert blocked",
+  "mobile": false,
+  "v": "34b6687d"
+ }
+]

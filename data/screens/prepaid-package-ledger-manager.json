@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/prepaid-package-ledger-manager/01.webp",
+  "w": 1338,
+  "h": 860,
+  "caption": "Packages list",
+  "mobile": false,
+  "v": "e1425600"
+ },
+ {
+  "src": "/screens/prepaid-package-ledger-manager/02.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "ab1541f2"
+ },
+ {
+  "src": "/screens/prepaid-package-ledger-manager/03.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Detail sheet",
+  "mobile": true,
+  "v": "01058861"
+ },
+ {
+  "src": "/screens/prepaid-package-ledger-manager/04.webp",
+  "w": 1338,
+  "h": 860,
+  "caption": "Refund calculation approval",
+  "mobile": false,
+  "v": "6531f3aa"
+ },
+ {
+  "src": "/screens/prepaid-package-ledger-manager/05.webp",
+  "w": 1338,
+  "h": 860,
+  "caption": "Board after moves",
+  "mobile": false,
+  "v": "26cd2b70"
+ },
+ {
+  "src": "/screens/prepaid-package-ledger-manager/06.webp",
+  "w": 1338,
+  "h": 860,
+  "caption": "Client statement",
+  "mobile": false,
+  "v": "2648359c"
+ }
+]
