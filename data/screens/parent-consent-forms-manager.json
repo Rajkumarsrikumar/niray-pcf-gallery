@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/parent-consent-forms-manager/01.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Bulk remind result",
+  "mobile": false,
+  "v": "efe73bfb"
+ },
+ {
+  "src": "/screens/parent-consent-forms-manager/02.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Give filled",
+  "mobile": false,
+  "v": "6dd155d3"
+ },
+ {
+  "src": "/screens/parent-consent-forms-manager/03.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "New validation",
+  "mobile": false,
+  "v": "95930191"
+ },
+ {
+  "src": "/screens/parent-consent-forms-manager/04.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Bulk request done",
+  "mobile": false,
+  "v": "06672308"
+ },
+ {
+  "src": "/screens/parent-consent-forms-manager/05.webp",
+  "w": 1318,
+  "h": 860,
+  "caption": "Config warnings",
+  "mobile": false,
+  "v": "c7cebbdd"
+ },
+ {
+  "src": "/screens/parent-consent-forms-manager/06.webp",
+  "w": 318,
+  "h": 680,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "a69cc025"
+ }
+]

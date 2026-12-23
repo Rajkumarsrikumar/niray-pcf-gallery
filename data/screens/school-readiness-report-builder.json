@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/school-readiness-report-builder/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "eb3525c9"
+ },
+ {
+  "src": "/screens/school-readiness-report-builder/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "87f7eebb"
+ },
+ {
+  "src": "/screens/school-readiness-report-builder/03.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Reports",
+  "mobile": true,
+  "v": "07f77a95"
+ },
+ {
+  "src": "/screens/school-readiness-report-builder/04.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Report",
+  "mobile": true,
+  "v": "cb073c21"
+ },
+ {
+  "src": "/screens/school-readiness-report-builder/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Reports list",
+  "mobile": false,
+  "v": "ccf76ed7"
+ },
+ {
+  "src": "/screens/school-readiness-report-builder/06.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Bulk select",
+  "mobile": false,
+  "v": "37675741"
+ }
+]

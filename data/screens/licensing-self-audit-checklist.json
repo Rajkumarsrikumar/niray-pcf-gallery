@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/licensing-self-audit-checklist/01.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "a771921c"
+ },
+ {
+  "src": "/screens/licensing-self-audit-checklist/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "52318de9"
+ },
+ {
+  "src": "/screens/licensing-self-audit-checklist/03.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Actions",
+  "mobile": true,
+  "v": "f42e8279"
+ },
+ {
+  "src": "/screens/licensing-self-audit-checklist/04.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Panel four eyes block",
+  "mobile": false,
+  "v": "aa719a72"
+ },
+ {
+  "src": "/screens/licensing-self-audit-checklist/05.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Panel verified history",
+  "mobile": false,
+  "v": "1a04f635"
+ },
+ {
+  "src": "/screens/licensing-self-audit-checklist/06.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Actions board",
+  "mobile": false,
+  "v": "792e9ad6"
+ }
+]
