@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/no-show-deposit-policy-manager/01.webp",
+  "w": 988,
+  "h": 780,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "beec12b5"
+ },
+ {
+  "src": "/screens/no-show-deposit-policy-manager/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "c9804ed5"
+ },
+ {
+  "src": "/screens/no-show-deposit-policy-manager/03.webp",
+  "w": 988,
+  "h": 780,
+  "caption": "Detail deposit held",
+  "mobile": false,
+  "v": "bf63885e"
+ },
+ {
+  "src": "/screens/no-show-deposit-policy-manager/04.webp",
+  "w": 988,
+  "h": 780,
+  "caption": "Status changed toast undo",
+  "mobile": false,
+  "v": "7168e566"
+ },
+ {
+  "src": "/screens/no-show-deposit-policy-manager/05.webp",
+  "w": 988,
+  "h": 780,
+  "caption": "Resolution board",
+  "mobile": false,
+  "v": "eab11142"
+ },
+ {
+  "src": "/screens/no-show-deposit-policy-manager/06.webp",
+  "w": 988,
+  "h": 780,
+  "caption": "Policy fee calculator",
+  "mobile": false,
+  "v": "f6d7242c"
+ }
+]

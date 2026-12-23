@@ -4783,6 +4783,26 @@
    {
     "slug": "stylist-commission-payout-calculator",
     "subCategory": "Staff & pay"
+   },
+   {
+    "slug": "backbar-usage-cost-tracker",
+    "subCategory": "Stock & cost"
+   },
+   {
+    "slug": "client-consultation-intake-desk",
+    "subCategory": "Client records"
+   },
+   {
+    "slug": "no-show-deposit-policy-manager",
+    "subCategory": "Front desk"
+   },
+   {
+    "slug": "salon-retail-stock-reorder-desk",
+    "subCategory": "Stock & cost"
+   },
+   {
+    "slug": "client-rebooking-retention-console",
+    "subCategory": "Marketing & retention"
    }
   ],
   "price": null

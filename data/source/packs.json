@@ -8182,7 +8182,7 @@
   "industry": "Beauty & Wellness Salons",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 4,
+  "componentsBuilt": 9,
   "price": null,
   "components": [
    {
@@ -8216,35 +8216,35 @@
    {
     "order": 5,
     "component": "BackbarUsageCostTracker",
-    "slug": null,
+    "slug": "backbar-usage-cost-tracker",
     "subCategory": "Stock & cost",
     "status": "planned"
    },
    {
     "order": 6,
     "component": "ClientConsultationIntakeDesk",
-    "slug": null,
+    "slug": "client-consultation-intake-desk",
     "subCategory": "Client records",
     "status": "planned"
    },
    {
     "order": 7,
     "component": "NoShowDepositPolicyManager",
-    "slug": null,
+    "slug": "no-show-deposit-policy-manager",
     "subCategory": "Front desk",
     "status": "planned"
    },
    {
     "order": 8,
     "component": "SalonRetailStockReorderDesk",
-    "slug": null,
+    "slug": "salon-retail-stock-reorder-desk",
     "subCategory": "Stock & cost",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "ClientRebookingRetentionConsole",
-    "slug": null,
+    "slug": "client-rebooking-retention-console",
     "subCategory": "Marketing & retention",
     "status": "planned"
    },
