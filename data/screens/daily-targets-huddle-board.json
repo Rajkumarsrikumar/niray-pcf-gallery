@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/daily-targets-huddle-board/01.webp",
+  "w": 1012,
+  "h": 954,
+  "caption": "Demo recognition",
+  "mobile": false,
+  "v": "df316b83"
+ },
+ {
+  "src": "/screens/daily-targets-huddle-board/02.webp",
+  "w": 1012,
+  "h": 639,
+  "caption": "Targets at risk sorted",
+  "mobile": false,
+  "v": "254a110f"
+ },
+ {
+  "src": "/screens/daily-targets-huddle-board/03.webp",
+  "w": 1012,
+  "h": 954,
+  "caption": "Detail at risk",
+  "mobile": false,
+  "v": "5c4def93"
+ },
+ {
+  "src": "/screens/daily-targets-huddle-board/04.webp",
+  "w": 1012,
+  "h": 954,
+  "caption": "Created line detail",
+  "mobile": false,
+  "v": "f4cc098c"
+ },
+ {
+  "src": "/screens/daily-targets-huddle-board/05.webp",
+  "w": 1012,
+  "h": 954,
+  "caption": "Bulk selection",
+  "mobile": false,
+  "v": "8357c942"
+ },
+ {
+  "src": "/screens/daily-targets-huddle-board/06.webp",
+  "w": 360,
+  "h": 780,
+  "caption": "Huddle",
+  "mobile": true,
+  "v": "ae888745"
+ }
+]
