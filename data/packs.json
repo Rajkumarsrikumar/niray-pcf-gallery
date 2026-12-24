@@ -4765,7 +4765,7 @@
   "slug": "beauty-and-wellness-salons-pcf-pack",
   "name": "Niray Beauty & Wellness Salons PCF Pack",
   "industry": "Beauty & Wellness Salons",
-  "status": "in progress",
+  "status": "complete",
   "planned": 30,
   "components": [
    {
@@ -4879,6 +4879,32 @@
    {
     "slug": "skincare-regimen-home-care-planner",
     "subCategory": "Treatments"
+   },
+   {
+    "slug": "client-review-reputation-desk",
+    "subCategory": "Marketing & retention"
+   },
+   {
+    "slug": "lash-brow-infill-cycle-tracker",
+    "subCategory": "Treatments"
+   }
+  ],
+  "price": null
+ },
+ {
+  "slug": "optometry-and-eye-care-pcf-pack",
+  "name": "Niray Optometry & Eye Care PCF Pack",
+  "industry": "Optometry & Eye Care",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "spectacle-job-lab-tracker",
+    "subCategory": "Dispensing & lab"
+   },
+   {
+    "slug": "eye-exam-recall-console",
+    "subCategory": "Recall"
    }
   ],
   "price": null

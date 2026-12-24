@@ -49,6 +49,7 @@ export const theme: Record<string, Theme> = {
   "Recruitment & Staffing": { color: "#8E4585", on: "#FFFFFF", soft: "#F4E9F1", icon: "search", blurb: "Job orders, candidates, interviews, timesheets and placements." },
   "Childcare & Early Learning": { color: "#E86A92", on: "#FFFFFF", soft: "#FDEDF2", icon: "heart", blurb: "Enrolments, waitlists, sign-in and sign-out, ratios and parent updates." },
   "Beauty & Wellness Salons": { color: "#B0705A", on: "#FFFFFF", soft: "#F6ECE8", icon: "heart", blurb: "Appointments, stylists, treatments, client records and salon operations." },
+  "Optometry & Eye Care": { color: "#2A7F9E", on: "#FFFFFF", soft: "#E8F3F7", icon: "search", blurb: "Eye exams, recalls, spectacle and contact lens orders, and optical store operations." },
 };
 export const themeFor = (industry: string) => theme[industry] ?? theme["Cross-industry"];
 
