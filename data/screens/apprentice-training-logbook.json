@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/apprentice-training-logbook/01.webp",
+  "w": 1400,
+  "h": 881,
+  "caption": "Status changed board",
+  "mobile": false,
+  "v": "a242d352"
+ },
+ {
+  "src": "/screens/apprentice-training-logbook/02.webp",
+  "w": 1400,
+  "h": 881,
+  "caption": "Readiness cell drilldown",
+  "mobile": false,
+  "v": "08ddc7e0"
+ },
+ {
+  "src": "/screens/apprentice-training-logbook/03.webp",
+  "w": 1400,
+  "h": 881,
+  "caption": "Map your columns",
+  "mobile": false,
+  "v": "82a10ab4"
+ },
+ {
+  "src": "/screens/apprentice-training-logbook/04.webp",
+  "w": 750,
+  "h": 1520,
+  "caption": "Dashboard",
+  "mobile": false,
+  "v": "3ad23f92"
+ },
+ {
+  "src": "/screens/apprentice-training-logbook/05.webp",
+  "w": 750,
+  "h": 1520,
+  "caption": "Board column picker",
+  "mobile": false,
+  "v": "3e073b15"
+ },
+ {
+  "src": "/screens/apprentice-training-logbook/06.webp",
+  "w": 750,
+  "h": 1520,
+  "caption": "Readiness",
+  "mobile": false,
+  "v": "be0c0077"
+ }
+]

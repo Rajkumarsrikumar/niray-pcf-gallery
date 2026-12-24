@@ -4863,6 +4863,22 @@
    {
     "slug": "booth-rental-chair-lease-manager",
     "subCategory": "Finance"
+   },
+   {
+    "slug": "salon-promotion-campaign-planner",
+    "subCategory": "Marketing & retention"
+   },
+   {
+    "slug": "daily-targets-huddle-board",
+    "subCategory": "Staff & pay"
+   },
+   {
+    "slug": "apprentice-training-logbook",
+    "subCategory": "Staff & pay"
+   },
+   {
+    "slug": "skincare-regimen-home-care-planner",
+    "subCategory": "Treatments"
    }
   ],
   "price": null

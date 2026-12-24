@@ -8182,7 +8182,7 @@
   "industry": "Beauty & Wellness Salons",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 24,
+  "componentsBuilt": 28,
   "price": null,
   "components": [
    {
@@ -8356,28 +8356,28 @@
    {
     "order": 25,
     "component": "SalonPromotionCampaignPlanner",
-    "slug": null,
+    "slug": "salon-promotion-campaign-planner",
     "subCategory": "Marketing & retention",
     "status": "planned"
    },
    {
     "order": 26,
     "component": "DailyTargetsHuddleBoard",
-    "slug": null,
+    "slug": "daily-targets-huddle-board",
     "subCategory": "Staff & pay",
     "status": "planned"
    },
    {
     "order": 27,
     "component": "ApprenticeTrainingLogbook",
-    "slug": null,
+    "slug": "apprentice-training-logbook",
     "subCategory": "Staff & pay",
     "status": "planned"
    },
    {
     "order": 28,
     "component": "SkincareRegimenHomeCarePlanner",
-    "slug": null,
+    "slug": "skincare-regimen-home-care-planner",
     "subCategory": "Treatments",
     "status": "planned"
    },

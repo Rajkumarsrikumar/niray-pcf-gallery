@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/salon-promotion-campaign-planner/01.webp",
+  "w": 1366,
+  "h": 900,
+  "caption": "Results recorded toast",
+  "mobile": false,
+  "v": "4422882d"
+ },
+ {
+  "src": "/screens/salon-promotion-campaign-planner/02.webp",
+  "w": 375,
+  "h": 780,
+  "caption": "Calendar agenda",
+  "mobile": true,
+  "v": "bb57d9eb"
+ }
+]
