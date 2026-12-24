@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/therapist-service-certification-matrix/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "TherapistServiceCertificationMatrix hero",
+  "mobile": false,
+  "v": "ba9dfc49"
+ },
+ {
+  "src": "/screens/therapist-service-certification-matrix/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "TherapistServiceCertificationMatrix",
+  "mobile": true,
+  "v": "17fdf809"
+ }
+]

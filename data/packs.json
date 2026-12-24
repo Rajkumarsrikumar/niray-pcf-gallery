@@ -4843,6 +4843,26 @@
    {
     "slug": "aesthetic-treatment-course-tracker",
     "subCategory": "Treatments"
+   },
+   {
+    "slug": "therapist-service-certification-matrix",
+    "subCategory": "Staff & pay"
+   },
+   {
+    "slug": "salon-complaint-redo-manager",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "outlet-performance-league-table",
+    "subCategory": "Multi-outlet"
+   },
+   {
+    "slug": "salon-day-end-till-reconciler",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "booth-rental-chair-lease-manager",
+    "subCategory": "Finance"
    }
   ],
   "price": null

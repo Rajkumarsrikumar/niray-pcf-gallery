@@ -8182,7 +8182,7 @@
   "industry": "Beauty & Wellness Salons",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 19,
+  "componentsBuilt": 24,
   "price": null,
   "components": [
    {
@@ -8321,35 +8321,35 @@
    {
     "order": 20,
     "component": "TherapistServiceCertificationMatrix",
-    "slug": null,
+    "slug": "therapist-service-certification-matrix",
     "subCategory": "Staff & pay",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "SalonComplaintRedoManager",
-    "slug": null,
+    "slug": "salon-complaint-redo-manager",
     "subCategory": "Quality",
     "status": "planned"
    },
    {
     "order": 22,
     "component": "OutletPerformanceLeagueTable",
-    "slug": null,
+    "slug": "outlet-performance-league-table",
     "subCategory": "Multi-outlet",
     "status": "planned"
    },
    {
     "order": 23,
     "component": "SalonDayEndTillReconciler",
-    "slug": null,
+    "slug": "salon-day-end-till-reconciler",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 24,
     "component": "BoothRentalChairLeaseManager",
-    "slug": null,
+    "slug": "booth-rental-chair-lease-manager",
     "subCategory": "Finance",
     "status": "planned"
    },

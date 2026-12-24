@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/salon-day-end-till-reconciler/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Data dashboard",
+  "mobile": false,
+  "v": "31bce0eb"
+ },
+ {
+  "src": "/screens/salon-day-end-till-reconciler/02.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Independent signoff blocked",
+  "mobile": false,
+  "v": "f9c6aef3"
+ },
+ {
+  "src": "/screens/salon-day-end-till-reconciler/03.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "99efce27"
+ },
+ {
+  "src": "/screens/salon-day-end-till-reconciler/04.webp",
+  "w": 360,
+  "h": 780,
+  "caption": "New close form",
+  "mobile": true,
+  "v": "74a6274a"
+ }
+]
