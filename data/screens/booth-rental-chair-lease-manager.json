@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/booth-rental-chair-lease-manager/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "3ead41de"
+ },
+ {
+  "src": "/screens/booth-rental-chair-lease-manager/02.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Data dashboard",
+  "mobile": false,
+  "v": "ebff6cd3"
+ },
+ {
+  "src": "/screens/booth-rental-chair-lease-manager/03.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Renters arrears grouped",
+  "mobile": false,
+  "v": "fc6cfbda"
+ },
+ {
+  "src": "/screens/booth-rental-chair-lease-manager/04.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Detail serious arrears",
+  "mobile": false,
+  "v": "1c435ae8"
+ },
+ {
+  "src": "/screens/booth-rental-chair-lease-manager/05.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Reinstate blocked",
+  "mobile": false,
+  "v": "ec1b0780"
+ },
+ {
+  "src": "/screens/booth-rental-chair-lease-manager/06.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "e454b51c"
+ }
+]

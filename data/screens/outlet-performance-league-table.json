@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/outlet-performance-league-table/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Data dashboard",
+  "mobile": false,
+  "v": "85a721a5"
+ },
+ {
+  "src": "/screens/outlet-performance-league-table/02.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "League filtered west",
+  "mobile": false,
+  "v": "415319db"
+ },
+ {
+  "src": "/screens/outlet-performance-league-table/03.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "ed4db795"
+ },
+ {
+  "src": "/screens/outlet-performance-league-table/04.webp",
+  "w": 360,
+  "h": 720,
+  "caption": "League",
+  "mobile": true,
+  "v": "c63bafbb"
+ }
+]
