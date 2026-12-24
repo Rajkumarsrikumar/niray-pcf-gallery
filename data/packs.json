@@ -4823,6 +4823,26 @@
    {
     "slug": "bridal-event-booking-planner",
     "subCategory": "Sales"
+   },
+   {
+    "slug": "stylist-career-level-tracker",
+    "subCategory": "Staff & pay"
+   },
+   {
+    "slug": "franchise-outlet-royalty-console",
+    "subCategory": "Multi-outlet"
+   },
+   {
+    "slug": "salon-hygiene-sterilisation-log",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "home-service-beautician-dispatch",
+    "subCategory": "Operations"
+   },
+   {
+    "slug": "aesthetic-treatment-course-tracker",
+    "subCategory": "Treatments"
    }
   ],
   "price": null
