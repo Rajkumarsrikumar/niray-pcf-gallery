@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/spectacle-job-lab-tracker/01.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "d9cb4bf1"
+ },
+ {
+  "src": "/screens/spectacle-job-lab-tracker/02.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Demo calendar",
+  "mobile": false,
+  "v": "ccb10951"
+ },
+ {
+  "src": "/screens/spectacle-job-lab-tracker/03.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Ready blocked qc validation",
+  "mobile": false,
+  "v": "38ed9f48"
+ },
+ {
+  "src": "/screens/spectacle-job-lab-tracker/04.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Remake applied detail",
+  "mobile": false,
+  "v": "90f668d9"
+ },
+ {
+  "src": "/screens/spectacle-job-lab-tracker/05.webp",
+  "w": 1049,
+  "h": 860,
+  "caption": "Status ready toast",
+  "mobile": false,
+  "v": "35c3a246"
+ },
+ {
+  "src": "/screens/spectacle-job-lab-tracker/06.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "76175c2c"
+ }
+]
