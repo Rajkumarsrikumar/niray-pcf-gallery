@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/frame-board-ageing-manager/01.webp",
+  "w": 1016,
+  "h": 860,
+  "caption": "Markdown validation",
+  "mobile": false,
+  "v": "20f9c56a"
+ },
+ {
+  "src": "/screens/frame-board-ageing-manager/02.webp",
+  "w": 1016,
+  "h": 860,
+  "caption": "Detail consignment due",
+  "mobile": false,
+  "v": "a8e5ea3a"
+ },
+ {
+  "src": "/screens/frame-board-ageing-manager/03.webp",
+  "w": 1016,
+  "h": 860,
+  "caption": "Transfer qty validation",
+  "mobile": false,
+  "v": "48c2811c"
+ },
+ {
+  "src": "/screens/frame-board-ageing-manager/04.webp",
+  "w": 1016,
+  "h": 860,
+  "caption": "Returns view",
+  "mobile": false,
+  "v": "a4b3230b"
+ },
+ {
+  "src": "/screens/frame-board-ageing-manager/05.webp",
+  "w": 1016,
+  "h": 860,
+  "caption": "Gap filled",
+  "mobile": false,
+  "v": "ae5048ad"
+ },
+ {
+  "src": "/screens/frame-board-ageing-manager/06.webp",
+  "w": 373,
+  "h": 812,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "1d3f052f"
+ }
+]

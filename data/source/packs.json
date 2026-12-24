@@ -8403,7 +8403,7 @@
   "industry": "Optometry & Eye Care",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 2,
+  "componentsBuilt": 7,
   "price": null,
   "components": [
    {
@@ -8423,35 +8423,35 @@
    {
     "order": 3,
     "component": "ContactLensSupplyReplenishmentDesk",
-    "slug": null,
+    "slug": "contact-lens-supply-replenishment-desk",
     "subCategory": "Contact lenses",
     "status": "reserved"
    },
    {
     "order": 4,
     "component": "FrameBoardAgeingManager",
-    "slug": null,
+    "slug": "frame-board-ageing-manager",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 5,
     "component": "OptometryClinicDiary",
-    "slug": null,
+    "slug": "optometry-clinic-diary",
     "subCategory": "Scheduling",
     "status": "planned"
    },
    {
     "order": 6,
     "component": "PretestPatientFlowBoard",
-    "slug": null,
+    "slug": "pretest-patient-flow-board",
     "subCategory": "Clinic flow",
     "status": "planned"
    },
    {
     "order": 7,
     "component": "NonToleranceRecheckDesk",
-    "slug": null,
+    "slug": "non-tolerance-recheck-desk",
     "subCategory": "Aftercare",
     "status": "planned"
    },
