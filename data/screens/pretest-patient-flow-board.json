@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/pretest-patient-flow-board/01.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "a980bde0"
+ },
+ {
+  "src": "/screens/pretest-patient-flow-board/02.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Demo flow board",
+  "mobile": false,
+  "v": "9659702c"
+ },
+ {
+  "src": "/screens/pretest-patient-flow-board/03.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Demo patient list grouped",
+  "mobile": false,
+  "v": "bb5e07f6"
+ },
+ {
+  "src": "/screens/pretest-patient-flow-board/04.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Demo visit detail",
+  "mobile": false,
+  "v": "2ae67a9e"
+ },
+ {
+  "src": "/screens/pretest-patient-flow-board/05.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Pretest done auto ready",
+  "mobile": false,
+  "v": "0adf127d"
+ },
+ {
+  "src": "/screens/pretest-patient-flow-board/06.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Flow board stage chips",
+  "mobile": true,
+  "v": "5bd164ee"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/non-tolerance-recheck-desk/01.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Refund close confirm reason",
+  "mobile": false,
+  "v": "89ca31f8"
+ },
+ {
+  "src": "/screens/non-tolerance-recheck-desk/02.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Bulk actions",
+  "mobile": false,
+  "v": "445b7499"
+ },
+ {
+  "src": "/screens/non-tolerance-recheck-desk/03.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Sample data dashboard",
+  "mobile": false,
+  "v": "ce68c7d7"
+ },
+ {
+  "src": "/screens/non-tolerance-recheck-desk/04.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Sample data recheck calendar",
+  "mobile": false,
+  "v": "bccd5749"
+ },
+ {
+  "src": "/screens/non-tolerance-recheck-desk/05.webp",
+  "w": 1318,
+  "h": 820,
+  "caption": "Sample data case list all",
+  "mobile": false,
+  "v": "85fd9b02"
+ },
+ {
+  "src": "/screens/non-tolerance-recheck-desk/06.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Case detail",
+  "mobile": true,
+  "v": "123b263d"
+ }
+]

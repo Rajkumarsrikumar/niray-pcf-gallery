@@ -4905,6 +4905,26 @@
    {
     "slug": "eye-exam-recall-console",
     "subCategory": "Recall"
+   },
+   {
+    "slug": "contact-lens-supply-replenishment-desk",
+    "subCategory": "Contact lenses"
+   },
+   {
+    "slug": "frame-board-ageing-manager",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "optometry-clinic-diary",
+    "subCategory": "Scheduling"
+   },
+   {
+    "slug": "pretest-patient-flow-board",
+    "subCategory": "Clinic flow"
+   },
+   {
+    "slug": "non-tolerance-recheck-desk",
+    "subCategory": "Aftercare"
    }
   ],
   "price": null
