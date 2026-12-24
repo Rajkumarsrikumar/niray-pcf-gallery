@@ -15,7 +15,7 @@ export default function Pricing() {
     <div className="mx-auto max-w-6xl px-4 py-12">
       <div className="text-center">
         <h1 className="text-3xl font-extrabold text-brand-navy sm:text-5xl">Simple licensing</h1>
-        <p className="mx-auto mt-3 max-w-xl text-slate-600">Prices in Singapore dollars (SGD). Add items to your basket to request a quote and invoice.</p>
+        <p className="mx-auto mt-3 max-w-xl text-slate-600">Prices in US dollars (USD). Add items to your basket to request a quote and invoice.</p>
       </div>
       <div className="mt-12 grid gap-6 md:grid-cols-3">
         {tiers.map((t) => (

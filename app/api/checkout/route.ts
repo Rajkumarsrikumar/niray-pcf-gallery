@@ -39,7 +39,7 @@ export async function POST(req: Request) {
       line_items: items.map((i) => ({
         quantity: 1,
         price_data: {
-          currency: "sgd",
+          currency: "usd",
           unit_amount: (i.kind === "pack" ? PRICE.pack : PRICE.component) * 100,
           product_data: { name: i.kind === "pack" ? `${getPack(i.slug)?.name} – industry pack` : `${getComponent(i.slug)?.name} – PCF component` },
         },
