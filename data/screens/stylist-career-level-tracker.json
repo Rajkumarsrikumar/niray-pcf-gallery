@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/stylist-career-level-tracker/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "StylistCareerLevelTracker hero",
+  "mobile": false,
+  "v": "5da680da"
+ },
+ {
+  "src": "/screens/stylist-career-level-tracker/02.webp",
+  "w": 373,
+  "h": 720,
+  "caption": "StylistCareerLevelTracker",
+  "mobile": true,
+  "v": "bc85525f"
+ }
+]

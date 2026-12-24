@@ -8182,7 +8182,7 @@
   "industry": "Beauty & Wellness Salons",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 14,
+  "componentsBuilt": 19,
   "price": null,
   "components": [
    {
@@ -8286,35 +8286,35 @@
    {
     "order": 15,
     "component": "StylistCareerLevelTracker",
-    "slug": null,
+    "slug": "stylist-career-level-tracker",
     "subCategory": "Staff & pay",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "FranchiseOutletRoyaltyConsole",
-    "slug": null,
+    "slug": "franchise-outlet-royalty-console",
     "subCategory": "Multi-outlet",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "SalonHygieneSterilisationLog",
-    "slug": null,
+    "slug": "salon-hygiene-sterilisation-log",
     "subCategory": "Compliance",
     "status": "planned"
    },
    {
     "order": 18,
     "component": "HomeServiceBeauticianDispatch",
-    "slug": null,
+    "slug": "home-service-beautician-dispatch",
     "subCategory": "Operations",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "AestheticTreatmentCourseTracker",
-    "slug": null,
+    "slug": "aesthetic-treatment-course-tracker",
     "subCategory": "Treatments",
     "status": "planned"
    },

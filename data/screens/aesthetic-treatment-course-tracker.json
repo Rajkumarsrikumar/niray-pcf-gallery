@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/aesthetic-treatment-course-tracker/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Course detail hold",
+  "mobile": false,
+  "v": "ae7e0242"
+ },
+ {
+  "src": "/screens/aesthetic-treatment-course-tracker/02.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Clear review validation",
+  "mobile": false,
+  "v": "60c677cc"
+ },
+ {
+  "src": "/screens/aesthetic-treatment-course-tracker/03.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Filters drawer",
+  "mobile": false,
+  "v": "23d00d1a"
+ },
+ {
+  "src": "/screens/aesthetic-treatment-course-tracker/04.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Courses bulk select",
+  "mobile": false,
+  "v": "251c23a0"
+ },
+ {
+  "src": "/screens/aesthetic-treatment-course-tracker/05.webp",
+  "w": 1366,
+  "h": 500,
+  "caption": "Map your columns",
+  "mobile": false,
+  "v": "f733e3da"
+ },
+ {
+  "src": "/screens/aesthetic-treatment-course-tracker/06.webp",
+  "w": 320,
+  "h": 660,
+  "caption": "Courses",
+  "mobile": true,
+  "v": "75590328"
+ }
+]
