@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/exam-room-utilisation-planner/01.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Dashboard sample data",
+  "mobile": false,
+  "v": "6acd393a"
+ },
+ {
+  "src": "/screens/exam-room-utilisation-planner/02.webp",
+  "w": 363,
+  "h": 760,
+  "caption": "2 sessions",
+  "mobile": true,
+  "v": "f8a0b018"
+ },
+ {
+  "src": "/screens/exam-room-utilisation-planner/03.webp",
+  "w": 560,
+  "h": 252,
+  "caption": "Publish blocked by conflict",
+  "mobile": false,
+  "v": "bb91dc75"
+ },
+ {
+  "src": "/screens/exam-room-utilisation-planner/04.webp",
+  "w": 560,
+  "h": 276,
+  "caption": "Complete validation",
+  "mobile": false,
+  "v": "73e2e575"
+ },
+ {
+  "src": "/screens/exam-room-utilisation-planner/05.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Capacity heatmap",
+  "mobile": false,
+  "v": "f7b0af4f"
+ },
+ {
+  "src": "/screens/exam-room-utilisation-planner/06.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Conflicts view",
+  "mobile": false,
+  "v": "af0aadad"
+ }
+]

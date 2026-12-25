@@ -5001,6 +5001,22 @@
    {
     "slug": "dispensing-measurement-card",
     "subCategory": "Dispensing & lab"
+   },
+   {
+    "slug": "exam-room-utilisation-planner",
+    "subCategory": "Scheduling"
+   },
+   {
+    "slug": "eye-care-consent-policy-tracker",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "eye-care-plan-membership-manager",
+    "subCategory": "Plans"
+   },
+   {
+    "slug": "optical-complaint-feedback-desk",
+    "subCategory": "Service"
    }
   ],
   "price": null
