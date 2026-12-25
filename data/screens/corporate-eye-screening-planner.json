@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/corporate-eye-screening-planner/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Demo mode dashboard",
+  "mobile": false,
+  "v": "400662cd"
+ },
+ {
+  "src": "/screens/corporate-eye-screening-planner/02.webp",
+  "w": 417,
+  "h": 780,
+  "caption": "Participants",
+  "mobile": true,
+  "v": "f2182793"
+ },
+ {
+  "src": "/screens/corporate-eye-screening-planner/03.webp",
+  "w": 417,
+  "h": 780,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "99522e12"
+ },
+ {
+  "src": "/screens/corporate-eye-screening-planner/04.webp",
+  "w": 1012,
+  "h": 851,
+  "caption": "Events slot schedule",
+  "mobile": false,
+  "v": "038609a1"
+ },
+ {
+  "src": "/screens/corporate-eye-screening-planner/05.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Status change done undo",
+  "mobile": false,
+  "v": "36eb898e"
+ },
+ {
+  "src": "/screens/corporate-eye-screening-planner/06.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Followups work queue",
+  "mobile": false,
+  "v": "47d53899"
+ }
+]

@@ -8403,7 +8403,7 @@
   "industry": "Optometry & Eye Care",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 7,
+  "componentsBuilt": 12,
   "price": null,
   "components": [
    {
@@ -8458,35 +8458,35 @@
    {
     "order": 8,
     "component": "MyopiaManagementProgrammeTracker",
-    "slug": null,
+    "slug": "myopia-management-programme-tracker",
     "subCategory": "Paediatric",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "OrthoKFittingAftercareTracker",
-    "slug": null,
+    "slug": "orthok-fitting-aftercare-tracker",
     "subCategory": "Contact lenses",
     "status": "planned"
    },
    {
     "order": 10,
     "component": "OphthalmologyReferralOutcomeTracker",
-    "slug": null,
+    "slug": "ophthalmology-referral-outcome-tracker",
     "subCategory": "Referrals",
     "status": "planned"
    },
    {
     "order": 11,
     "component": "VisionBenefitClaimDesk",
-    "slug": null,
+    "slug": "vision-benefit-claim-desk",
     "subCategory": "Billing",
     "status": "planned"
    },
    {
     "order": 12,
     "component": "CorporateEyeScreeningPlanner",
-    "slug": null,
+    "slug": "corporate-eye-screening-planner",
     "subCategory": "Outreach",
     "status": "planned"
    },
