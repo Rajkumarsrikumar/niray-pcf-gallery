@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/optometrist-practising-certificate-cpe-tracker/01.webp",
+  "w": 901,
+  "h": 860,
+  "caption": "Portal demo mode",
+  "mobile": false,
+  "v": "a6fd0c5c"
+ },
+ {
+  "src": "/screens/optometrist-practising-certificate-cpe-tracker/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "00f76d18"
+ },
+ {
+  "src": "/screens/optometrist-practising-certificate-cpe-tracker/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Cpe",
+  "mobile": true,
+  "v": "6fe403a9"
+ },
+ {
+  "src": "/screens/optometrist-practising-certificate-cpe-tracker/04.webp",
+  "w": 959,
+  "h": 860,
+  "caption": "Cpe points",
+  "mobile": false,
+  "v": "eb87540f"
+ },
+ {
+  "src": "/screens/optometrist-practising-certificate-cpe-tracker/05.webp",
+  "w": 959,
+  "h": 860,
+  "caption": "Submit validation cpe short",
+  "mobile": false,
+  "v": "902a7ebf"
+ },
+ {
+  "src": "/screens/optometrist-practising-certificate-cpe-tracker/06.webp",
+  "w": 959,
+  "h": 860,
+  "caption": "Status change submitted toast",
+  "mobile": false,
+  "v": "8785cdba"
+ }
+]

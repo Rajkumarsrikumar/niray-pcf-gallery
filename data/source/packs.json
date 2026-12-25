@@ -8403,7 +8403,7 @@
   "industry": "Optometry & Eye Care",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 17,
+  "componentsBuilt": 21,
   "price": null,
   "components": [
    {
@@ -8528,28 +8528,28 @@
    {
     "order": 18,
     "component": "OptometristPractisingCertTracker",
-    "slug": null,
+    "slug": "optometrist-practising-certificate-cpe-tracker",
     "subCategory": "Compliance",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "EyewearRepairWarrantyDesk",
-    "slug": null,
+    "slug": "eyewear-repair-warranty-desk",
     "subCategory": "Aftercare",
     "status": "planned"
    },
    {
     "order": 20,
     "component": "DryEyeClinicCareTracker",
-    "slug": null,
+    "slug": "dry-eye-clinic-care-tracker",
     "subCategory": "Clinic programmes",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "OpticalCaptureRateConsole",
-    "slug": null,
+    "slug": "optical-capture-rate-console",
     "subCategory": "Performance",
     "status": "planned"
    },
