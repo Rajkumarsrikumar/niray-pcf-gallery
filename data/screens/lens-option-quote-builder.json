@@ -1,0 +1,42 @@
+[
+ {
+  "src": "/screens/lens-option-quote-builder/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Quote builder",
+  "mobile": false,
+  "v": "96c85187"
+ },
+ {
+  "src": "/screens/lens-option-quote-builder/02.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Builder package applied",
+  "mobile": false,
+  "v": "8220b751"
+ },
+ {
+  "src": "/screens/lens-option-quote-builder/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Compare packages",
+  "mobile": false,
+  "v": "2bb35c45"
+ },
+ {
+  "src": "/screens/lens-option-quote-builder/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "45b851ec"
+ },
+ {
+  "src": "/screens/lens-option-quote-builder/05.webp",
+  "w": 1364,
+  "h": 700,
+  "caption": "Map your columns",
+  "mobile": false,
+  "v": "9a55c1b1"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/low-vision-aid-loan-register/01.webp",
+  "w": 1027,
+  "h": 860,
+  "caption": "Aid stock",
+  "mobile": false,
+  "v": "f5361d88"
+ },
+ {
+  "src": "/screens/low-vision-aid-loan-register/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "48f2beae"
+ },
+ {
+  "src": "/screens/low-vision-aid-loan-register/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Loan cards",
+  "mobile": true,
+  "v": "a8b314a0"
+ },
+ {
+  "src": "/screens/low-vision-aid-loan-register/04.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Aid stock",
+  "mobile": true,
+  "v": "ca0df36e"
+ },
+ {
+  "src": "/screens/low-vision-aid-loan-register/05.webp",
+  "w": 1027,
+  "h": 860,
+  "caption": "Stock after mark cleaned undo",
+  "mobile": false,
+  "v": "5e186608"
+ },
+ {
+  "src": "/screens/low-vision-aid-loan-register/06.webp",
+  "w": 1027,
+  "h": 860,
+  "caption": "New loan form",
+  "mobile": false,
+  "v": "76dd07a7"
+ }
+]

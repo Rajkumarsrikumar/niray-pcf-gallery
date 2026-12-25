@@ -8403,7 +8403,7 @@
   "industry": "Optometry & Eye Care",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 12,
+  "componentsBuilt": 17,
   "price": null,
   "components": [
    {
@@ -8493,35 +8493,35 @@
    {
     "order": 13,
     "component": "SchoolVisionScreeningCampaign",
-    "slug": null,
+    "slug": "school-vision-screening-campaign",
     "subCategory": "Outreach",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "LensOptionQuoteBuilder",
-    "slug": null,
+    "slug": "lens-option-quote-builder",
     "subCategory": "Sales",
     "status": "planned"
    },
    {
     "order": 15,
     "component": "OpticalStockTransferDesk",
-    "slug": null,
+    "slug": "optical-stock-transfer-desk",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "ContactLensNewWearerTracker",
-    "slug": null,
+    "slug": "contact-lens-new-wearer-tracker",
     "subCategory": "Contact lenses",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "LowVisionAidLoanRegister",
-    "slug": null,
+    "slug": "low-vision-aid-loan-register",
     "subCategory": "Low vision",
     "status": "planned"
    },
