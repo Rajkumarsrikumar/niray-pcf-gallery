@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/dispensing-measurement-card/01.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Measurement card after refit",
+  "mobile": false,
+  "v": "58236e06"
+ },
+ {
+  "src": "/screens/dispensing-measurement-card/02.webp",
+  "w": 333,
+  "h": 720,
+  "caption": "3 panel",
+  "mobile": true,
+  "v": "0660c46b"
+ },
+ {
+  "src": "/screens/dispensing-measurement-card/03.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Fitting board",
+  "mobile": false,
+  "v": "ef7e4089"
+ },
+ {
+  "src": "/screens/dispensing-measurement-card/04.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Verify queue",
+  "mobile": false,
+  "v": "fbf714d4"
+ },
+ {
+  "src": "/screens/dispensing-measurement-card/05.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "New card form",
+  "mobile": false,
+  "v": "2e3c61c0"
+ },
+ {
+  "src": "/screens/dispensing-measurement-card/06.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "New card created panel",
+  "mobile": false,
+  "v": "f1cebc5b"
+ }
+]

@@ -4981,6 +4981,26 @@
    {
     "slug": "optical-capture-rate-console",
     "subCategory": "Performance"
+   },
+   {
+    "slug": "ophthalmic-equipment-calibration-log",
+    "subCategory": "Equipment"
+   },
+   {
+    "slug": "domiciliary-eye-care-planner",
+    "subCategory": "Outreach"
+   },
+   {
+    "slug": "lens-supplier-invoice-reconciler",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "eyewear-deposit-balance-collector",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "dispensing-measurement-card",
+    "subCategory": "Dispensing & lab"
    }
   ],
   "price": null
