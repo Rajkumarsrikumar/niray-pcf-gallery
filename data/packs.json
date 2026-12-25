@@ -4925,6 +4925,26 @@
    {
     "slug": "non-tolerance-recheck-desk",
     "subCategory": "Aftercare"
+   },
+   {
+    "slug": "myopia-management-programme-tracker",
+    "subCategory": "Paediatric"
+   },
+   {
+    "slug": "orthok-fitting-aftercare-tracker",
+    "subCategory": "Contact lenses"
+   },
+   {
+    "slug": "ophthalmology-referral-outcome-tracker",
+    "subCategory": "Referrals"
+   },
+   {
+    "slug": "vision-benefit-claim-desk",
+    "subCategory": "Billing"
+   },
+   {
+    "slug": "corporate-eye-screening-planner",
+    "subCategory": "Outreach"
    }
   ],
   "price": null
