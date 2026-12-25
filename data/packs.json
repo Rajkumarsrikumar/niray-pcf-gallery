@@ -4965,6 +4965,22 @@
    {
     "slug": "low-vision-aid-loan-register",
     "subCategory": "Low vision"
+   },
+   {
+    "slug": "optometrist-practising-certificate-cpe-tracker",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "eyewear-repair-warranty-desk",
+    "subCategory": "Aftercare"
+   },
+   {
+    "slug": "dry-eye-clinic-care-tracker",
+    "subCategory": "Clinic programmes"
+   },
+   {
+    "slug": "optical-capture-rate-console",
+    "subCategory": "Performance"
    }
   ],
   "price": null
