@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/lens-supplier-invoice-reconciler/01.webp",
+  "w": 988,
+  "h": 860,
+  "caption": "Invoice lines",
+  "mobile": false,
+  "v": "8ac50524"
+ },
+ {
+  "src": "/screens/lens-supplier-invoice-reconciler/02.webp",
+  "w": 373,
+  "h": 720,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "afd306ad"
+ },
+ {
+  "src": "/screens/lens-supplier-invoice-reconciler/03.webp",
+  "w": 988,
+  "h": 860,
+  "caption": "Credit note validation",
+  "mobile": false,
+  "v": "2779283c"
+ },
+ {
+  "src": "/screens/lens-supplier-invoice-reconciler/04.webp",
+  "w": 988,
+  "h": 860,
+  "caption": "Credit settled auto approved",
+  "mobile": false,
+  "v": "153f631b"
+ },
+ {
+  "src": "/screens/lens-supplier-invoice-reconciler/05.webp",
+  "w": 988,
+  "h": 860,
+  "caption": "Invoices",
+  "mobile": false,
+  "v": "eb5f8562"
+ },
+ {
+  "src": "/screens/lens-supplier-invoice-reconciler/06.webp",
+  "w": 988,
+  "h": 860,
+  "caption": "Payment validation",
+  "mobile": false,
+  "v": "fd3989c2"
+ }
+]

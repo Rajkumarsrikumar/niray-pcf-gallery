@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/domiciliary-eye-care-planner/01.webp",
+  "w": 1024,
+  "h": 860,
+  "caption": "Visits list",
+  "mobile": false,
+  "v": "da7c124b"
+ },
+ {
+  "src": "/screens/domiciliary-eye-care-planner/02.webp",
+  "w": 1024,
+  "h": 860,
+  "caption": "Schedule capacity validation",
+  "mobile": false,
+  "v": "d0df9de1"
+ },
+ {
+  "src": "/screens/domiciliary-eye-care-planner/03.webp",
+  "w": 1024,
+  "h": 860,
+  "caption": "Planner after drag",
+  "mobile": false,
+  "v": "6f31bbe2"
+ },
+ {
+  "src": "/screens/domiciliary-eye-care-planner/04.webp",
+  "w": 1024,
+  "h": 860,
+  "caption": "Record visit validation",
+  "mobile": false,
+  "v": "b64eeb04"
+ },
+ {
+  "src": "/screens/domiciliary-eye-care-planner/05.webp",
+  "w": 1024,
+  "h": 860,
+  "caption": "Detail history after order",
+  "mobile": false,
+  "v": "7ca5fe71"
+ },
+ {
+  "src": "/screens/domiciliary-eye-care-planner/06.webp",
+  "w": 358,
+  "h": 720,
+  "caption": "Day sheet",
+  "mobile": true,
+  "v": "70a4fcb4"
+ }
+]

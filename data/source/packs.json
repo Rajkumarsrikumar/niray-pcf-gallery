@@ -8403,7 +8403,7 @@
   "industry": "Optometry & Eye Care",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 21,
+  "componentsBuilt": 26,
   "price": null,
   "components": [
    {
@@ -8556,35 +8556,35 @@
    {
     "order": 22,
     "component": "OphthalmicEquipmentCalibrationLog",
-    "slug": null,
+    "slug": "ophthalmic-equipment-calibration-log",
     "subCategory": "Equipment",
     "status": "planned"
    },
    {
     "order": 23,
     "component": "DomiciliaryEyeCarePlanner",
-    "slug": null,
+    "slug": "domiciliary-eye-care-planner",
     "subCategory": "Outreach",
     "status": "planned"
    },
    {
     "order": 24,
     "component": "LensSupplierInvoiceReconciler",
-    "slug": null,
+    "slug": "lens-supplier-invoice-reconciler",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 25,
     "component": "EyewearDepositBalanceCollector",
-    "slug": null,
+    "slug": "eyewear-deposit-balance-collector",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 26,
     "component": "DispensingMeasurementCard",
-    "slug": null,
+    "slug": "dispensing-measurement-card",
     "subCategory": "Dispensing & lab",
     "status": "planned"
    },
