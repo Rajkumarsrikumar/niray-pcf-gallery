@@ -4945,6 +4945,26 @@
    {
     "slug": "corporate-eye-screening-planner",
     "subCategory": "Outreach"
+   },
+   {
+    "slug": "school-vision-screening-campaign",
+    "subCategory": "Outreach"
+   },
+   {
+    "slug": "lens-option-quote-builder",
+    "subCategory": "Sales"
+   },
+   {
+    "slug": "optical-stock-transfer-desk",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "contact-lens-new-wearer-tracker",
+    "subCategory": "Contact lenses"
+   },
+   {
+    "slug": "low-vision-aid-loan-register",
+    "subCategory": "Low vision"
    }
   ],
   "price": null

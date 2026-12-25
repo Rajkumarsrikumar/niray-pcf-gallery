@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/school-vision-screening-campaign/01.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Sheet referred toast undo",
+  "mobile": false,
+  "v": "1038ccbe"
+ },
+ {
+  "src": "/screens/school-vision-screening-campaign/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Students",
+  "mobile": true,
+  "v": "afa24d00"
+ },
+ {
+  "src": "/screens/school-vision-screening-campaign/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "c5e8231d"
+ },
+ {
+  "src": "/screens/school-vision-screening-campaign/04.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Students grouped by class",
+  "mobile": false,
+  "v": "fc659c22"
+ },
+ {
+  "src": "/screens/school-vision-screening-campaign/05.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Students bulk actions",
+  "mobile": false,
+  "v": "22ea6f4e"
+ },
+ {
+  "src": "/screens/school-vision-screening-campaign/06.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Record detail panel",
+  "mobile": false,
+  "v": "1b241e1d"
+ }
+]
