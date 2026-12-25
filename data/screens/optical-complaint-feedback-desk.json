@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/optical-complaint-feedback-desk/01.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Cases list",
+  "mobile": false,
+  "v": "545cd7a3"
+ },
+ {
+  "src": "/screens/optical-complaint-feedback-desk/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "2 case cards",
+  "mobile": true,
+  "v": "269a327f"
+ },
+ {
+  "src": "/screens/optical-complaint-feedback-desk/03.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Bulk acknowledge toast",
+  "mobile": false,
+  "v": "49a171ed"
+ },
+ {
+  "src": "/screens/optical-complaint-feedback-desk/04.webp",
+  "w": 560,
+  "h": 352,
+  "caption": "Reopen window validation",
+  "mobile": false,
+  "v": "c38ddc3b"
+ },
+ {
+  "src": "/screens/optical-complaint-feedback-desk/05.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Board after drag",
+  "mobile": false,
+  "v": "0cbbc130"
+ },
+ {
+  "src": "/screens/optical-complaint-feedback-desk/06.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Feedback ratings",
+  "mobile": false,
+  "v": "0c5f8e7e"
+ }
+]

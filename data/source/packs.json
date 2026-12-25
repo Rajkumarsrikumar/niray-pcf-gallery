@@ -8403,7 +8403,7 @@
   "industry": "Optometry & Eye Care",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 26,
+  "componentsBuilt": 30,
   "price": null,
   "components": [
    {
@@ -8591,28 +8591,28 @@
    {
     "order": 27,
     "component": "ExamRoomUtilisationPlanner",
-    "slug": null,
+    "slug": "exam-room-utilisation-planner",
     "subCategory": "Scheduling",
     "status": "planned"
    },
    {
     "order": 28,
     "component": "EyeCareConsentPolicyTracker",
-    "slug": null,
+    "slug": "eye-care-consent-policy-tracker",
     "subCategory": "Compliance",
     "status": "planned"
    },
    {
     "order": 29,
     "component": "EyeCarePlanMembershipManager",
-    "slug": null,
+    "slug": "eye-care-plan-membership-manager",
     "subCategory": "Plans",
     "status": "planned"
    },
    {
     "order": 30,
     "component": "OpticalComplaintFeedbackDesk",
-    "slug": null,
+    "slug": "optical-complaint-feedback-desk",
     "subCategory": "Service",
     "status": "planned"
    }
