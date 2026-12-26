@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/refresher-defensive-course-manager/01.webp",
+  "w": 1400,
+  "h": 721,
+  "caption": "Pathway board",
+  "mobile": false,
+  "v": "aa637272"
+ },
+ {
+  "src": "/screens/refresher-defensive-course-manager/02.webp",
+  "w": 1400,
+  "h": 634,
+  "caption": "Portal webapi",
+  "mobile": false,
+  "v": "eb67db53"
+ }
+]
