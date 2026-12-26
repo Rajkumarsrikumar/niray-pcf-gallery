@@ -8401,7 +8401,7 @@
   "packName": "Niray Optometry & Eye Care PCF Pack",
   "slug": "optometry-and-eye-care-pcf-pack",
   "industry": "Optometry & Eye Care",
-  "status": "in progress",
+  "status": "complete",
   "componentsPlanned": 30,
   "componentsBuilt": 30,
   "price": null,
@@ -8614,6 +8614,227 @@
     "component": "OpticalComplaintFeedbackDesk",
     "slug": "optical-complaint-feedback-desk",
     "subCategory": "Service",
+    "status": "planned"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Driving Schools PCF Pack",
+  "slug": "driving-schools-pcf-pack",
+  "industry": "Driving Schools",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 5,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "LearnerTestReadinessTracker",
+    "slug": "learner-test-readiness-tracker",
+    "subCategory": "Learner journey",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "InstructorVehicleLessonDiary",
+    "slug": "instructor-vehicle-lesson-diary",
+    "subCategory": "Scheduling",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "TrainingVehicleComplianceBoard",
+    "slug": "training-vehicle-compliance-board",
+    "subCategory": "Fleet",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "LessonPackageBalanceLedger",
+    "slug": "lesson-package-balance-ledger",
+    "subCategory": "Finance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "TheoryTrialMockTestAnalyser",
+    "slug": "theory-trial-mock-test-analyser",
+    "subCategory": "Theory",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "PracticalTestSlotAllocator",
+    "slug": null,
+    "subCategory": "Tests",
+    "status": "reserved"
+   },
+   {
+    "order": 7,
+    "component": "TestResultFaultAnalysisConsole",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "InstructorLicenceStandardsTracker",
+    "slug": null,
+    "subCategory": "Instructors",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "LearnerEnquiryEnrolmentDesk",
+    "slug": null,
+    "subCategory": "Sales",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "TheoryClassroomSessionPlanner",
+    "slug": null,
+    "subCategory": "Theory",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "SimulatorModuleBookingDesk",
+    "slug": null,
+    "subCategory": "Training",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "InstructorSessionPayReconciler",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "FranchiseInstructorFeeDesk",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "LessonCancellationPolicyDesk",
+    "slug": null,
+    "subCategory": "Scheduling",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "CommercialLicenceCourseTracker",
+    "slug": null,
+    "subCategory": "Courses",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "MotorcycleRidingCourseTracker",
+    "slug": null,
+    "subCategory": "Courses",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "LearnerLogbookHoursTracker",
+    "slug": null,
+    "subCategory": "Learner journey",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "CorporateFleetDriverTrainingDesk",
+    "slug": null,
+    "subCategory": "B2B",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "RefresherDefensiveCourseManager",
+    "slug": null,
+    "subCategory": "Courses",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "TrainingVehicleIncidentClaimLog",
+    "slug": null,
+    "subCategory": "Fleet",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "CircuitTrainingBayScheduler",
+    "slug": null,
+    "subCategory": "Facilities",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "CourseCompletionCertificateIssuer",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "ForeignLicenceConversionDesk",
+    "slug": null,
+    "subCategory": "Courses",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "InstructorObservationQualityReview",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "TraineeInstructorSupervisionRecord",
+    "slug": null,
+    "subCategory": "Instructors",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "LearnerProgressShareRoom",
+    "slug": null,
+    "subCategory": "Parent engagement",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "DrivingSchoolCapacityRevenueConsole",
+    "slug": null,
+    "subCategory": "Management",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "DriverImprovementCourseTracker",
+    "slug": null,
+    "subCategory": "Courses",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "LessonPickupZoneMatcher",
+    "slug": null,
+    "subCategory": "Scheduling",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "LearnerFeedbackInstructorRating",
+    "slug": null,
+    "subCategory": "Quality",
     "status": "planned"
    }
   ]

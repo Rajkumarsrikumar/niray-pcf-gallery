@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/instructor-vehicle-lesson-diary/01.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Portal demo mode",
+  "mobile": false,
+  "v": "60c87bda"
+ },
+ {
+  "src": "/screens/instructor-vehicle-lesson-diary/02.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Drag moved toast",
+  "mobile": false,
+  "v": "be624dbc"
+ },
+ {
+  "src": "/screens/instructor-vehicle-lesson-diary/03.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Lesson panel grounded car",
+  "mobile": false,
+  "v": "9d6545c6"
+ },
+ {
+  "src": "/screens/instructor-vehicle-lesson-diary/04.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "New lesson panel",
+  "mobile": false,
+  "v": "b812f58e"
+ },
+ {
+  "src": "/screens/instructor-vehicle-lesson-diary/05.webp",
+  "w": 560,
+  "h": 402,
+  "caption": "Cancel validation late fee",
+  "mobile": false,
+  "v": "b0010cbe"
+ },
+ {
+  "src": "/screens/instructor-vehicle-lesson-diary/06.webp",
+  "w": 318,
+  "h": 700,
+  "caption": "1 form",
+  "mobile": true,
+  "v": "b471a3e3"
+ }
+]
