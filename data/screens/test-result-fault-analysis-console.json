@@ -1,0 +1,42 @@
+[
+ {
+  "src": "/screens/test-result-fault-analysis-console/01.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "Result panel result mismatch",
+  "mobile": false,
+  "v": "53c7a9b8"
+ },
+ {
+  "src": "/screens/test-result-fault-analysis-console/02.webp",
+  "w": 333,
+  "h": 752,
+  "caption": "Dashboard bottom bar",
+  "mobile": true,
+  "v": "d35e2e82"
+ },
+ {
+  "src": "/screens/test-result-fault-analysis-console/03.webp",
+  "w": 820,
+  "h": 838,
+  "caption": "Record result fault picker live fail",
+  "mobile": false,
+  "v": "9e99b4e4"
+ },
+ {
+  "src": "/screens/test-result-fault-analysis-console/04.webp",
+  "w": 1320,
+  "h": 860,
+  "caption": "New result panel",
+  "mobile": false,
+  "v": "290466f9"
+ },
+ {
+  "src": "/screens/test-result-fault-analysis-console/05.webp",
+  "w": 1100,
+  "h": 600,
+  "caption": "Map your columns",
+  "mobile": false,
+  "v": "3e718680"
+ }
+]
