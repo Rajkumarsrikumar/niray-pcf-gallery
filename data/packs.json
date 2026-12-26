@@ -5083,6 +5083,26 @@
    {
     "slug": "lesson-cancellation-policy-desk",
     "subCategory": "Scheduling"
+   },
+   {
+    "slug": "commercial-licence-course-tracker",
+    "subCategory": "Courses"
+   },
+   {
+    "slug": "motorcycle-riding-course-tracker",
+    "subCategory": "Courses"
+   },
+   {
+    "slug": "learner-logbook-hours-tracker",
+    "subCategory": "Learner journey"
+   },
+   {
+    "slug": "corporate-fleet-driver-training-desk",
+    "subCategory": "B2B"
+   },
+   {
+    "slug": "refresher-defensive-course-manager",
+    "subCategory": "Courses"
    }
   ],
   "price": null

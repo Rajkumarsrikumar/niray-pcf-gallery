@@ -8624,7 +8624,7 @@
   "industry": "Driving Schools",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 14,
+  "componentsBuilt": 19,
   "price": null,
   "components": [
    {
@@ -8728,35 +8728,35 @@
    {
     "order": 15,
     "component": "CommercialLicenceCourseTracker",
-    "slug": null,
+    "slug": "commercial-licence-course-tracker",
     "subCategory": "Courses",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "MotorcycleRidingCourseTracker",
-    "slug": null,
+    "slug": "motorcycle-riding-course-tracker",
     "subCategory": "Courses",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "LearnerLogbookHoursTracker",
-    "slug": null,
+    "slug": "learner-logbook-hours-tracker",
     "subCategory": "Learner journey",
     "status": "planned"
    },
    {
     "order": 18,
     "component": "CorporateFleetDriverTrainingDesk",
-    "slug": null,
+    "slug": "corporate-fleet-driver-training-desk",
     "subCategory": "B2B",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "RefresherDefensiveCourseManager",
-    "slug": null,
+    "slug": "refresher-defensive-course-manager",
     "subCategory": "Courses",
     "status": "planned"
    },
