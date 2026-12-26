@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/circuit-training-bay-scheduler/01.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "bc5e12fa"
+ },
+ {
+  "src": "/screens/circuit-training-bay-scheduler/02.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Day board today",
+  "mobile": false,
+  "v": "45b231fc"
+ },
+ {
+  "src": "/screens/circuit-training-bay-scheduler/03.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Bookings grid",
+  "mobile": false,
+  "v": "d85cfb97"
+ },
+ {
+  "src": "/screens/circuit-training-bay-scheduler/04.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Late cancel reason required",
+  "mobile": false,
+  "v": "684ba8c3"
+ },
+ {
+  "src": "/screens/circuit-training-bay-scheduler/05.webp",
+  "w": 1338,
+  "h": 820,
+  "caption": "Weather closures suggestions",
+  "mobile": false,
+  "v": "426b23c1"
+ },
+ {
+  "src": "/screens/circuit-training-bay-scheduler/06.webp",
+  "w": 318,
+  "h": 720,
+  "caption": "List",
+  "mobile": true,
+  "v": "c85fec66"
+ }
+]
