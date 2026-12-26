@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/franchise-instructor-fee-desk/01.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Grouped by territory",
+  "mobile": false,
+  "v": "e291a8b2"
+ },
+ {
+  "src": "/screens/franchise-instructor-fee-desk/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "2a0d46eb"
+ },
+ {
+  "src": "/screens/franchise-instructor-fee-desk/03.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Cards",
+  "mobile": true,
+  "v": "b7dabd2b"
+ },
+ {
+  "src": "/screens/franchise-instructor-fee-desk/04.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "New agreement",
+  "mobile": true,
+  "v": "470a9583"
+ },
+ {
+  "src": "/screens/franchise-instructor-fee-desk/05.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Detail panel arrears breakdown",
+  "mobile": false,
+  "v": "43862ab8"
+ },
+ {
+  "src": "/screens/franchise-instructor-fee-desk/06.webp",
+  "w": 1364,
+  "h": 820,
+  "caption": "Agreements renewals",
+  "mobile": false,
+  "v": "5c664910"
+ }
+]

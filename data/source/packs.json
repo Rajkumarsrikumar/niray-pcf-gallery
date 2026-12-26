@@ -8624,7 +8624,7 @@
   "industry": "Driving Schools",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 10,
+  "componentsBuilt": 14,
   "price": null,
   "components": [
    {
@@ -8700,28 +8700,28 @@
    {
     "order": 11,
     "component": "SimulatorModuleBookingDesk",
-    "slug": null,
+    "slug": "simulator-module-booking-desk",
     "subCategory": "Training",
     "status": "planned"
    },
    {
     "order": 12,
     "component": "InstructorSessionPayReconciler",
-    "slug": null,
+    "slug": "instructor-session-pay-reconciler",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 13,
     "component": "FranchiseInstructorFeeDesk",
-    "slug": null,
+    "slug": "franchise-instructor-fee-desk",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "LessonCancellationPolicyDesk",
-    "slug": null,
+    "slug": "lesson-cancellation-policy-desk",
     "subCategory": "Scheduling",
     "status": "planned"
    },

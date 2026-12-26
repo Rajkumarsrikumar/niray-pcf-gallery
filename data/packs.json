@@ -5067,6 +5067,22 @@
    {
     "slug": "theory-classroom-session-planner",
     "subCategory": "Theory"
+   },
+   {
+    "slug": "simulator-module-booking-desk",
+    "subCategory": "Training"
+   },
+   {
+    "slug": "instructor-session-pay-reconciler",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "franchise-instructor-fee-desk",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "lesson-cancellation-policy-desk",
+    "subCategory": "Scheduling"
    }
   ],
   "price": null
