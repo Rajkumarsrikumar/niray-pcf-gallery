@@ -5047,6 +5047,26 @@
    {
     "slug": "theory-trial-mock-test-analyser",
     "subCategory": "Theory"
+   },
+   {
+    "slug": "practical-test-slot-allocator",
+    "subCategory": "Tests"
+   },
+   {
+    "slug": "test-result-fault-analysis-console",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "instructor-licence-standards-tracker",
+    "subCategory": "Instructors"
+   },
+   {
+    "slug": "learner-enquiry-enrolment-desk",
+    "subCategory": "Sales"
+   },
+   {
+    "slug": "theory-classroom-session-planner",
+    "subCategory": "Theory"
    }
   ],
   "price": null

@@ -8624,7 +8624,7 @@
   "industry": "Driving Schools",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 5,
+  "componentsBuilt": 10,
   "price": null,
   "components": [
    {
@@ -8665,35 +8665,35 @@
    {
     "order": 6,
     "component": "PracticalTestSlotAllocator",
-    "slug": null,
+    "slug": "practical-test-slot-allocator",
     "subCategory": "Tests",
     "status": "reserved"
    },
    {
     "order": 7,
     "component": "TestResultFaultAnalysisConsole",
-    "slug": null,
+    "slug": "test-result-fault-analysis-console",
     "subCategory": "Quality",
     "status": "planned"
    },
    {
     "order": 8,
     "component": "InstructorLicenceStandardsTracker",
-    "slug": null,
+    "slug": "instructor-licence-standards-tracker",
     "subCategory": "Instructors",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "LearnerEnquiryEnrolmentDesk",
-    "slug": null,
+    "slug": "learner-enquiry-enrolment-desk",
     "subCategory": "Sales",
     "status": "planned"
    },
    {
     "order": 10,
     "component": "TheoryClassroomSessionPlanner",
-    "slug": null,
+    "slug": "theory-classroom-session-planner",
     "subCategory": "Theory",
     "status": "planned"
    },
