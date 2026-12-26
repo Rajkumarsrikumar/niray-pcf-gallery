@@ -4895,7 +4895,7 @@
   "slug": "optometry-and-eye-care-pcf-pack",
   "name": "Niray Optometry & Eye Care PCF Pack",
   "industry": "Optometry & Eye Care",
-  "status": "in progress",
+  "status": "complete",
   "planned": 30,
   "components": [
    {
@@ -5017,6 +5017,36 @@
    {
     "slug": "optical-complaint-feedback-desk",
     "subCategory": "Service"
+   }
+  ],
+  "price": null
+ },
+ {
+  "slug": "driving-schools-pcf-pack",
+  "name": "Niray Driving Schools PCF Pack",
+  "industry": "Driving Schools",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "learner-test-readiness-tracker",
+    "subCategory": "Learner journey"
+   },
+   {
+    "slug": "instructor-vehicle-lesson-diary",
+    "subCategory": "Scheduling"
+   },
+   {
+    "slug": "training-vehicle-compliance-board",
+    "subCategory": "Fleet"
+   },
+   {
+    "slug": "lesson-package-balance-ledger",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "theory-trial-mock-test-analyser",
+    "subCategory": "Theory"
    }
   ],
   "price": null

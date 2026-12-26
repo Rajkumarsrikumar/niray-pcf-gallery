@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/training-vehicle-compliance-board/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Dashboard sample csv",
+  "mobile": false,
+  "v": "a14f9055"
+ },
+ {
+  "src": "/screens/training-vehicle-compliance-board/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Compliance board",
+  "mobile": false,
+  "v": "33218d71"
+ },
+ {
+  "src": "/screens/training-vehicle-compliance-board/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Vehicles list",
+  "mobile": false,
+  "v": "d8087ff1"
+ },
+ {
+  "src": "/screens/training-vehicle-compliance-board/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Status changed grounded",
+  "mobile": false,
+  "v": "96340068"
+ },
+ {
+  "src": "/screens/training-vehicle-compliance-board/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Report defect",
+  "mobile": false,
+  "v": "748a3d9e"
+ },
+ {
+  "src": "/screens/training-vehicle-compliance-board/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Vehicle panel",
+  "mobile": true,
+  "v": "fedbc0c5"
+ }
+]
