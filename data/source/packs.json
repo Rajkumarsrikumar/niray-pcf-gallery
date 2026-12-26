@@ -8624,7 +8624,7 @@
   "industry": "Driving Schools",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 19,
+  "componentsBuilt": 24,
   "price": null,
   "components": [
    {
@@ -8763,35 +8763,35 @@
    {
     "order": 20,
     "component": "TrainingVehicleIncidentClaimLog",
-    "slug": null,
+    "slug": "training-vehicle-incident-claim-log",
     "subCategory": "Fleet",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "CircuitTrainingBayScheduler",
-    "slug": null,
+    "slug": "circuit-training-bay-scheduler",
     "subCategory": "Facilities",
     "status": "planned"
    },
    {
     "order": 22,
     "component": "CourseCompletionCertificateIssuer",
-    "slug": null,
+    "slug": "course-completion-certificate-issuer",
     "subCategory": "Compliance",
     "status": "planned"
    },
    {
     "order": 23,
     "component": "ForeignLicenceConversionDesk",
-    "slug": null,
+    "slug": "foreign-licence-conversion-desk",
     "subCategory": "Courses",
     "status": "planned"
    },
    {
     "order": 24,
     "component": "InstructorObservationQualityReview",
-    "slug": null,
+    "slug": "instructor-observation-quality-review",
     "subCategory": "Quality",
     "status": "planned"
    },

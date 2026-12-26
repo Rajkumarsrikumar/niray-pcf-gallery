@@ -5103,6 +5103,26 @@
    {
     "slug": "refresher-defensive-course-manager",
     "subCategory": "Courses"
+   },
+   {
+    "slug": "training-vehicle-incident-claim-log",
+    "subCategory": "Fleet"
+   },
+   {
+    "slug": "circuit-training-bay-scheduler",
+    "subCategory": "Facilities"
+   },
+   {
+    "slug": "course-completion-certificate-issuer",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "foreign-licence-conversion-desk",
+    "subCategory": "Courses"
+   },
+   {
+    "slug": "instructor-observation-quality-review",
+    "subCategory": "Quality"
    }
   ],
   "price": null
