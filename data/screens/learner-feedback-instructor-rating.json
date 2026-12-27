@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/learner-feedback-instructor-rating/01.webp",
+  "w": 1355,
+  "h": 820,
+  "caption": "Board view",
+  "mobile": false,
+  "v": "bf8b588e"
+ },
+ {
+  "src": "/screens/learner-feedback-instructor-rating/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Detail sheet",
+  "mobile": true,
+  "v": "0b5b9773"
+ },
+ {
+  "src": "/screens/learner-feedback-instructor-rating/03.webp",
+  "w": 1355,
+  "h": 820,
+  "caption": "Board flagged only",
+  "mobile": false,
+  "v": "b8d8c278"
+ },
+ {
+  "src": "/screens/learner-feedback-instructor-rating/04.webp",
+  "w": 1355,
+  "h": 820,
+  "caption": "Instructor detail recognised",
+  "mobile": false,
+  "v": "144df1d3"
+ },
+ {
+  "src": "/screens/learner-feedback-instructor-rating/05.webp",
+  "w": 1355,
+  "h": 820,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "737cd174"
+ },
+ {
+  "src": "/screens/learner-feedback-instructor-rating/06.webp",
+  "w": 1355,
+  "h": 820,
+  "caption": "Create form filled",
+  "mobile": false,
+  "v": "f5669cb5"
+ }
+]

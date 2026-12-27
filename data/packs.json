@@ -5025,7 +5025,7 @@
   "slug": "driving-schools-pcf-pack",
   "name": "Niray Driving Schools PCF Pack",
   "industry": "Driving Schools",
-  "status": "in progress",
+  "status": "complete",
   "planned": 30,
   "components": [
    {
@@ -5143,6 +5143,32 @@
    {
     "slug": "lesson-pickup-zone-matcher",
     "subCategory": "Scheduling"
+   },
+   {
+    "slug": "learner-feedback-instructor-rating",
+    "subCategory": "Quality"
+   }
+  ],
+  "price": null
+ },
+ {
+  "slug": "pharmacy-retail-pcf-pack",
+  "name": "Niray Pharmacy Retail PCF Pack",
+  "industry": "Pharmacy Retail",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "prescription-workflow-queue-board",
+    "subCategory": "Dispensing workflow"
+   },
+   {
+    "slug": "dispensing-near-miss-incident-log",
+    "subCategory": "Patient safety"
+   },
+   {
+    "slug": "restricted-medicine-supply-register",
+    "subCategory": "Compliance registers"
    }
   ],
   "price": null
