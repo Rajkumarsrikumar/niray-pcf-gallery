@@ -5185,6 +5185,26 @@
    {
     "slug": "pharmacy-home-delivery-dispatch-board",
     "subCategory": "Fulfilment"
+   },
+   {
+    "slug": "supplier-reorder-purchase-desk",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "goods-receipt-invoice-matcher",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "product-shortage-alternatives-desk",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "pharmacy-services-booking-desk",
+    "subCategory": "Clinical services"
+   },
+   {
+    "slug": "vaccination-clinic-session-manager",
+    "subCategory": "Clinical services"
    }
   ],
   "price": null
