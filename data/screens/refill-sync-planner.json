@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/refill-sync-planner/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Sync plans",
+  "mobile": false,
+  "v": "0980de9b"
+ },
+ {
+  "src": "/screens/refill-sync-planner/02.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Bulk hold reason",
+  "mobile": false,
+  "v": "8b161fe5"
+ },
+ {
+  "src": "/screens/refill-sync-planner/03.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Bulk hold applied",
+  "mobile": false,
+  "v": "da29637e"
+ },
+ {
+  "src": "/screens/refill-sync-planner/04.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Portal sync plans",
+  "mobile": false,
+  "v": "c9518b89"
+ }
+]
