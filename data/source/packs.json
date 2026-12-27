@@ -8845,7 +8845,7 @@
   "industry": "Pharmacy Retail",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 7,
+  "componentsBuilt": 12,
   "price": null,
   "components": [
    {
@@ -8900,35 +8900,35 @@
    {
     "order": 8,
     "component": "SupplierReorderPurchaseDesk",
-    "slug": null,
+    "slug": "supplier-reorder-purchase-desk",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "GoodsReceiptInvoiceMatcher",
-    "slug": null,
+    "slug": "goods-receipt-invoice-matcher",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 10,
     "component": "ProductShortageAlternativesDesk",
-    "slug": null,
+    "slug": "product-shortage-alternatives-desk",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 11,
     "component": "PharmacyServicesBookingDesk",
-    "slug": null,
+    "slug": "pharmacy-services-booking-desk",
     "subCategory": "Clinical services",
     "status": "planned"
    },
    {
     "order": 12,
     "component": "VaccinationClinicSessionManager",
-    "slug": null,
+    "slug": "vaccination-clinic-session-manager",
     "subCategory": "Clinical services",
     "status": "planned"
    },
