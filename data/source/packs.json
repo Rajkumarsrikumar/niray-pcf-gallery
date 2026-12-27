@@ -8845,7 +8845,7 @@
   "industry": "Pharmacy Retail",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 12,
+  "componentsBuilt": 17,
   "price": null,
   "components": [
    {
@@ -8935,35 +8935,35 @@
    {
     "order": 13,
     "component": "MedicationReviewServiceTracker",
-    "slug": null,
+    "slug": "medication-review-service-tracker",
     "subCategory": "Clinical services",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "RefillSyncPlanner",
-    "slug": null,
+    "slug": "refill-sync-planner",
     "subCategory": "Dispensing workflow",
     "status": "planned"
    },
    {
     "order": 15,
     "component": "MultiDosePackPrepScheduler",
-    "slug": null,
+    "slug": "multi-dose-pack-prep-scheduler",
     "subCategory": "Dispensing workflow",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "PharmacistInChargeCoverageTracker",
-    "slug": null,
+    "slug": "pharmacist-in-charge-coverage-tracker",
     "subCategory": "Workforce & licensing",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "PharmacyInspectionReadinessConsole",
-    "slug": null,
+    "slug": "pharmacy-inspection-readiness-console",
     "subCategory": "Workforce & licensing",
     "status": "planned"
    },

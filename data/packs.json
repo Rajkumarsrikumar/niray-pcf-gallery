@@ -5205,6 +5205,26 @@
    {
     "slug": "vaccination-clinic-session-manager",
     "subCategory": "Clinical services"
+   },
+   {
+    "slug": "medication-review-service-tracker",
+    "subCategory": "Clinical services"
+   },
+   {
+    "slug": "refill-sync-planner",
+    "subCategory": "Dispensing workflow"
+   },
+   {
+    "slug": "multi-dose-pack-prep-scheduler",
+    "subCategory": "Dispensing workflow"
+   },
+   {
+    "slug": "pharmacist-in-charge-coverage-tracker",
+    "subCategory": "Workforce & licensing"
+   },
+   {
+    "slug": "pharmacy-inspection-readiness-console",
+    "subCategory": "Workforce & licensing"
    }
   ],
   "price": null
