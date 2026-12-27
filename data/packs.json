@@ -5123,6 +5123,26 @@
    {
     "slug": "instructor-observation-quality-review",
     "subCategory": "Quality"
+   },
+   {
+    "slug": "trainee-instructor-supervision-record",
+    "subCategory": "Instructors"
+   },
+   {
+    "slug": "learner-progress-share-room",
+    "subCategory": "Parent engagement"
+   },
+   {
+    "slug": "driving-school-capacity-revenue-console",
+    "subCategory": "Management"
+   },
+   {
+    "slug": "driver-improvement-course-tracker",
+    "subCategory": "Courses"
+   },
+   {
+    "slug": "lesson-pickup-zone-matcher",
+    "subCategory": "Scheduling"
    }
   ],
   "price": null

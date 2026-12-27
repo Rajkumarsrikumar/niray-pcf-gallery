@@ -8624,7 +8624,7 @@
   "industry": "Driving Schools",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 24,
+  "componentsBuilt": 29,
   "price": null,
   "components": [
    {
@@ -8798,35 +8798,35 @@
    {
     "order": 25,
     "component": "TraineeInstructorSupervisionRecord",
-    "slug": null,
+    "slug": "trainee-instructor-supervision-record",
     "subCategory": "Instructors",
     "status": "planned"
    },
    {
     "order": 26,
     "component": "LearnerProgressShareRoom",
-    "slug": null,
+    "slug": "learner-progress-share-room",
     "subCategory": "Parent engagement",
     "status": "planned"
    },
    {
     "order": 27,
     "component": "DrivingSchoolCapacityRevenueConsole",
-    "slug": null,
+    "slug": "driving-school-capacity-revenue-console",
     "subCategory": "Management",
     "status": "planned"
    },
    {
     "order": 28,
     "component": "DriverImprovementCourseTracker",
-    "slug": null,
+    "slug": "driver-improvement-course-tracker",
     "subCategory": "Courses",
     "status": "planned"
    },
    {
     "order": 29,
     "component": "LessonPickupZoneMatcher",
-    "slug": null,
+    "slug": "lesson-pickup-zone-matcher",
     "subCategory": "Scheduling",
     "status": "planned"
    },
