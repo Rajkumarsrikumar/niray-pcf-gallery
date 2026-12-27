@@ -5169,6 +5169,22 @@
    {
     "slug": "restricted-medicine-supply-register",
     "subCategory": "Compliance registers"
+   },
+   {
+    "slug": "pharmacy-controlled-drug-register",
+    "subCategory": "Compliance registers"
+   },
+   {
+    "slug": "batch-expiry-fefo-manager",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "owings-partial-supply-tracker",
+    "subCategory": "Dispensing workflow"
+   },
+   {
+    "slug": "pharmacy-home-delivery-dispatch-board",
+    "subCategory": "Fulfilment"
    }
   ],
   "price": null

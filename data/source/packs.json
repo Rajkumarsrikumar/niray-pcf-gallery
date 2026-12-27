@@ -8845,7 +8845,7 @@
   "industry": "Pharmacy Retail",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 3,
+  "componentsBuilt": 7,
   "price": null,
   "components": [
    {
@@ -8872,28 +8872,28 @@
    {
     "order": 4,
     "component": "PharmacyControlledDrugRegister",
-    "slug": null,
+    "slug": "pharmacy-controlled-drug-register",
     "subCategory": "Compliance registers",
     "status": "reserved"
    },
    {
     "order": 5,
     "component": "BatchExpiryFefoManager",
-    "slug": null,
+    "slug": "batch-expiry-fefo-manager",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 6,
     "component": "OwingsPartialSupplyTracker",
-    "slug": null,
+    "slug": "owings-partial-supply-tracker",
     "subCategory": "Dispensing workflow",
     "status": "planned"
    },
    {
     "order": 7,
     "component": "PharmacyHomeDeliveryDispatchBoard",
-    "slug": null,
+    "slug": "pharmacy-home-delivery-dispatch-board",
     "subCategory": "Fulfilment",
     "status": "planned"
    },
