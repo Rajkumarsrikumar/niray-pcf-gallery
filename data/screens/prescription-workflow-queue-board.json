@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/prescription-workflow-queue-board/01.webp",
+  "w": 958,
+  "h": 656,
+  "caption": "Queue late grouped",
+  "mobile": false,
+  "v": "639350ea"
+ },
+ {
+  "src": "/screens/prescription-workflow-queue-board/02.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "c0e26e82"
+ },
+ {
+  "src": "/screens/prescription-workflow-queue-board/03.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Detail sheet",
+  "mobile": true,
+  "v": "f32190c2"
+ },
+ {
+  "src": "/screens/prescription-workflow-queue-board/04.webp",
+  "w": 373,
+  "h": 780,
+  "caption": "Board",
+  "mobile": true,
+  "v": "aa7ccb85"
+ },
+ {
+  "src": "/screens/prescription-workflow-queue-board/05.webp",
+  "w": 958,
+  "h": 420,
+  "caption": "Detail final check fridge",
+  "mobile": false,
+  "v": "39c008e5"
+ },
+ {
+  "src": "/screens/prescription-workflow-queue-board/06.webp",
+  "w": 958,
+  "h": 420,
+  "caption": "Ready fridge bin blocked",
+  "mobile": false,
+  "v": "9534ea10"
+ }
+]

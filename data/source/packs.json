@@ -8622,9 +8622,9 @@
   "packName": "Niray Driving Schools PCF Pack",
   "slug": "driving-schools-pcf-pack",
   "industry": "Driving Schools",
-  "status": "in progress",
+  "status": "complete",
   "componentsPlanned": 30,
-  "componentsBuilt": 29,
+  "componentsBuilt": 30,
   "price": null,
   "components": [
    {
@@ -8833,8 +8833,229 @@
    {
     "order": 30,
     "component": "LearnerFeedbackInstructorRating",
-    "slug": null,
+    "slug": "learner-feedback-instructor-rating",
     "subCategory": "Quality",
+    "status": "planned"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Pharmacy Retail PCF Pack",
+  "slug": "pharmacy-retail-pcf-pack",
+  "industry": "Pharmacy Retail",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 3,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "PrescriptionWorkflowQueueBoard",
+    "slug": "prescription-workflow-queue-board",
+    "subCategory": "Dispensing workflow",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "DispensingNearMissIncidentLog",
+    "slug": "dispensing-near-miss-incident-log",
+    "subCategory": "Patient safety",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "RestrictedMedicineSupplyRegister",
+    "slug": "restricted-medicine-supply-register",
+    "subCategory": "Compliance registers",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "PharmacyControlledDrugRegister",
+    "slug": null,
+    "subCategory": "Compliance registers",
+    "status": "reserved"
+   },
+   {
+    "order": 5,
+    "component": "BatchExpiryFefoManager",
+    "slug": null,
+    "subCategory": "Inventory",
+    "status": "planned"
+   },
+   {
+    "order": 6,
+    "component": "OwingsPartialSupplyTracker",
+    "slug": null,
+    "subCategory": "Dispensing workflow",
+    "status": "planned"
+   },
+   {
+    "order": 7,
+    "component": "PharmacyHomeDeliveryDispatchBoard",
+    "slug": null,
+    "subCategory": "Fulfilment",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "SupplierReorderPurchaseDesk",
+    "slug": null,
+    "subCategory": "Inventory",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "GoodsReceiptInvoiceMatcher",
+    "slug": null,
+    "subCategory": "Inventory",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "ProductShortageAlternativesDesk",
+    "slug": null,
+    "subCategory": "Inventory",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "PharmacyServicesBookingDesk",
+    "slug": null,
+    "subCategory": "Clinical services",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "VaccinationClinicSessionManager",
+    "slug": null,
+    "subCategory": "Clinical services",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "MedicationReviewServiceTracker",
+    "slug": null,
+    "subCategory": "Clinical services",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "RefillSyncPlanner",
+    "slug": null,
+    "subCategory": "Dispensing workflow",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "MultiDosePackPrepScheduler",
+    "slug": null,
+    "subCategory": "Dispensing workflow",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "PharmacistInChargeCoverageTracker",
+    "slug": null,
+    "subCategory": "Workforce & licensing",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "PharmacyInspectionReadinessConsole",
+    "slug": null,
+    "subCategory": "Workforce & licensing",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "PharmacistConsultationRecord",
+    "slug": null,
+    "subCategory": "Compliance registers",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "EPharmacyOrderFulfilmentConsole",
+    "slug": null,
+    "subCategory": "Fulfilment",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "TelepharmacySessionLog",
+    "slug": null,
+    "subCategory": "Clinical services",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "InterStoreStockTransferBalancer",
+    "slug": null,
+    "subCategory": "Inventory",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "ReturnsCreditNoteTracker",
+    "slug": null,
+    "subCategory": "Inventory",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "CycleCountStockAuditConsole",
+    "slug": null,
+    "subCategory": "Inventory",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "CorporatePanelClaimReconciler",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "SpecialOrderRequestTracker",
+    "slug": null,
+    "subCategory": "Front shop",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "FrontShopPlanogramAuditor",
+    "slug": null,
+    "subCategory": "Front shop",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "SchemeMarginAnalyser",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "PrescriptionDocumentVerificationDesk",
+    "slug": null,
+    "subCategory": "Dispensing workflow",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "PharmacyLoyaltyHealthProgramDesk",
+    "slug": null,
+    "subCategory": "Front shop",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "PharmacyChainPerformanceConsole",
+    "slug": null,
+    "subCategory": "Analytics",
     "status": "planned"
    }
   ]
