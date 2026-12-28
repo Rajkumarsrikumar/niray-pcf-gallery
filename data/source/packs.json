@@ -9066,7 +9066,7 @@
   "industry": "Physiotherapy & Rehab Clinics",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 6,
+  "componentsBuilt": 11,
   "price": null,
   "components": [
    {
@@ -9114,35 +9114,35 @@
    {
     "order": 7,
     "component": "PhysioReferralWaitlistTriageBoard",
-    "slug": null,
+    "slug": "physio-referral-waitlist-triage-board",
     "subCategory": "Intake",
     "status": "planned"
    },
    {
     "order": 8,
     "component": "PhysioSoapNoteComposer",
-    "slug": null,
+    "slug": "physio-soap-note-composer",
     "subCategory": "Documentation",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "PostOpRehabProtocolTracker",
-    "slug": null,
+    "slug": "post-op-rehab-protocol-tracker",
     "subCategory": "Clinical pathway",
     "status": "planned"
    },
    {
     "order": 10,
     "component": "RehabClassProgrammeManager",
-    "slug": null,
+    "slug": "rehab-class-programme-manager",
     "subCategory": "Classes",
     "status": "planned"
    },
    {
     "order": 11,
     "component": "CancellationNoShowRecoveryDesk",
-    "slug": null,
+    "slug": "cancellation-no-show-recovery-desk",
     "subCategory": "Operations",
     "status": "planned"
    },
