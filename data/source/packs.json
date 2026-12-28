@@ -8845,7 +8845,7 @@
   "industry": "Pharmacy Retail",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 17,
+  "componentsBuilt": 22,
   "price": null,
   "components": [
    {
@@ -8970,35 +8970,35 @@
    {
     "order": 18,
     "component": "PharmacistConsultationRecord",
-    "slug": null,
+    "slug": "pharmacist-consultation-record",
     "subCategory": "Compliance registers",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "EPharmacyOrderFulfilmentConsole",
-    "slug": null,
+    "slug": "epharmacy-order-fulfilment-console",
     "subCategory": "Fulfilment",
     "status": "planned"
    },
    {
     "order": 20,
     "component": "TelepharmacySessionLog",
-    "slug": null,
+    "slug": "telepharmacy-session-log",
     "subCategory": "Clinical services",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "InterStoreStockTransferBalancer",
-    "slug": null,
+    "slug": "inter-store-stock-transfer-balancer",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 22,
     "component": "ReturnsCreditNoteTracker",
-    "slug": null,
+    "slug": "returns-credit-note-tracker",
     "subCategory": "Inventory",
     "status": "planned"
    },

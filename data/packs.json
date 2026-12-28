@@ -5225,6 +5225,26 @@
    {
     "slug": "pharmacy-inspection-readiness-console",
     "subCategory": "Workforce & licensing"
+   },
+   {
+    "slug": "pharmacist-consultation-record",
+    "subCategory": "Compliance registers"
+   },
+   {
+    "slug": "epharmacy-order-fulfilment-console",
+    "subCategory": "Fulfilment"
+   },
+   {
+    "slug": "telepharmacy-session-log",
+    "subCategory": "Clinical services"
+   },
+   {
+    "slug": "inter-store-stock-transfer-balancer",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "returns-credit-note-tracker",
+    "subCategory": "Inventory"
    }
   ],
   "price": null
