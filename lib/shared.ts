@@ -52,6 +52,7 @@ export const theme: Record<string, Theme> = {
   "Optometry & Eye Care": { color: "#2A7F9E", on: "#FFFFFF", soft: "#E8F3F7", icon: "search", blurb: "Eye exams, recalls, spectacle and contact lens orders, and optical store operations." },
   "Driving Schools": { color: "#C46A1E", on: "#FFFFFF", soft: "#FAEEE3", icon: "cap", blurb: "Learner bookings, instructor diaries, lesson packages, test readiness and training vehicles." },
   "Pharmacy Retail": { color: "#1F8A70", on: "#FFFFFF", soft: "#E6F4EF", icon: "heart", blurb: "Prescription queues, dispensing safety, controlled medicine registers and pharmacy store operations." },
+  "Physiotherapy & Rehab Clinics": { color: "#4F5BB8", on: "#FFFFFF", soft: "#ECEEF8", icon: "check", blurb: "Treatment plans, therapy sessions, exercise programmes, outcome tracking and rehab clinic operations." },
 };
 export const themeFor = (industry: string) => theme[industry] ?? theme["Cross-industry"];
 
