@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/physio-referral-waitlist-triage-board/01.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "List grouped bulk",
+  "mobile": false,
+  "v": "0f7a684d"
+ },
+ {
+  "src": "/screens/physio-referral-waitlist-triage-board/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "d8c9fa0f"
+ },
+ {
+  "src": "/screens/physio-referral-waitlist-triage-board/03.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Waitlist priority",
+  "mobile": false,
+  "v": "2612c11a"
+ },
+ {
+  "src": "/screens/physio-referral-waitlist-triage-board/04.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "c1bcc358"
+ },
+ {
+  "src": "/screens/physio-referral-waitlist-triage-board/05.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Data connected list",
+  "mobile": false,
+  "v": "1579230c"
+ },
+ {
+  "src": "/screens/physio-referral-waitlist-triage-board/06.webp",
+  "w": 1200,
+  "h": 760,
+  "caption": "Power pages webapi triage",
+  "mobile": false,
+  "v": "ef0459bf"
+ }
+]

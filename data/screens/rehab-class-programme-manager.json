@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/rehab-class-programme-manager/01.webp",
+  "w": 975,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "195f5115"
+ },
+ {
+  "src": "/screens/rehab-class-programme-manager/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "74a2797a"
+ },
+ {
+  "src": "/screens/rehab-class-programme-manager/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Register",
+  "mobile": true,
+  "v": "580f5066"
+ },
+ {
+  "src": "/screens/rehab-class-programme-manager/04.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Detail",
+  "mobile": true,
+  "v": "8c366cb6"
+ },
+ {
+  "src": "/screens/rehab-class-programme-manager/05.webp",
+  "w": 975,
+  "h": 900,
+  "caption": "Class roster waitlist",
+  "mobile": false,
+  "v": "520c8a47"
+ },
+ {
+  "src": "/screens/rehab-class-programme-manager/06.webp",
+  "w": 975,
+  "h": 900,
+  "caption": "Session register",
+  "mobile": false,
+  "v": "ba25a744"
+ }
+]

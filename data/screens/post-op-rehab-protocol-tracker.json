@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/post-op-rehab-protocol-tracker/01.webp",
+  "w": 1002,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "68e600f7"
+ },
+ {
+  "src": "/screens/post-op-rehab-protocol-tracker/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "e7b7ef41"
+ },
+ {
+  "src": "/screens/post-op-rehab-protocol-tracker/03.webp",
+  "w": 1002,
+  "h": 900,
+  "caption": "Cases list",
+  "mobile": false,
+  "v": "feead663"
+ },
+ {
+  "src": "/screens/post-op-rehab-protocol-tracker/04.webp",
+  "w": 1002,
+  "h": 900,
+  "caption": "List grouped bulk",
+  "mobile": false,
+  "v": "b5b339f7"
+ },
+ {
+  "src": "/screens/post-op-rehab-protocol-tracker/05.webp",
+  "w": 1002,
+  "h": 900,
+  "caption": "Case detail criteria",
+  "mobile": false,
+  "v": "e722f0d9"
+ },
+ {
+  "src": "/screens/post-op-rehab-protocol-tracker/06.webp",
+  "w": 1002,
+  "h": 900,
+  "caption": "Status change validation",
+  "mobile": false,
+  "v": "7951c4bc"
+ }
+]
