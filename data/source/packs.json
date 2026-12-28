@@ -8845,7 +8845,7 @@
   "industry": "Pharmacy Retail",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 22,
+  "componentsBuilt": 27,
   "price": null,
   "components": [
    {
@@ -9005,21 +9005,21 @@
    {
     "order": 23,
     "component": "CycleCountStockAuditConsole",
-    "slug": null,
+    "slug": "cycle-count-stock-audit-console",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 24,
     "component": "CorporatePanelClaimReconciler",
-    "slug": null,
+    "slug": "corporate-panel-claim-reconciler",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 25,
     "component": "SpecialOrderRequestTracker",
-    "slug": null,
+    "slug": "special-order-request-tracker",
     "subCategory": "Front shop",
     "status": "planned"
    },
@@ -9033,14 +9033,14 @@
    {
     "order": 27,
     "component": "SchemeMarginAnalyser",
-    "slug": null,
+    "slug": "scheme-margin-analyser",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 28,
     "component": "PrescriptionDocumentVerificationDesk",
-    "slug": null,
+    "slug": "prescription-document-verification-desk",
     "subCategory": "Dispensing workflow",
     "status": "planned"
    },
