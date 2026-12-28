@@ -9066,7 +9066,7 @@
   "industry": "Physiotherapy & Rehab Clinics",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 1,
+  "componentsBuilt": 6,
   "price": null,
   "components": [
    {
@@ -9079,35 +9079,35 @@
    {
     "order": 2,
     "component": "TreatmentEpisodeRebookingConsole",
-    "slug": null,
+    "slug": "treatment-episode-rebooking-console",
     "subCategory": "Retention",
     "status": "reserved"
    },
    {
     "order": 3,
     "component": "VisitAuthorizationUnitsTracker",
-    "slug": null,
+    "slug": "visit-authorization-units-tracker",
     "subCategory": "Payer",
     "status": "planned"
    },
    {
     "order": 4,
     "component": "OutcomeMeasureProgressTracker",
-    "slug": null,
+    "slug": "outcome-measure-progress-tracker",
     "subCategory": "Clinical quality",
     "status": "planned"
    },
    {
     "order": 5,
     "component": "HomeExerciseProgrammeBuilder",
-    "slug": null,
+    "slug": "home-exercise-programme-builder",
     "subCategory": "Patient engagement",
     "status": "planned"
    },
    {
     "order": 6,
     "component": "TimedCodeChargeCaptureSheet",
-    "slug": null,
+    "slug": "timed-code-charge-capture-sheet",
     "subCategory": "Billing",
     "status": "planned"
    },

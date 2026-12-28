@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/treatment-episode-rebooking-console/01.webp",
+  "w": 1200,
+  "h": 700,
+  "caption": "Map your columns",
+  "mobile": false,
+  "v": "ffa94058"
+ },
+ {
+  "src": "/screens/treatment-episode-rebooking-console/02.webp",
+  "w": 900,
+  "h": 500,
+  "caption": "Power pages webapi",
+  "mobile": false,
+  "v": "72796fe2"
+ }
+]
