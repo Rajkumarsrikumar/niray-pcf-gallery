@@ -5245,6 +5245,26 @@
    {
     "slug": "returns-credit-note-tracker",
     "subCategory": "Inventory"
+   },
+   {
+    "slug": "cycle-count-stock-audit-console",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "corporate-panel-claim-reconciler",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "special-order-request-tracker",
+    "subCategory": "Front shop"
+   },
+   {
+    "slug": "scheme-margin-analyser",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "prescription-document-verification-desk",
+    "subCategory": "Dispensing workflow"
    }
   ],
   "price": null
