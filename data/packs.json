@@ -5287,6 +5287,26 @@
    {
     "slug": "plan-of-care-certification-tracker",
     "subCategory": "Compliance & billing"
+   },
+   {
+    "slug": "treatment-episode-rebooking-console",
+    "subCategory": "Retention"
+   },
+   {
+    "slug": "visit-authorization-units-tracker",
+    "subCategory": "Payer"
+   },
+   {
+    "slug": "outcome-measure-progress-tracker",
+    "subCategory": "Clinical quality"
+   },
+   {
+    "slug": "home-exercise-programme-builder",
+    "subCategory": "Patient engagement"
+   },
+   {
+    "slug": "timed-code-charge-capture-sheet",
+    "subCategory": "Billing"
    }
   ],
   "price": null

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/visit-authorization-units-tracker/01.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "41b71016"
+ },
+ {
+  "src": "/screens/visit-authorization-units-tracker/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Desk",
+  "mobile": true,
+  "v": "da9aec85"
+ },
+ {
+  "src": "/screens/visit-authorization-units-tracker/03.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Status board",
+  "mobile": false,
+  "v": "d883882d"
+ },
+ {
+  "src": "/screens/visit-authorization-units-tracker/04.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Detail burn down",
+  "mobile": false,
+  "v": "8c84c0f4"
+ },
+ {
+  "src": "/screens/visit-authorization-units-tracker/05.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "1cad5b43"
+ },
+ {
+  "src": "/screens/visit-authorization-units-tracker/06.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Filters drawer",
+  "mobile": false,
+  "v": "339b519a"
+ }
+]

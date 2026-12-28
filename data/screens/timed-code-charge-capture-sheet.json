@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/timed-code-charge-capture-sheet/01.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Status board",
+  "mobile": false,
+  "v": "4c82d7f7"
+ },
+ {
+  "src": "/screens/timed-code-charge-capture-sheet/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "6f47641b"
+ },
+ {
+  "src": "/screens/timed-code-charge-capture-sheet/03.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Review approval blocked",
+  "mobile": false,
+  "v": "4d443d04"
+ },
+ {
+  "src": "/screens/timed-code-charge-capture-sheet/04.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Data connected list",
+  "mobile": false,
+  "v": "b3e627b2"
+ }
+]

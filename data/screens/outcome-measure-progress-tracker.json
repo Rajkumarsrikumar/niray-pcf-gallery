@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/outcome-measure-progress-tracker/01.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "fee209d9"
+ },
+ {
+  "src": "/screens/outcome-measure-progress-tracker/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Queue",
+  "mobile": true,
+  "v": "8f344d77"
+ },
+ {
+  "src": "/screens/outcome-measure-progress-tracker/03.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Score validation",
+  "mobile": true,
+  "v": "ff9c9431"
+ },
+ {
+  "src": "/screens/outcome-measure-progress-tracker/04.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Collection queue",
+  "mobile": false,
+  "v": "672523b1"
+ },
+ {
+  "src": "/screens/outcome-measure-progress-tracker/05.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Detail trajectory",
+  "mobile": false,
+  "v": "5150a443"
+ },
+ {
+  "src": "/screens/outcome-measure-progress-tracker/06.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Status change rule",
+  "mobile": false,
+  "v": "99d75c1e"
+ }
+]
