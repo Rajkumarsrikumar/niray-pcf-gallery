@@ -5265,6 +5265,28 @@
    {
     "slug": "prescription-document-verification-desk",
     "subCategory": "Dispensing workflow"
+   },
+   {
+    "slug": "pharmacy-loyalty-health-programme-desk",
+    "subCategory": "Front shop"
+   },
+   {
+    "slug": "pharmacy-chain-performance-console",
+    "subCategory": "Analytics"
+   }
+  ],
+  "price": null
+ },
+ {
+  "slug": "physiotherapy-and-rehab-pcf-pack",
+  "name": "Niray Physiotherapy & Rehab PCF Pack",
+  "industry": "Physiotherapy & Rehab Clinics",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "plan-of-care-certification-tracker",
+    "subCategory": "Compliance & billing"
    }
   ],
   "price": null

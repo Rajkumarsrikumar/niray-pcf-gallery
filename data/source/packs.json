@@ -8845,7 +8845,7 @@
   "industry": "Pharmacy Retail",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 27,
+  "componentsBuilt": 29,
   "price": null,
   "components": [
    {
@@ -9047,13 +9047,234 @@
    {
     "order": 29,
     "component": "PharmacyLoyaltyHealthProgramDesk",
-    "slug": null,
+    "slug": "pharmacy-loyalty-health-programme-desk",
     "subCategory": "Front shop",
     "status": "planned"
    },
    {
     "order": 30,
     "component": "PharmacyChainPerformanceConsole",
+    "slug": "pharmacy-chain-performance-console",
+    "subCategory": "Analytics",
+    "status": "planned"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Physiotherapy & Rehab PCF Pack",
+  "slug": "physiotherapy-and-rehab-pcf-pack",
+  "industry": "Physiotherapy & Rehab Clinics",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 1,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "PlanOfCareCertificationTracker",
+    "slug": "plan-of-care-certification-tracker",
+    "subCategory": "Compliance & billing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "TreatmentEpisodeRebookingConsole",
+    "slug": null,
+    "subCategory": "Retention",
+    "status": "reserved"
+   },
+   {
+    "order": 3,
+    "component": "VisitAuthorizationUnitsTracker",
+    "slug": null,
+    "subCategory": "Payer",
+    "status": "planned"
+   },
+   {
+    "order": 4,
+    "component": "OutcomeMeasureProgressTracker",
+    "slug": null,
+    "subCategory": "Clinical quality",
+    "status": "planned"
+   },
+   {
+    "order": 5,
+    "component": "HomeExerciseProgrammeBuilder",
+    "slug": null,
+    "subCategory": "Patient engagement",
+    "status": "planned"
+   },
+   {
+    "order": 6,
+    "component": "TimedCodeChargeCaptureSheet",
+    "slug": null,
+    "subCategory": "Billing",
+    "status": "planned"
+   },
+   {
+    "order": 7,
+    "component": "PhysioReferralWaitlistTriageBoard",
+    "slug": null,
+    "subCategory": "Intake",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "PhysioSoapNoteComposer",
+    "slug": null,
+    "subCategory": "Documentation",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "PostOpRehabProtocolTracker",
+    "slug": null,
+    "subCategory": "Clinical pathway",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "RehabClassProgrammeManager",
+    "slug": null,
+    "subCategory": "Classes",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "CancellationNoShowRecoveryDesk",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "TherapistCaseloadCapacityPlanner",
+    "slug": null,
+    "subCategory": "Workforce",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "ClinicianProductivityConsole",
+    "slug": null,
+    "subCategory": "Analytics",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "RehabGymFloorScheduler",
+    "slug": null,
+    "subCategory": "Scheduling",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "WorkInjuryRehabCaseManager",
+    "slug": null,
+    "subCategory": "Work injury",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "FunctionalCapacityEvaluationRecorder",
+    "slug": null,
+    "subCategory": "Work injury",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "DomiciliaryRehabVisitPlanner",
+    "slug": null,
+    "subCategory": "Community",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "RehabEquipmentLoanRegister",
+    "slug": null,
+    "subCategory": "Equipment",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "ModalityEquipmentSafetyLog",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "HydrotherapyPoolOperationsLog",
+    "slug": null,
+    "subCategory": "Facilities",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "FallsPreventionScreeningPlanner",
+    "slug": null,
+    "subCategory": "Community",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "BetweenVisitSymptomCheckInBoard",
+    "slug": null,
+    "subCategory": "Engagement",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "DischargeSummaryReferrerReport",
+    "slug": null,
+    "subCategory": "Documentation",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "OrthoticsSplintFabricationTracker",
+    "slug": null,
+    "subCategory": "Hand therapy",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "ErgonomicWorkstationAssessmentDesk",
+    "slug": null,
+    "subCategory": "Corporate",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "ClinicalPlacementSupervisionLog",
+    "slug": null,
+    "subCategory": "Education",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "PhysioPractisingCertCpdTracker",
+    "slug": null,
+    "subCategory": "Workforce compliance",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "TreatmentPlanEstimateConsentDesk",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "TelerehabSessionConsole",
+    "slug": null,
+    "subCategory": "Virtual care",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "PhysioClinicNetworkPerformanceConsole",
     "slug": null,
     "subCategory": "Analytics",
     "status": "planned"
