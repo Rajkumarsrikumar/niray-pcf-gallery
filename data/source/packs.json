@@ -9066,7 +9066,7 @@
   "industry": "Physiotherapy & Rehab Clinics",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 25,
+  "componentsBuilt": 29,
   "price": null,
   "components": [
    {
@@ -9247,7 +9247,7 @@
    {
     "order": 26,
     "component": "ClinicalPlacementSupervisionLog",
-    "slug": null,
+    "slug": "clinical-placement-supervision-log",
     "subCategory": "Education",
     "status": "planned"
    },
@@ -9261,21 +9261,21 @@
    {
     "order": 28,
     "component": "TreatmentPlanEstimateConsentDesk",
-    "slug": null,
+    "slug": "treatment-plan-estimate-consent-desk",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 29,
     "component": "TelerehabSessionConsole",
-    "slug": null,
+    "slug": "telerehab-session-console",
     "subCategory": "Virtual care",
     "status": "planned"
    },
    {
     "order": 30,
     "component": "PhysioClinicNetworkPerformanceConsole",
-    "slug": null,
+    "slug": "physio-clinic-network-performance-console",
     "subCategory": "Analytics",
     "status": "planned"
    }
