@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/discharge-summary-referrer-report/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "4311cb9b"
+ },
+ {
+  "src": "/screens/discharge-summary-referrer-report/02.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Letter detail",
+  "mobile": false,
+  "v": "3477628f"
+ },
+ {
+  "src": "/screens/discharge-summary-referrer-report/03.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Letter",
+  "mobile": true,
+  "v": "ee764e45"
+ },
+ {
+  "src": "/screens/discharge-summary-referrer-report/04.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Board after drag",
+  "mobile": false,
+  "v": "ef6ea890"
+ },
+ {
+  "src": "/screens/discharge-summary-referrer-report/05.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Edit form validation",
+  "mobile": false,
+  "v": "fd556ebb"
+ },
+ {
+  "src": "/screens/discharge-summary-referrer-report/06.webp",
+  "w": 900,
+  "h": 760,
+  "caption": "Worklist",
+  "mobile": false,
+  "v": "34d28a07"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "src": "/screens/between-visit-symptom-check-in-board/01.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Queue grouped by reviewer",
+  "mobile": false,
+  "v": "bfaa1d74"
+ },
+ {
+  "src": "/screens/between-visit-symptom-check-in-board/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Queue cards",
+  "mobile": true,
+  "v": "368ac9bc"
+ },
+ {
+  "src": "/screens/between-visit-symptom-check-in-board/03.webp",
+  "w": 1366,
+  "h": 820,
+  "caption": "Reopen reason validation",
+  "mobile": false,
+  "v": "ac3a582e"
+ }
+]
