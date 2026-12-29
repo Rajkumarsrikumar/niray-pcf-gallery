@@ -9066,7 +9066,7 @@
   "industry": "Physiotherapy & Rehab Clinics",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 16,
+  "componentsBuilt": 21,
   "price": null,
   "components": [
    {
@@ -9184,35 +9184,35 @@
    {
     "order": 17,
     "component": "DomiciliaryRehabVisitPlanner",
-    "slug": null,
+    "slug": "domiciliary-rehab-visit-planner",
     "subCategory": "Community",
     "status": "planned"
    },
    {
     "order": 18,
     "component": "RehabEquipmentLoanRegister",
-    "slug": null,
+    "slug": "rehab-equipment-loan-register",
     "subCategory": "Equipment",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "ModalityEquipmentSafetyLog",
-    "slug": null,
+    "slug": "modality-equipment-safety-log",
     "subCategory": "Compliance",
     "status": "planned"
    },
    {
     "order": 20,
     "component": "HydrotherapyPoolOperationsLog",
-    "slug": null,
+    "slug": "hydrotherapy-pool-operations-log",
     "subCategory": "Facilities",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "FallsPreventionScreeningPlanner",
-    "slug": null,
+    "slug": "falls-prevention-screening-planner",
     "subCategory": "Community",
     "status": "planned"
    },

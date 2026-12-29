@@ -1,0 +1,42 @@
+[
+ {
+  "src": "/screens/rehab-equipment-loan-register/01.webp",
+  "w": 998,
+  "h": 800,
+  "caption": "Loans grouped by category",
+  "mobile": false,
+  "v": "5460dea8"
+ },
+ {
+  "src": "/screens/rehab-equipment-loan-register/02.webp",
+  "w": 998,
+  "h": 800,
+  "caption": "Bulk actions bar",
+  "mobile": false,
+  "v": "38dc73f8"
+ },
+ {
+  "src": "/screens/rehab-equipment-loan-register/03.webp",
+  "w": 998,
+  "h": 800,
+  "caption": "Board view",
+  "mobile": false,
+  "v": "0d183e41"
+ },
+ {
+  "src": "/screens/rehab-equipment-loan-register/04.webp",
+  "w": 998,
+  "h": 800,
+  "caption": "Due calendar",
+  "mobile": false,
+  "v": "6f0f4037"
+ },
+ {
+  "src": "/screens/rehab-equipment-loan-register/05.webp",
+  "w": 998,
+  "h": 800,
+  "caption": "Confirm mark lost reason",
+  "mobile": false,
+  "v": "9e08f0df"
+ }
+]

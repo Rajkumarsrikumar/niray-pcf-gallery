@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/modality-equipment-safety-log/01.webp",
+  "w": 1002,
+  "h": 840,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "f53c0b0a"
+ },
+ {
+  "src": "/screens/modality-equipment-safety-log/02.webp",
+  "w": 1002,
+  "h": 820,
+  "caption": "Dashboard sample csv",
+  "mobile": false,
+  "v": "793850b1"
+ },
+ {
+  "src": "/screens/modality-equipment-safety-log/03.webp",
+  "w": 1002,
+  "h": 820,
+  "caption": "Register list",
+  "mobile": false,
+  "v": "c22a9913"
+ },
+ {
+  "src": "/screens/modality-equipment-safety-log/04.webp",
+  "w": 1002,
+  "h": 820,
+  "caption": "Bulk actions bar",
+  "mobile": false,
+  "v": "4afb0d36"
+ },
+ {
+  "src": "/screens/modality-equipment-safety-log/05.webp",
+  "w": 1002,
+  "h": 820,
+  "caption": "Status change quarantined toast",
+  "mobile": false,
+  "v": "fef97b5f"
+ },
+ {
+  "src": "/screens/modality-equipment-safety-log/06.webp",
+  "w": 320,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "babfa80a"
+ }
+]

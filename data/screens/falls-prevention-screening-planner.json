@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/falls-prevention-screening-planner/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Events planner calendar",
+  "mobile": false,
+  "v": "faf1d254"
+ },
+ {
+  "src": "/screens/falls-prevention-screening-planner/02.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Recorder consent validation",
+  "mobile": false,
+  "v": "dc350caf"
+ },
+ {
+  "src": "/screens/falls-prevention-screening-planner/03.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Recorder walk in low risk",
+  "mobile": false,
+  "v": "cb16a80d"
+ },
+ {
+  "src": "/screens/falls-prevention-screening-planner/04.webp",
+  "w": 360,
+  "h": 760,
+  "caption": "Recorder",
+  "mobile": true,
+  "v": "7a3da391"
+ }
+]

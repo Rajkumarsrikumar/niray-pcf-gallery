@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/domiciliary-rehab-visit-planner/01.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Visits filtered checkout overdue",
+  "mobile": false,
+  "v": "db732bf4"
+ },
+ {
+  "src": "/screens/domiciliary-rehab-visit-planner/02.webp",
+  "w": 359,
+  "h": 722,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "acbc4d65"
+ },
+ {
+  "src": "/screens/domiciliary-rehab-visit-planner/03.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Visits list",
+  "mobile": false,
+  "v": "2d74bf8a"
+ },
+ {
+  "src": "/screens/domiciliary-rehab-visit-planner/04.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Visit board today",
+  "mobile": false,
+  "v": "d0d560c0"
+ },
+ {
+  "src": "/screens/domiciliary-rehab-visit-planner/05.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Equipment kit day",
+  "mobile": false,
+  "v": "f065f80f"
+ },
+ {
+  "src": "/screens/domiciliary-rehab-visit-planner/06.webp",
+  "w": 1340,
+  "h": 860,
+  "caption": "Equipment kit packed",
+  "mobile": false,
+  "v": "9765a342"
+ }
+]
