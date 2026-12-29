@@ -9280,5 +9280,226 @@
     "status": "planned"
    }
   ]
+ },
+ {
+  "packName": "Niray Hearing Care & Audiology PCF Pack",
+  "slug": "hearing-care-and-audiology-pcf-pack",
+  "industry": "Hearing Care & Audiology",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 5,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "HearingAidTrialToPurchaseTracker",
+    "slug": "hearing-aid-trial-to-purchase-tracker",
+    "subCategory": "Sales & aftercare",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "HearingDeviceWarrantyLdRegistry",
+    "slug": "hearing-device-warranty-ld-registry",
+    "subCategory": "Devices",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "HearingAidRepairLabTracker",
+    "slug": "hearing-aid-repair-lab-tracker",
+    "subCategory": "Devices",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "AudiogramResultsReviewConsole",
+    "slug": "audiogram-results-review-console",
+    "subCategory": "Clinical",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "HearingAidOrderManufacturerDesk",
+    "slug": "hearing-aid-order-manufacturer-desk",
+    "subCategory": "Orders",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "EarmouldImpressionLabTracker",
+    "slug": null,
+    "subCategory": "Orders",
+    "status": "reserved"
+   },
+   {
+    "order": 7,
+    "component": "LoanerHearingAidPool",
+    "slug": null,
+    "subCategory": "Devices",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "HearingAidSubsidyClaimDesk",
+    "slug": null,
+    "subCategory": "Funding",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "NewbornHearingScreeningFollowUpTracker",
+    "slug": null,
+    "subCategory": "Paediatric",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "OccupationalHearingConservationManager",
+    "slug": null,
+    "subCategory": "Occupational",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "HearingAidFineTuningVisitLog",
+    "slug": null,
+    "subCategory": "Clinical",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "RealEarVerificationTracker",
+    "slug": null,
+    "subCategory": "Clinical",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "HearingClinicAppointmentFlowBoard",
+    "slug": null,
+    "subCategory": "Front office",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "TinnitusManagementProgrammeTracker",
+    "slug": null,
+    "subCategory": "Clinical",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "CochlearImplantCandidacyPathway",
+    "slug": null,
+    "subCategory": "Implants",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "HearingScreeningOutreachCampaign",
+    "slug": null,
+    "subCategory": "Outreach",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "HearingAidBatteryAccessorySubscription",
+    "slug": null,
+    "subCategory": "Retail",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "HearingAidStockInventoryConsole",
+    "slug": null,
+    "subCategory": "Inventory",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "HearingPatientRecallConsole",
+    "slug": null,
+    "subCategory": "Retention",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "AudiologyReferralSourceTracker",
+    "slug": null,
+    "subCategory": "Growth",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "HearingAidConsultationQuoteBuilder",
+    "slug": null,
+    "subCategory": "Sales",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "PaediatricHearingAidFittingTracker",
+    "slug": null,
+    "subCategory": "Paediatric",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "AudiometerCalibrationComplianceLog",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "AudiologistLicenceCpdTracker",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "TeleAudiologyRemoteAdjustmentDesk",
+    "slug": null,
+    "subCategory": "Tele-audiology",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "HearingAidUpgradeOpportunityBoard",
+    "slug": null,
+    "subCategory": "Growth",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "BalanceVestibularAssessmentTracker",
+    "slug": null,
+    "subCategory": "Clinical",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "HearingProtectionCustomPlugDesk",
+    "slug": null,
+    "subCategory": "Retail",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "HearingCareInsuranceBenefitVerifier",
+    "slug": null,
+    "subCategory": "Funding",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "HearingClinicNetworkPerformanceConsole",
+    "slug": null,
+    "subCategory": "Management",
+    "status": "planned"
+   }
+  ]
  }
 ]

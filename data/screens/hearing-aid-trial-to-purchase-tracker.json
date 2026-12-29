@@ -1,0 +1,26 @@
+[
+ {
+  "src": "/screens/hearing-aid-trial-to-purchase-tracker/01.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Status change toast undo",
+  "mobile": false,
+  "v": "c3d248c9"
+ },
+ {
+  "src": "/screens/hearing-aid-trial-to-purchase-tracker/02.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "e6fd50e5"
+ },
+ {
+  "src": "/screens/hearing-aid-trial-to-purchase-tracker/03.webp",
+  "w": 360,
+  "h": 760,
+  "caption": "Board column",
+  "mobile": true,
+  "v": "81ee7344"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/hearing-device-warranty-ld-registry/01.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Registry grouped pairs selection",
+  "mobile": false,
+  "v": "ccc6bc0f"
+ },
+ {
+  "src": "/screens/hearing-device-warranty-ld-registry/02.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Recall board",
+  "mobile": false,
+  "v": "425d7186"
+ },
+ {
+  "src": "/screens/hearing-device-warranty-ld-registry/03.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Create form validation",
+  "mobile": false,
+  "v": "8c5c56a2"
+ },
+ {
+  "src": "/screens/hearing-device-warranty-ld-registry/04.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "d28ad422"
+ }
+]
