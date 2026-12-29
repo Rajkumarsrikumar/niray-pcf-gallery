@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/functional-capacity-evaluation-recorder/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Issue report confirm",
+  "mobile": false,
+  "v": "ad29efe0"
+ },
+ {
+  "src": "/screens/functional-capacity-evaluation-recorder/02.webp",
+  "w": 320,
+  "h": 640,
+  "caption": "Create validation",
+  "mobile": true,
+  "v": "5a4ededc"
+ }
+]

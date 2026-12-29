@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/rehab-gym-floor-scheduler/01.webp",
+  "w": 1320,
+  "h": 820,
+  "caption": "Floor station schedule",
+  "mobile": false,
+  "v": "f49d3388"
+ },
+ {
+  "src": "/screens/rehab-gym-floor-scheduler/02.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Floor board",
+  "mobile": true,
+  "v": "929327b0"
+ },
+ {
+  "src": "/screens/rehab-gym-floor-scheduler/03.webp",
+  "w": 375,
+  "h": 740,
+  "caption": "Supervision",
+  "mobile": true,
+  "v": "2d257b37"
+ },
+ {
+  "src": "/screens/rehab-gym-floor-scheduler/04.webp",
+  "w": 1320,
+  "h": 820,
+  "caption": "Supervision ratio heatmap",
+  "mobile": false,
+  "v": "ba67b39b"
+ },
+ {
+  "src": "/screens/rehab-gym-floor-scheduler/05.webp",
+  "w": 1320,
+  "h": 820,
+  "caption": "Sessions list",
+  "mobile": false,
+  "v": "dcf4f47b"
+ },
+ {
+  "src": "/screens/rehab-gym-floor-scheduler/06.webp",
+  "w": 1320,
+  "h": 820,
+  "caption": "Bulk selection",
+  "mobile": false,
+  "v": "84694cff"
+ }
+]

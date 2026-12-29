@@ -5327,6 +5327,26 @@
    {
     "slug": "cancellation-no-show-recovery-desk",
     "subCategory": "Operations"
+   },
+   {
+    "slug": "therapist-caseload-capacity-planner",
+    "subCategory": "Workforce"
+   },
+   {
+    "slug": "clinician-productivity-console",
+    "subCategory": "Analytics"
+   },
+   {
+    "slug": "rehab-gym-floor-scheduler",
+    "subCategory": "Scheduling"
+   },
+   {
+    "slug": "work-injury-rehab-case-manager",
+    "subCategory": "Work injury"
+   },
+   {
+    "slug": "functional-capacity-evaluation-recorder",
+    "subCategory": "Work injury"
    }
   ],
   "price": null

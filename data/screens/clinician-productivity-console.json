@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/clinician-productivity-console/01.webp",
+  "w": 1328,
+  "h": 860,
+  "caption": "Clinicians scorecards",
+  "mobile": false,
+  "v": "c60be5ff"
+ },
+ {
+  "src": "/screens/clinician-productivity-console/02.webp",
+  "w": 373,
+  "h": 772,
+  "caption": "Visit cards",
+  "mobile": true,
+  "v": "e8aa5439"
+ },
+ {
+  "src": "/screens/clinician-productivity-console/03.webp",
+  "w": 1328,
+  "h": 860,
+  "caption": "Clinician detail",
+  "mobile": false,
+  "v": "2ca1dd58"
+ },
+ {
+  "src": "/screens/clinician-productivity-console/04.webp",
+  "w": 1328,
+  "h": 860,
+  "caption": "Clinician notes trend",
+  "mobile": false,
+  "v": "d894158b"
+ },
+ {
+  "src": "/screens/clinician-productivity-console/05.webp",
+  "w": 1328,
+  "h": 860,
+  "caption": "Visits grouped by clinician",
+  "mobile": false,
+  "v": "ebb46855"
+ },
+ {
+  "src": "/screens/clinician-productivity-console/06.webp",
+  "w": 1328,
+  "h": 860,
+  "caption": "Exceptions queue",
+  "mobile": false,
+  "v": "15070780"
+ }
+]

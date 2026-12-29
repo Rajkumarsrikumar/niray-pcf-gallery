@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/work-injury-rehab-case-manager/01.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "afa3f936"
+ },
+ {
+  "src": "/screens/work-injury-rehab-case-manager/02.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Cases filtered reports overdue",
+  "mobile": false,
+  "v": "dc9f0012"
+ },
+ {
+  "src": "/screens/work-injury-rehab-case-manager/03.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Cases list",
+  "mobile": false,
+  "v": "f48596a6"
+ },
+ {
+  "src": "/screens/work-injury-rehab-case-manager/04.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Cases grouped by therapist",
+  "mobile": false,
+  "v": "af475a08"
+ },
+ {
+  "src": "/screens/work-injury-rehab-case-manager/05.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Rtw board after drag",
+  "mobile": false,
+  "v": "1d8d0f32"
+ },
+ {
+  "src": "/screens/work-injury-rehab-case-manager/06.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Report marked sent",
+  "mobile": false,
+  "v": "699f7825"
+ }
+]
