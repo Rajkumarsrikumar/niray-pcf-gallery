@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/audiogram-results-review-console/01.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Queue grouped selection",
+  "mobile": false,
+  "v": "6f54f148"
+ },
+ {
+  "src": "/screens/audiogram-results-review-console/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Queue cards",
+  "mobile": true,
+  "v": "fe915d3b"
+ },
+ {
+  "src": "/screens/audiogram-results-review-console/03.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Audiogram compare previous",
+  "mobile": false,
+  "v": "df9a2562"
+ },
+ {
+  "src": "/screens/audiogram-results-review-console/04.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Trend view",
+  "mobile": false,
+  "v": "4eda5205"
+ },
+ {
+  "src": "/screens/audiogram-results-review-console/05.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Submit masking check",
+  "mobile": false,
+  "v": "654b894e"
+ },
+ {
+  "src": "/screens/audiogram-results-review-console/06.webp",
+  "w": 360,
+  "h": 760,
+  "caption": "Audiogram",
+  "mobile": true,
+  "v": "889f08b2"
+ }
+]

@@ -5402,5 +5402,35 @@
    }
   ],
   "price": null
+ },
+ {
+  "slug": "hearing-care-and-audiology-pcf-pack",
+  "name": "Niray Hearing Care & Audiology PCF Pack",
+  "industry": "Hearing Care & Audiology",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "hearing-aid-trial-to-purchase-tracker",
+    "subCategory": "Sales & aftercare"
+   },
+   {
+    "slug": "hearing-device-warranty-ld-registry",
+    "subCategory": "Devices"
+   },
+   {
+    "slug": "hearing-aid-repair-lab-tracker",
+    "subCategory": "Devices"
+   },
+   {
+    "slug": "audiogram-results-review-console",
+    "subCategory": "Clinical"
+   },
+   {
+    "slug": "hearing-aid-order-manufacturer-desk",
+    "subCategory": "Orders"
+   }
+  ],
+  "price": null
  }
 ]

@@ -1,0 +1,42 @@
+[
+ {
+  "src": "/screens/hearing-aid-repair-lab-tracker/01.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Queue grouped selection",
+  "mobile": false,
+  "v": "a67a863e"
+ },
+ {
+  "src": "/screens/hearing-aid-repair-lab-tracker/02.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Intake checks rule",
+  "mobile": false,
+  "v": "78de6037"
+ },
+ {
+  "src": "/screens/hearing-aid-repair-lab-tracker/03.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Status change toast undo",
+  "mobile": false,
+  "v": "0a42e168"
+ },
+ {
+  "src": "/screens/hearing-aid-repair-lab-tracker/04.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "5ab67305"
+ },
+ {
+  "src": "/screens/hearing-aid-repair-lab-tracker/05.webp",
+  "w": 360,
+  "h": 760,
+  "caption": "Workflow stage",
+  "mobile": true,
+  "v": "d6b99acb"
+ }
+]

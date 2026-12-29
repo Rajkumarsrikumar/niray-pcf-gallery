@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/hearing-aid-order-manufacturer-desk/01.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Status change toast undo",
+  "mobile": false,
+  "v": "5942e998"
+ },
+ {
+  "src": "/screens/hearing-aid-order-manufacturer-desk/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "c7888aee"
+ },
+ {
+  "src": "/screens/hearing-aid-order-manufacturer-desk/03.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Order cards",
+  "mobile": true,
+  "v": "11d593e6"
+ },
+ {
+  "src": "/screens/hearing-aid-order-manufacturer-desk/04.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Pipeline board",
+  "mobile": false,
+  "v": "fd2034b7"
+ },
+ {
+  "src": "/screens/hearing-aid-order-manufacturer-desk/05.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Order form validation",
+  "mobile": false,
+  "v": "32d3dc16"
+ },
+ {
+  "src": "/screens/hearing-aid-order-manufacturer-desk/06.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Order form filled",
+  "mobile": false,
+  "v": "0d2d8b76"
+ }
+]
