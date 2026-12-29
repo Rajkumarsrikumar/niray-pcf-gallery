@@ -5347,6 +5347,26 @@
    {
     "slug": "functional-capacity-evaluation-recorder",
     "subCategory": "Work injury"
+   },
+   {
+    "slug": "domiciliary-rehab-visit-planner",
+    "subCategory": "Community"
+   },
+   {
+    "slug": "rehab-equipment-loan-register",
+    "subCategory": "Equipment"
+   },
+   {
+    "slug": "modality-equipment-safety-log",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "hydrotherapy-pool-operations-log",
+    "subCategory": "Facilities"
+   },
+   {
+    "slug": "falls-prevention-screening-planner",
+    "subCategory": "Community"
    }
   ],
   "price": null
