@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/therapist-caseload-capacity-planner/01.webp",
+  "w": 1328,
+  "h": 860,
+  "caption": "Status changed discharge planned",
+  "mobile": false,
+  "v": "bf524701"
+ },
+ {
+  "src": "/screens/therapist-caseload-capacity-planner/02.webp",
+  "w": 1328,
+  "h": 760,
+  "caption": "Data connected caseload",
+  "mobile": false,
+  "v": "e93c319b"
+ }
+]

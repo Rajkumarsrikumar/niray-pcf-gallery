@@ -9066,7 +9066,7 @@
   "industry": "Physiotherapy & Rehab Clinics",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 11,
+  "componentsBuilt": 16,
   "price": null,
   "components": [
    {
@@ -9149,35 +9149,35 @@
    {
     "order": 12,
     "component": "TherapistCaseloadCapacityPlanner",
-    "slug": null,
+    "slug": "therapist-caseload-capacity-planner",
     "subCategory": "Workforce",
     "status": "planned"
    },
    {
     "order": 13,
     "component": "ClinicianProductivityConsole",
-    "slug": null,
+    "slug": "clinician-productivity-console",
     "subCategory": "Analytics",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "RehabGymFloorScheduler",
-    "slug": null,
+    "slug": "rehab-gym-floor-scheduler",
     "subCategory": "Scheduling",
     "status": "planned"
    },
    {
     "order": 15,
     "component": "WorkInjuryRehabCaseManager",
-    "slug": null,
+    "slug": "work-injury-rehab-case-manager",
     "subCategory": "Work injury",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "FunctionalCapacityEvaluationRecorder",
-    "slug": null,
+    "slug": "functional-capacity-evaluation-recorder",
     "subCategory": "Work injury",
     "status": "planned"
    },
