@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/telerehab-session-console/01.webp",
+  "w": 1300,
+  "h": 833,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "8fddb60b"
+ },
+ {
+  "src": "/screens/telerehab-session-console/02.webp",
+  "w": 343,
+  "h": 692,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "282b2789"
+ },
+ {
+  "src": "/screens/telerehab-session-console/03.webp",
+  "w": 343,
+  "h": 692,
+  "caption": "Sessions",
+  "mobile": true,
+  "v": "f6bbd50e"
+ },
+ {
+  "src": "/screens/telerehab-session-console/04.webp",
+  "w": 1300,
+  "h": 833,
+  "caption": "Sessions kpi drilldown",
+  "mobile": false,
+  "v": "6ac73408"
+ },
+ {
+  "src": "/screens/telerehab-session-console/05.webp",
+  "w": 1300,
+  "h": 833,
+  "caption": "Sessions grouped filters",
+  "mobile": false,
+  "v": "456a3ec0"
+ },
+ {
+  "src": "/screens/telerehab-session-console/06.webp",
+  "w": 1300,
+  "h": 833,
+  "caption": "Bulk actions",
+  "mobile": false,
+  "v": "5b6cfe36"
+ }
+]

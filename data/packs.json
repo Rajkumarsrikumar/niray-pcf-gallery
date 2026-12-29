@@ -5383,6 +5383,22 @@
    {
     "slug": "ergonomic-workstation-assessment-desk",
     "subCategory": "Corporate"
+   },
+   {
+    "slug": "clinical-placement-supervision-log",
+    "subCategory": "Education"
+   },
+   {
+    "slug": "treatment-plan-estimate-consent-desk",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "telerehab-session-console",
+    "subCategory": "Virtual care"
+   },
+   {
+    "slug": "physio-clinic-network-performance-console",
+    "subCategory": "Analytics"
    }
   ],
   "price": null

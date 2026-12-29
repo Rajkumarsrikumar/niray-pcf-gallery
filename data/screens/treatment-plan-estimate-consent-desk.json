@@ -1,0 +1,18 @@
+[
+ {
+  "src": "/screens/treatment-plan-estimate-consent-desk/01.webp",
+  "w": 1300,
+  "h": 833,
+  "caption": "Bulk actions",
+  "mobile": false,
+  "v": "84afff7f"
+ },
+ {
+  "src": "/screens/treatment-plan-estimate-consent-desk/02.webp",
+  "w": 1300,
+  "h": 833,
+  "caption": "Status change toast",
+  "mobile": false,
+  "v": "4fd376f5"
+ }
+]
