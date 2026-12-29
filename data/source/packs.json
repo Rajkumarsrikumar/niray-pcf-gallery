@@ -9066,7 +9066,7 @@
   "industry": "Physiotherapy & Rehab Clinics",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 21,
+  "componentsBuilt": 25,
   "price": null,
   "components": [
    {
@@ -9219,28 +9219,28 @@
    {
     "order": 22,
     "component": "BetweenVisitSymptomCheckInBoard",
-    "slug": null,
+    "slug": "between-visit-symptom-check-in-board",
     "subCategory": "Engagement",
     "status": "planned"
    },
    {
     "order": 23,
     "component": "DischargeSummaryReferrerReport",
-    "slug": null,
+    "slug": "discharge-summary-referrer-report",
     "subCategory": "Documentation",
     "status": "planned"
    },
    {
     "order": 24,
     "component": "OrthoticsSplintFabricationTracker",
-    "slug": null,
+    "slug": "orthotics-splint-fabrication-tracker",
     "subCategory": "Hand therapy",
     "status": "planned"
    },
    {
     "order": 25,
     "component": "ErgonomicWorkstationAssessmentDesk",
-    "slug": null,
+    "slug": "ergonomic-workstation-assessment-desk",
     "subCategory": "Corporate",
     "status": "planned"
    },
