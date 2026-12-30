@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/audiometer-calibration-compliance-log/01.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Register grouped selection",
+  "mobile": false,
+  "v": "b8640ff1"
+ },
+ {
+  "src": "/screens/audiometer-calibration-compliance-log/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Register",
+  "mobile": true,
+  "v": "422de0e8"
+ },
+ {
+  "src": "/screens/audiometer-calibration-compliance-log/03.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Failed check note required",
+  "mobile": false,
+  "v": "8e659a95"
+ },
+ {
+  "src": "/screens/audiometer-calibration-compliance-log/04.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Status board",
+  "mobile": false,
+  "v": "c2fa8621"
+ },
+ {
+  "src": "/screens/audiometer-calibration-compliance-log/05.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "b947dd85"
+ },
+ {
+  "src": "/screens/audiometer-calibration-compliance-log/06.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "New equipment validation",
+  "mobile": false,
+  "v": "81f552c5"
+ }
+]
