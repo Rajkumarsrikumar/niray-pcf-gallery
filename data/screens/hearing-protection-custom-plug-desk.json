@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/hearing-protection-custom-plug-desk/01.webp",
+  "w": 1366,
+  "h": 780,
+  "caption": "Worklist grouped selection",
+  "mobile": false,
+  "v": "483819af"
+ },
+ {
+  "src": "/screens/hearing-protection-custom-plug-desk/02.webp",
+  "w": 1366,
+  "h": 780,
+  "caption": "Otoscopy not clear blocked",
+  "mobile": false,
+  "v": "b8b44a4a"
+ },
+ {
+  "src": "/screens/hearing-protection-custom-plug-desk/03.webp",
+  "w": 1366,
+  "h": 780,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "035b0d8b"
+ },
+ {
+  "src": "/screens/hearing-protection-custom-plug-desk/04.webp",
+  "w": 1366,
+  "h": 780,
+  "caption": "New order validation",
+  "mobile": false,
+  "v": "82e1df5d"
+ },
+ {
+  "src": "/screens/hearing-protection-custom-plug-desk/05.webp",
+  "w": 1366,
+  "h": 780,
+  "caption": "New order filled",
+  "mobile": false,
+  "v": "246c6c82"
+ },
+ {
+  "src": "/screens/hearing-protection-custom-plug-desk/06.webp",
+  "w": 320,
+  "h": 640,
+  "caption": "Worklist",
+  "mobile": true,
+  "v": "12fa2689"
+ }
+]

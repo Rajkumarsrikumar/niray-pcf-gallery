@@ -1,0 +1,26 @@
+[
+ {
+  "src": "/screens/balance-vestibular-assessment-tracker/01.webp",
+  "w": 1366,
+  "h": 780,
+  "caption": "Worklist grouped selection",
+  "mobile": false,
+  "v": "96965590"
+ },
+ {
+  "src": "/screens/balance-vestibular-assessment-tracker/02.webp",
+  "w": 1366,
+  "h": 780,
+  "caption": "Schedule",
+  "mobile": false,
+  "v": "3c7e4531"
+ },
+ {
+  "src": "/screens/balance-vestibular-assessment-tracker/03.webp",
+  "w": 1366,
+  "h": 780,
+  "caption": "New referral validation",
+  "mobile": false,
+  "v": "b016373f"
+ }
+]
