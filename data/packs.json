@@ -5505,6 +5505,26 @@
    {
     "slug": "audiologist-licence-cpd-tracker",
     "subCategory": "Compliance"
+   },
+   {
+    "slug": "tele-audiology-remote-adjustment-desk",
+    "subCategory": "Tele-audiology"
+   },
+   {
+    "slug": "balance-vestibular-assessment-tracker",
+    "subCategory": "Clinical"
+   },
+   {
+    "slug": "hearing-protection-custom-plug-desk",
+    "subCategory": "Retail"
+   },
+   {
+    "slug": "hearing-care-insurance-benefit-verifier",
+    "subCategory": "Funding"
+   },
+   {
+    "slug": "hearing-clinic-network-performance-console",
+    "subCategory": "Management"
    }
   ],
   "price": null

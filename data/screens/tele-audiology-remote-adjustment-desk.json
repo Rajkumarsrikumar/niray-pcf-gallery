@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/tele-audiology-remote-adjustment-desk/01.webp",
+  "w": 1366,
+  "h": 800,
+  "caption": "Request queue",
+  "mobile": false,
+  "v": "2cfc4485"
+ },
+ {
+  "src": "/screens/tele-audiology-remote-adjustment-desk/02.webp",
+  "w": 1366,
+  "h": 800,
+  "caption": "Request detail panel",
+  "mobile": false,
+  "v": "0879ae65"
+ },
+ {
+  "src": "/screens/tele-audiology-remote-adjustment-desk/03.webp",
+  "w": 1366,
+  "h": 800,
+  "caption": "Create form filled",
+  "mobile": false,
+  "v": "b427ed80"
+ },
+ {
+  "src": "/screens/tele-audiology-remote-adjustment-desk/04.webp",
+  "w": 320,
+  "h": 760,
+  "caption": "Schedule",
+  "mobile": true,
+  "v": "af195bb8"
+ }
+]

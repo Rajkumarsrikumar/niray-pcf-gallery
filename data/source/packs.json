@@ -9287,7 +9287,7 @@
   "industry": "Hearing Care & Audiology",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 24,
+  "componentsBuilt": 29,
   "price": null,
   "components": [
    {
@@ -9461,7 +9461,7 @@
    {
     "order": 25,
     "component": "TeleAudiologyRemoteAdjustmentDesk",
-    "slug": null,
+    "slug": "tele-audiology-remote-adjustment-desk",
     "subCategory": "Tele-audiology",
     "status": "planned"
    },
@@ -9475,28 +9475,28 @@
    {
     "order": 27,
     "component": "BalanceVestibularAssessmentTracker",
-    "slug": null,
+    "slug": "balance-vestibular-assessment-tracker",
     "subCategory": "Clinical",
     "status": "planned"
    },
    {
     "order": 28,
     "component": "HearingProtectionCustomPlugDesk",
-    "slug": null,
+    "slug": "hearing-protection-custom-plug-desk",
     "subCategory": "Retail",
     "status": "planned"
    },
    {
     "order": 29,
     "component": "HearingCareInsuranceBenefitVerifier",
-    "slug": null,
+    "slug": "hearing-care-insurance-benefit-verifier",
     "subCategory": "Funding",
     "status": "planned"
    },
    {
     "order": 30,
     "component": "HearingClinicNetworkPerformanceConsole",
-    "slug": null,
+    "slug": "hearing-clinic-network-performance-console",
     "subCategory": "Management",
     "status": "planned"
    }
