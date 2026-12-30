@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/earmould-impression-lab-tracker/01.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Jobs list",
+  "mobile": false,
+  "v": "2a002cec"
+ },
+ {
+  "src": "/screens/earmould-impression-lab-tracker/02.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Awaiting detail readiness",
+  "mobile": false,
+  "v": "e98598fd"
+ },
+ {
+  "src": "/screens/earmould-impression-lab-tracker/03.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Labs remakes",
+  "mobile": false,
+  "v": "0a8db54d"
+ },
+ {
+  "src": "/screens/earmould-impression-lab-tracker/04.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Job form validation",
+  "mobile": false,
+  "v": "93abe42b"
+ }
+]
