@@ -9287,7 +9287,7 @@
   "industry": "Hearing Care & Audiology",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 19,
+  "componentsBuilt": 24,
   "price": null,
   "components": [
    {
@@ -9426,35 +9426,35 @@
    {
     "order": 20,
     "component": "AudiologyReferralSourceTracker",
-    "slug": null,
+    "slug": "audiology-referral-source-tracker",
     "subCategory": "Growth",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "HearingAidConsultationQuoteBuilder",
-    "slug": null,
+    "slug": "hearing-aid-consultation-quote-builder",
     "subCategory": "Sales",
     "status": "planned"
    },
    {
     "order": 22,
     "component": "PaediatricHearingAidFittingTracker",
-    "slug": null,
+    "slug": "paediatric-hearing-aid-fitting-tracker",
     "subCategory": "Paediatric",
     "status": "planned"
    },
    {
     "order": 23,
     "component": "AudiometerCalibrationComplianceLog",
-    "slug": null,
+    "slug": "audiometer-calibration-compliance-log",
     "subCategory": "Compliance",
     "status": "planned"
    },
    {
     "order": 24,
     "component": "AudiologistLicenceCpdTracker",
-    "slug": null,
+    "slug": "audiologist-licence-cpd-tracker",
     "subCategory": "Compliance",
     "status": "planned"
    },

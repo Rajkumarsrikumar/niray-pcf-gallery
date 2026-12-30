@@ -5485,6 +5485,26 @@
    {
     "slug": "hearing-patient-recall-console",
     "subCategory": "Retention"
+   },
+   {
+    "slug": "audiology-referral-source-tracker",
+    "subCategory": "Growth"
+   },
+   {
+    "slug": "hearing-aid-consultation-quote-builder",
+    "subCategory": "Sales"
+   },
+   {
+    "slug": "paediatric-hearing-aid-fitting-tracker",
+    "subCategory": "Paediatric"
+   },
+   {
+    "slug": "audiometer-calibration-compliance-log",
+    "subCategory": "Compliance"
+   },
+   {
+    "slug": "audiologist-licence-cpd-tracker",
+    "subCategory": "Compliance"
    }
   ],
   "price": null
