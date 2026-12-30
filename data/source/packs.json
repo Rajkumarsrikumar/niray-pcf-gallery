@@ -9287,7 +9287,7 @@
   "industry": "Hearing Care & Audiology",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 5,
+  "componentsBuilt": 10,
   "price": null,
   "components": [
    {
@@ -9328,35 +9328,35 @@
    {
     "order": 6,
     "component": "EarmouldImpressionLabTracker",
-    "slug": null,
+    "slug": "earmould-impression-lab-tracker",
     "subCategory": "Orders",
     "status": "reserved"
    },
    {
     "order": 7,
     "component": "LoanerHearingAidPool",
-    "slug": null,
+    "slug": "loaner-hearing-aid-pool",
     "subCategory": "Devices",
     "status": "planned"
    },
    {
     "order": 8,
     "component": "HearingAidSubsidyClaimDesk",
-    "slug": null,
+    "slug": "hearing-aid-subsidy-claim-desk",
     "subCategory": "Funding",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "NewbornHearingScreeningFollowUpTracker",
-    "slug": null,
+    "slug": "newborn-hearing-screening-follow-up-tracker",
     "subCategory": "Paediatric",
     "status": "planned"
    },
    {
     "order": 10,
     "component": "OccupationalHearingConservationManager",
-    "slug": null,
+    "slug": "occupational-hearing-conservation-manager",
     "subCategory": "Occupational",
     "status": "planned"
    },

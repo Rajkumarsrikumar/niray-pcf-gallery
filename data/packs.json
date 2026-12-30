@@ -5429,6 +5429,26 @@
    {
     "slug": "hearing-aid-order-manufacturer-desk",
     "subCategory": "Orders"
+   },
+   {
+    "slug": "earmould-impression-lab-tracker",
+    "subCategory": "Orders"
+   },
+   {
+    "slug": "loaner-hearing-aid-pool",
+    "subCategory": "Devices"
+   },
+   {
+    "slug": "hearing-aid-subsidy-claim-desk",
+    "subCategory": "Funding"
+   },
+   {
+    "slug": "newborn-hearing-screening-follow-up-tracker",
+    "subCategory": "Paediatric"
+   },
+   {
+    "slug": "occupational-hearing-conservation-manager",
+    "subCategory": "Occupational"
    }
   ],
   "price": null

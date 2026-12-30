@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/loaner-hearing-aid-pool/01.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Pool list",
+  "mobile": false,
+  "v": "23e7e7a2"
+ },
+ {
+  "src": "/screens/loaner-hearing-aid-pool/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Pool cards",
+  "mobile": true,
+  "v": "bb85a414"
+ },
+ {
+  "src": "/screens/loaner-hearing-aid-pool/03.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Pool grouped selection",
+  "mobile": false,
+  "v": "16d9710b"
+ },
+ {
+  "src": "/screens/loaner-hearing-aid-pool/04.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Loan blocked not ready",
+  "mobile": false,
+  "v": "3c7d995a"
+ },
+ {
+  "src": "/screens/loaner-hearing-aid-pool/05.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Unit panel ready checklist",
+  "mobile": false,
+  "v": "2d9cdc3b"
+ },
+ {
+  "src": "/screens/loaner-hearing-aid-pool/06.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Extend limit",
+  "mobile": false,
+  "v": "a9b975f2"
+ }
+]
