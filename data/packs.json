@@ -5449,6 +5449,26 @@
    {
     "slug": "occupational-hearing-conservation-manager",
     "subCategory": "Occupational"
+   },
+   {
+    "slug": "hearing-aid-fine-tuning-visit-log",
+    "subCategory": "Clinical"
+   },
+   {
+    "slug": "real-ear-verification-tracker",
+    "subCategory": "Clinical"
+   },
+   {
+    "slug": "hearing-clinic-appointment-flow-board",
+    "subCategory": "Front office"
+   },
+   {
+    "slug": "tinnitus-management-programme-tracker",
+    "subCategory": "Clinical"
+   },
+   {
+    "slug": "cochlear-implant-candidacy-pathway",
+    "subCategory": "Implants"
    }
   ],
   "price": null

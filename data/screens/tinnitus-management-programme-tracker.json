@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/tinnitus-management-programme-tracker/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "47b7e34a"
+ },
+ {
+  "src": "/screens/tinnitus-management-programme-tracker/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Record questionnaire validation",
+  "mobile": false,
+  "v": "939291f8"
+ },
+ {
+  "src": "/screens/tinnitus-management-programme-tracker/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Delete confirm",
+  "mobile": false,
+  "v": "f95c8903"
+ },
+ {
+  "src": "/screens/tinnitus-management-programme-tracker/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "e79d9aab"
+ },
+ {
+  "src": "/screens/tinnitus-management-programme-tracker/05.webp",
+  "w": 1022,
+  "h": 800,
+  "caption": "List",
+  "mobile": false,
+  "v": "676ea75a"
+ },
+ {
+  "src": "/screens/tinnitus-management-programme-tracker/06.webp",
+  "w": 358,
+  "h": 740,
+  "caption": "Scores",
+  "mobile": true,
+  "v": "a3e2167b"
+ }
+]
