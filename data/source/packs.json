@@ -9287,7 +9287,7 @@
   "industry": "Hearing Care & Audiology",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 15,
+  "componentsBuilt": 19,
   "price": null,
   "components": [
    {
@@ -9398,28 +9398,28 @@
    {
     "order": 16,
     "component": "HearingScreeningOutreachCampaign",
-    "slug": null,
+    "slug": "hearing-screening-outreach-campaign",
     "subCategory": "Outreach",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "HearingAidBatteryAccessorySubscription",
-    "slug": null,
+    "slug": "hearing-aid-battery-accessory-subscription",
     "subCategory": "Retail",
     "status": "planned"
    },
    {
     "order": 18,
     "component": "HearingAidStockInventoryConsole",
-    "slug": null,
+    "slug": "hearing-aid-stock-inventory-console",
     "subCategory": "Inventory",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "HearingPatientRecallConsole",
-    "slug": null,
+    "slug": "hearing-patient-recall-console",
     "subCategory": "Retention",
     "status": "planned"
    },

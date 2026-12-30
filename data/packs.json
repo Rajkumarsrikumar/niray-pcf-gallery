@@ -5469,6 +5469,22 @@
    {
     "slug": "cochlear-implant-candidacy-pathway",
     "subCategory": "Implants"
+   },
+   {
+    "slug": "hearing-screening-outreach-campaign",
+    "subCategory": "Outreach"
+   },
+   {
+    "slug": "hearing-aid-battery-accessory-subscription",
+    "subCategory": "Retail"
+   },
+   {
+    "slug": "hearing-aid-stock-inventory-console",
+    "subCategory": "Inventory"
+   },
+   {
+    "slug": "hearing-patient-recall-console",
+    "subCategory": "Retention"
    }
   ],
   "price": null
