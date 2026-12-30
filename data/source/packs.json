@@ -9287,7 +9287,7 @@
   "industry": "Hearing Care & Audiology",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 10,
+  "componentsBuilt": 15,
   "price": null,
   "components": [
    {
@@ -9363,35 +9363,35 @@
    {
     "order": 11,
     "component": "HearingAidFineTuningVisitLog",
-    "slug": null,
+    "slug": "hearing-aid-fine-tuning-visit-log",
     "subCategory": "Clinical",
     "status": "planned"
    },
    {
     "order": 12,
     "component": "RealEarVerificationTracker",
-    "slug": null,
+    "slug": "real-ear-verification-tracker",
     "subCategory": "Clinical",
     "status": "planned"
    },
    {
     "order": 13,
     "component": "HearingClinicAppointmentFlowBoard",
-    "slug": null,
+    "slug": "hearing-clinic-appointment-flow-board",
     "subCategory": "Front office",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "TinnitusManagementProgrammeTracker",
-    "slug": null,
+    "slug": "tinnitus-management-programme-tracker",
     "subCategory": "Clinical",
     "status": "planned"
    },
    {
     "order": 15,
     "component": "CochlearImplantCandidacyPathway",
-    "slug": null,
+    "slug": "cochlear-implant-candidacy-pathway",
     "subCategory": "Implants",
     "status": "planned"
    },

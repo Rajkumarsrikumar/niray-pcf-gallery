@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/hearing-clinic-appointment-flow-board/01.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Flow board",
+  "mobile": false,
+  "v": "f5a151f0"
+ },
+ {
+  "src": "/screens/hearing-clinic-appointment-flow-board/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Queues",
+  "mobile": true,
+  "v": "115f2a90"
+ },
+ {
+  "src": "/screens/hearing-clinic-appointment-flow-board/03.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Room timeline",
+  "mobile": false,
+  "v": "6902cba5"
+ },
+ {
+  "src": "/screens/hearing-clinic-appointment-flow-board/04.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "List grouped selection",
+  "mobile": false,
+  "v": "1267c3b9"
+ },
+ {
+  "src": "/screens/hearing-clinic-appointment-flow-board/05.webp",
+  "w": 360,
+  "h": 740,
+  "caption": "Recovery",
+  "mobile": true,
+  "v": "494b8944"
+ },
+ {
+  "src": "/screens/hearing-clinic-appointment-flow-board/06.webp",
+  "w": 320,
+  "h": 640,
+  "caption": "List",
+  "mobile": true,
+  "v": "e8acf3e4"
+ }
+]

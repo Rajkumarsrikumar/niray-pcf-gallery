@@ -1,0 +1,34 @@
+[
+ {
+  "src": "/screens/real-ear-verification-tracker/01.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Worklist grouped selection",
+  "mobile": false,
+  "v": "27202486"
+ },
+ {
+  "src": "/screens/real-ear-verification-tracker/02.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Verification out of tolerance",
+  "mobile": false,
+  "v": "955fbc4b"
+ },
+ {
+  "src": "/screens/real-ear-verification-tracker/03.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Record measurement grid",
+  "mobile": false,
+  "v": "75007c80"
+ },
+ {
+  "src": "/screens/real-ear-verification-tracker/04.webp",
+  "w": 1320,
+  "h": 900,
+  "caption": "Status board",
+  "mobile": false,
+  "v": "e9712fb2"
+ }
+]
