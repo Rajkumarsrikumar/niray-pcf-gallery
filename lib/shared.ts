@@ -54,6 +54,7 @@ export const theme: Record<string, Theme> = {
   "Pharmacy Retail": { color: "#1F8A70", on: "#FFFFFF", soft: "#E6F4EF", icon: "heart", blurb: "Prescription queues, dispensing safety, controlled medicine registers and pharmacy store operations." },
   "Physiotherapy & Rehab Clinics": { color: "#4F5BB8", on: "#FFFFFF", soft: "#ECEEF8", icon: "check", blurb: "Treatment plans, therapy sessions, exercise programmes, outcome tracking and rehab clinic operations." },
   "Hearing Care & Audiology": { color: "#7A4FA8", on: "#FFFFFF", soft: "#F2ECF8", icon: "phone", blurb: "Hearing tests, audiograms, hearing aid trials, fittings, repairs, warranties and audiology clinic operations." },
+  "Home Care Agencies": { color: "#B5476B", on: "#FFFFFF", soft: "#F8EBF0", icon: "shield", blurb: "Client referrals, care plans, caregiver matching, visit verification and home care agency operations." },
 };
 export const themeFor = (industry: string) => theme[industry] ?? theme["Cross-industry"];
 

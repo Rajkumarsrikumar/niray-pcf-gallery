@@ -5528,5 +5528,31 @@
    }
   ],
   "price": null
+ },
+ {
+  "slug": "home-care-agencies-pcf-pack",
+  "name": "Niray Home Care Agencies PCF Pack",
+  "industry": "Home Care Agencies",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "visit-verification-exception-desk",
+    "subCategory": "EVV / visit verification"
+   },
+   {
+    "slug": "home-care-referral-intake-hub",
+    "subCategory": "Intake"
+   },
+   {
+    "slug": "caregiver-client-matching-desk",
+    "subCategory": "Scheduling"
+   },
+   {
+    "slug": "caregiver-credential-compliance-tracker",
+    "subCategory": "Workforce compliance"
+   }
+  ],
+  "price": null
  }
 ]
