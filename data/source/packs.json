@@ -9508,7 +9508,7 @@
   "industry": "Home Care Agencies",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 4,
+  "componentsBuilt": 9,
   "price": null,
   "components": [
    {
@@ -9549,35 +9549,35 @@
    {
     "order": 6,
     "component": "CarePlanTaskBuilder",
-    "slug": null,
+    "slug": "care-plan-task-builder",
     "subCategory": "Care planning",
     "status": "reserved"
    },
    {
     "order": 7,
     "component": "VisitCareNotesReviewQueue",
-    "slug": null,
+    "slug": "visit-care-notes-review-queue",
     "subCategory": "Documentation QA",
     "status": "planned"
    },
    {
     "order": 8,
     "component": "MissedVisitCoverageBoard",
-    "slug": null,
+    "slug": "missed-visit-coverage-board",
     "subCategory": "Scheduling",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "HomeCareTimesheetPayrollReconciler",
-    "slug": null,
+    "slug": "home-care-timesheet-payroll-reconciler",
     "subCategory": "Payroll",
     "status": "planned"
    },
    {
     "order": 10,
     "component": "HomeCareBillingClaimsBatchDesk",
-    "slug": null,
+    "slug": "home-care-billing-claims-batch-desk",
     "subCategory": "Billing",
     "status": "planned"
    },

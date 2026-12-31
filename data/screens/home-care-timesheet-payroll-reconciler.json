@@ -1,0 +1,26 @@
+[
+ {
+  "src": "/screens/home-care-timesheet-payroll-reconciler/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Approved with override undo",
+  "mobile": false,
+  "v": "1e1e3b17"
+ },
+ {
+  "src": "/screens/home-care-timesheet-payroll-reconciler/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "M panel",
+  "mobile": true,
+  "v": "10e1c31d"
+ },
+ {
+  "src": "/screens/home-care-timesheet-payroll-reconciler/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "M timesheets",
+  "mobile": true,
+  "v": "d8040d24"
+ }
+]

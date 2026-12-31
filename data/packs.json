@@ -5551,6 +5551,26 @@
    {
     "slug": "caregiver-credential-compliance-tracker",
     "subCategory": "Workforce compliance"
+   },
+   {
+    "slug": "care-plan-task-builder",
+    "subCategory": "Care planning"
+   },
+   {
+    "slug": "visit-care-notes-review-queue",
+    "subCategory": "Documentation QA"
+   },
+   {
+    "slug": "missed-visit-coverage-board",
+    "subCategory": "Scheduling"
+   },
+   {
+    "slug": "home-care-timesheet-payroll-reconciler",
+    "subCategory": "Payroll"
+   },
+   {
+    "slug": "home-care-billing-claims-batch-desk",
+    "subCategory": "Billing"
    }
   ],
   "price": null

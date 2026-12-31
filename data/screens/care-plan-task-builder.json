@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/care-plan-task-builder/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "eeabb669"
+ },
+ {
+  "src": "/screens/care-plan-task-builder/02.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Builder compare versions",
+  "mobile": false,
+  "v": "9a4a7f3b"
+ },
+ {
+  "src": "/screens/care-plan-task-builder/03.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Demo week grid",
+  "mobile": false,
+  "v": "1cba2adb"
+ },
+ {
+  "src": "/screens/care-plan-task-builder/04.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "All tasks grouped",
+  "mobile": false,
+  "v": "14b7b834"
+ },
+ {
+  "src": "/screens/care-plan-task-builder/05.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "M builder",
+  "mobile": true,
+  "v": "c7234b92"
+ },
+ {
+  "src": "/screens/care-plan-task-builder/06.webp",
+  "w": 375,
+  "h": 812,
+  "caption": "M dashboard",
+  "mobile": true,
+  "v": "4af441b7"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/visit-care-notes-review-queue/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "0c663ef5"
+ },
+ {
+  "src": "/screens/visit-care-notes-review-queue/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo review detail",
+  "mobile": false,
+  "v": "924cc6ce"
+ },
+ {
+  "src": "/screens/visit-care-notes-review-queue/03.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Review blocking issues",
+  "mobile": false,
+  "v": "e13e1449"
+ },
+ {
+  "src": "/screens/visit-care-notes-review-queue/04.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Approve refused blocking",
+  "mobile": false,
+  "v": "9049b20b"
+ },
+ {
+  "src": "/screens/visit-care-notes-review-queue/05.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Status change query raised",
+  "mobile": false,
+  "v": "461f48de"
+ },
+ {
+  "src": "/screens/visit-care-notes-review-queue/06.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "M dashboard",
+  "mobile": true,
+  "v": "2c2ad419"
+ }
+]
