@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/missed-visit-coverage-board/01.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "2674d277"
+ },
+ {
+  "src": "/screens/missed-visit-coverage-board/02.webp",
+  "w": 1364,
+  "h": 860,
+  "caption": "Bulk done",
+  "mobile": false,
+  "v": "6906f9dc"
+ },
+ {
+  "src": "/screens/missed-visit-coverage-board/03.webp",
+  "w": 1364,
+  "h": 600,
+  "caption": "Map your columns",
+  "mobile": false,
+  "v": "aeae601b"
+ },
+ {
+  "src": "/screens/missed-visit-coverage-board/04.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "M board",
+  "mobile": true,
+  "v": "f5044038"
+ },
+ {
+  "src": "/screens/missed-visit-coverage-board/05.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "M coverage",
+  "mobile": true,
+  "v": "249fe9cc"
+ },
+ {
+  "src": "/screens/missed-visit-coverage-board/06.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "M timeline",
+  "mobile": true,
+  "v": "eac61353"
+ }
+]
