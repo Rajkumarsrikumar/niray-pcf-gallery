@@ -5587,6 +5587,26 @@
    {
     "slug": "family-care-update-portal",
     "subCategory": "Client portal"
+   },
+   {
+    "slug": "live-in-caregiver-rotation-planner",
+    "subCategory": "Scheduling"
+   },
+   {
+    "slug": "client-qa-call-tracker",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "care-hours-package-quote-builder",
+    "subCategory": "Sales"
+   },
+   {
+    "slug": "private-pay-deposit-invoice-ledger",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "care-funding-subsidy-claim-desk",
+    "subCategory": "Funding"
    }
   ],
   "price": null
