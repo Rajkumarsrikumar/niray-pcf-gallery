@@ -5571,6 +5571,22 @@
    {
     "slug": "home-care-billing-claims-batch-desk",
     "subCategory": "Billing"
+   },
+   {
+    "slug": "supervisory-visit-scheduler",
+    "subCategory": "Clinical supervision"
+   },
+   {
+    "slug": "home-care-incident-fall-report-manager",
+    "subCategory": "Quality & safety"
+   },
+   {
+    "slug": "change-in-condition-alert-desk",
+    "subCategory": "Care coordination"
+   },
+   {
+    "slug": "family-care-update-portal",
+    "subCategory": "Client portal"
    }
   ],
   "price": null
