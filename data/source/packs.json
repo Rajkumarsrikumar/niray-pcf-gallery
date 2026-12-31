@@ -9508,7 +9508,7 @@
   "industry": "Home Care Agencies",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 9,
+  "componentsBuilt": 13,
   "price": null,
   "components": [
    {
@@ -9584,28 +9584,28 @@
    {
     "order": 11,
     "component": "SupervisoryVisitScheduler",
-    "slug": null,
+    "slug": "supervisory-visit-scheduler",
     "subCategory": "Clinical supervision",
     "status": "planned"
    },
    {
     "order": 12,
     "component": "HomeCareIncidentFallReportManager",
-    "slug": null,
+    "slug": "home-care-incident-fall-report-manager",
     "subCategory": "Quality & safety",
     "status": "planned"
    },
    {
     "order": 13,
     "component": "ChangeInConditionAlertDesk",
-    "slug": null,
+    "slug": "change-in-condition-alert-desk",
     "subCategory": "Care coordination",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "FamilyCareUpdatePortal",
-    "slug": null,
+    "slug": "family-care-update-portal",
     "subCategory": "Client portal",
     "status": "planned"
    },

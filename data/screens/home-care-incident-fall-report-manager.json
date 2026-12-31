@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/home-care-incident-fall-report-manager/01.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Demo register",
+  "mobile": false,
+  "v": "afcf7f1e"
+ },
+ {
+  "src": "/screens/home-care-incident-fall-report-manager/02.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Notify family validation",
+  "mobile": false,
+  "v": "e101a0e5"
+ },
+ {
+  "src": "/screens/home-care-incident-fall-report-manager/03.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "A board drag opens investigation",
+  "mobile": false,
+  "v": "9d063c48"
+ },
+ {
+  "src": "/screens/home-care-incident-fall-report-manager/04.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Register falls grouped by severity",
+  "mobile": false,
+  "v": "08dc37f6"
+ },
+ {
+  "src": "/screens/home-care-incident-fall-report-manager/05.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "A new report filled",
+  "mobile": false,
+  "v": "c4aa7a2a"
+ },
+ {
+  "src": "/screens/home-care-incident-fall-report-manager/06.webp",
+  "w": 320,
+  "h": 600,
+  "caption": "M register",
+  "mobile": true,
+  "v": "de506ed1"
+ }
+]
