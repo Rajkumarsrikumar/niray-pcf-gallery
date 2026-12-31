@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/care-funding-subsidy-claim-desk/01.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Cases grouped scheme",
+  "mobile": false,
+  "v": "229a7d6a"
+ },
+ {
+  "src": "/screens/care-funding-subsidy-claim-desk/02.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Transition refused missing doc",
+  "mobile": false,
+  "v": "d30d13ac"
+ },
+ {
+  "src": "/screens/care-funding-subsidy-claim-desk/03.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Eligibility calculator",
+  "mobile": false,
+  "v": "69dfd90d"
+ },
+ {
+  "src": "/screens/care-funding-subsidy-claim-desk/04.webp",
+  "w": 1012,
+  "h": 854,
+  "caption": "Bulk selection",
+  "mobile": false,
+  "v": "9978b487"
+ },
+ {
+  "src": "/screens/care-funding-subsidy-claim-desk/05.webp",
+  "w": 1012,
+  "h": 637,
+  "caption": "Map your columns",
+  "mobile": false,
+  "v": "1389c82a"
+ },
+ {
+  "src": "/screens/care-funding-subsidy-claim-desk/06.webp",
+  "w": 305,
+  "h": 570,
+  "caption": "Calculator",
+  "mobile": true,
+  "v": "58df1b84"
+ }
+]

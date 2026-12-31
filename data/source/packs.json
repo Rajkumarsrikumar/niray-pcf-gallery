@@ -9508,7 +9508,7 @@
   "industry": "Home Care Agencies",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 13,
+  "componentsBuilt": 18,
   "price": null,
   "components": [
    {
@@ -9612,35 +9612,35 @@
    {
     "order": 15,
     "component": "LiveInCaregiverRotationPlanner",
-    "slug": null,
+    "slug": "live-in-caregiver-rotation-planner",
     "subCategory": "Scheduling",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "ClientQualityAssuranceCallTracker",
-    "slug": null,
+    "slug": "client-qa-call-tracker",
     "subCategory": "Quality",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "CareHoursPackageQuoteBuilder",
-    "slug": null,
+    "slug": "care-hours-package-quote-builder",
     "subCategory": "Sales",
     "status": "planned"
    },
    {
     "order": 18,
     "component": "PrivatePayDepositInvoiceLedger",
-    "slug": null,
+    "slug": "private-pay-deposit-invoice-ledger",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "CareFundingSubsidyClaimDesk",
-    "slug": null,
+    "slug": "care-funding-subsidy-claim-desk",
     "subCategory": "Funding",
     "status": "planned"
    },
