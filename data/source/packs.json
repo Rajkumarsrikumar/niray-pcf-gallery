@@ -9501,5 +9501,226 @@
     "status": "planned"
    }
   ]
+ },
+ {
+  "packName": "Niray Home Care Agencies PCF Pack",
+  "slug": "home-care-agencies-pcf-pack",
+  "industry": "Home Care Agencies",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 4,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "VisitVerificationExceptionDesk",
+    "slug": "visit-verification-exception-desk",
+    "subCategory": "EVV / visit verification",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "ServiceAuthorisationUtilisationTracker",
+    "slug": null,
+    "subCategory": "Authorisations",
+    "status": "covered"
+   },
+   {
+    "order": 3,
+    "component": "HomeCareReferralIntakeHub",
+    "slug": "home-care-referral-intake-hub",
+    "subCategory": "Intake",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "CaregiverClientMatchingDesk",
+    "slug": "caregiver-client-matching-desk",
+    "subCategory": "Scheduling",
+    "status": "pending-sync"
+   },
+   {
+    "order": 5,
+    "component": "CaregiverCredentialComplianceTracker",
+    "slug": "caregiver-credential-compliance-tracker",
+    "subCategory": "Workforce compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 6,
+    "component": "CarePlanTaskBuilder",
+    "slug": null,
+    "subCategory": "Care planning",
+    "status": "reserved"
+   },
+   {
+    "order": 7,
+    "component": "VisitCareNotesReviewQueue",
+    "slug": null,
+    "subCategory": "Documentation QA",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "MissedVisitCoverageBoard",
+    "slug": null,
+    "subCategory": "Scheduling",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "HomeCareTimesheetPayrollReconciler",
+    "slug": null,
+    "subCategory": "Payroll",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "HomeCareBillingClaimsBatchDesk",
+    "slug": null,
+    "subCategory": "Billing",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "SupervisoryVisitScheduler",
+    "slug": null,
+    "subCategory": "Clinical supervision",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "HomeCareIncidentFallReportManager",
+    "slug": null,
+    "subCategory": "Quality & safety",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "ChangeInConditionAlertDesk",
+    "slug": null,
+    "subCategory": "Care coordination",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "FamilyCareUpdatePortal",
+    "slug": null,
+    "subCategory": "Client portal",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "LiveInCaregiverRotationPlanner",
+    "slug": null,
+    "subCategory": "Scheduling",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "ClientQualityAssuranceCallTracker",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "CareHoursPackageQuoteBuilder",
+    "slug": null,
+    "subCategory": "Sales",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "PrivatePayDepositInvoiceLedger",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "CareFundingSubsidyClaimDesk",
+    "slug": null,
+    "subCategory": "Funding",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "MedicationReminderAssistLog",
+    "slug": null,
+    "subCategory": "Care delivery",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "CaregiverInServiceTrainingPlanner",
+    "slug": null,
+    "subCategory": "Training",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "HomeEnvironmentSafetyAssessment",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "ClientEquipmentLoanTracker",
+    "slug": null,
+    "subCategory": "Equipment",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "AfterHoursOnCallLog",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "CaregiverAvailabilityTimeOffPlanner",
+    "slug": null,
+    "subCategory": "Workforce",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "HospitalisationHoldResumeTracker",
+    "slug": null,
+    "subCategory": "Care coordination",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "HomeCareBranchPerformanceConsole",
+    "slug": null,
+    "subCategory": "Analytics",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "RespiteCareBookingDesk",
+    "slug": null,
+    "subCategory": "Services",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "ClientServiceAgreementConsentTracker",
+    "slug": null,
+    "subCategory": "Contracts",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "CaregiverRetentionRiskBoard",
+    "slug": null,
+    "subCategory": "Workforce",
+    "status": "planned"
+   }
+  ]
  }
 ]
