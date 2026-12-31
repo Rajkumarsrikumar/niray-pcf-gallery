@@ -9508,7 +9508,7 @@
   "industry": "Home Care Agencies",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 18,
+  "componentsBuilt": 23,
   "price": null,
   "components": [
    {
@@ -9647,21 +9647,21 @@
    {
     "order": 20,
     "component": "MedicationReminderAssistLog",
-    "slug": null,
+    "slug": "medication-reminder-assist-log",
     "subCategory": "Care delivery",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "CaregiverInServiceTrainingPlanner",
-    "slug": null,
+    "slug": "caregiver-in-service-training-planner",
     "subCategory": "Training",
     "status": "planned"
    },
    {
     "order": 22,
     "component": "HomeEnvironmentSafetyAssessment",
-    "slug": null,
+    "slug": "home-environment-safety-assessment",
     "subCategory": "Safety",
     "status": "planned"
    },
@@ -9675,14 +9675,14 @@
    {
     "order": 24,
     "component": "AfterHoursOnCallLog",
-    "slug": null,
+    "slug": "after-hours-on-call-log",
     "subCategory": "Operations",
     "status": "planned"
    },
    {
     "order": 25,
     "component": "CaregiverAvailabilityTimeOffPlanner",
-    "slug": null,
+    "slug": "caregiver-availability-time-off-planner",
     "subCategory": "Workforce",
     "status": "planned"
    },

@@ -5607,6 +5607,26 @@
    {
     "slug": "care-funding-subsidy-claim-desk",
     "subCategory": "Funding"
+   },
+   {
+    "slug": "medication-reminder-assist-log",
+    "subCategory": "Care delivery"
+   },
+   {
+    "slug": "caregiver-in-service-training-planner",
+    "subCategory": "Training"
+   },
+   {
+    "slug": "home-environment-safety-assessment",
+    "subCategory": "Safety"
+   },
+   {
+    "slug": "after-hours-on-call-log",
+    "subCategory": "Operations"
+   },
+   {
+    "slug": "caregiver-availability-time-off-planner",
+    "subCategory": "Workforce"
    }
   ],
   "price": null
