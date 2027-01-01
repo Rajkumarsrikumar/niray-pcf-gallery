@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/cleaning-business-licence-readiness-tracker/01.webp",
+  "w": 1012,
+  "h": 816,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "5c48c061"
+ },
+ {
+  "src": "/screens/cleaning-business-licence-readiness-tracker/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Licence cards",
+  "mobile": true,
+  "v": "0cc40d20"
+ },
+ {
+  "src": "/screens/cleaning-business-licence-readiness-tracker/03.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Powerpages board",
+  "mobile": true,
+  "v": "e627b33c"
+ },
+ {
+  "src": "/screens/cleaning-business-licence-readiness-tracker/04.webp",
+  "w": 1012,
+  "h": 816,
+  "caption": "Blocked transition rule",
+  "mobile": false,
+  "v": "8d6aa619"
+ },
+ {
+  "src": "/screens/cleaning-business-licence-readiness-tracker/05.webp",
+  "w": 1012,
+  "h": 816,
+  "caption": "Renewal timeline",
+  "mobile": false,
+  "v": "5ad6dde0"
+ },
+ {
+  "src": "/screens/cleaning-business-licence-readiness-tracker/06.webp",
+  "w": 1012,
+  "h": 816,
+  "caption": "Edit validation",
+  "mobile": false,
+  "v": "e0ec7f3a"
+ }
+]

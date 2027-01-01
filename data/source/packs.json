@@ -9722,5 +9722,226 @@
     "status": "planned"
    }
   ]
+ },
+ {
+  "packName": "Niray Cleaning & Janitorial Services PCF Pack",
+  "slug": "cleaning-and-janitorial-services-pcf-pack",
+  "industry": "Cleaning & Janitorial Services",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 3,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "JanitorialBidWorkloadEstimator",
+    "slug": "janitorial-bid-workload-estimator",
+    "subCategory": "Bidding & workloading",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "CleanerPwmWageComplianceConsole",
+    "slug": "cleaner-pwm-wage-compliance-console",
+    "subCategory": "Workforce compliance",
+    "status": "pending-sync"
+   },
+   {
+    "order": 3,
+    "component": "CleaningBusinessLicenceReadinessTracker",
+    "slug": "cleaning-business-licence-readiness-tracker",
+    "subCategory": "Licensing",
+    "status": "pending-sync"
+   },
+   {
+    "order": 4,
+    "component": "CleanerTrainingModuleMatrix",
+    "slug": null,
+    "subCategory": "Workforce compliance",
+    "status": "reserved"
+   },
+   {
+    "order": 5,
+    "component": "SiteCleaningScheduleManager",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "planned"
+   },
+   {
+    "order": 6,
+    "component": "PeriodicWorksPlanner",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "planned"
+   },
+   {
+    "order": 7,
+    "component": "CleanerAttendanceExceptionMonitor",
+    "slug": null,
+    "subCategory": "Workforce",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "ReliefCleanerDispatchBoard",
+    "slug": null,
+    "subCategory": "Workforce",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "CleaningQualityAuditScorecard",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "RestroomServiceQrLog",
+    "slug": null,
+    "subCategory": "Quality",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "ClientServiceRequestDesk",
+    "slug": null,
+    "subCategory": "Client service",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "CleaningSuppliesConsumptionTracker",
+    "slug": null,
+    "subCategory": "Supplies",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "ChemicalSdsDilutionRegister",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "CleaningEquipmentAssetRegister",
+    "slug": null,
+    "subCategory": "Assets",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "ContractProfitabilityJobCosting",
+    "slug": null,
+    "subCategory": "Finance",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "OutcomeBasedContractKpiManager",
+    "slug": null,
+    "subCategory": "Contracts",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "CleaningTenderPipelineTracker",
+    "slug": null,
+    "subCategory": "Sales",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "ContractMobilisationPlanner",
+    "slug": null,
+    "subCategory": "Contracts",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "ClientMonthlyServiceReportBuilder",
+    "slug": null,
+    "subCategory": "Client service",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "HealthcareTerminalCleanBoard",
+    "slug": null,
+    "subCategory": "Healthcare cleaning",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "FoodCourtTableClearingMonitor",
+    "slug": null,
+    "subCategory": "F&B cleaning",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "ConservancyBlockCleaningRoster",
+    "slug": null,
+    "subCategory": "Conservancy",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "WorkAtHeightFacadeCleaningPlanner",
+    "slug": null,
+    "subCategory": "Specialist cleaning",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "SpillBiohazardResponseLog",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "CleaningRobotFleetBoard",
+    "slug": null,
+    "subCategory": "Technology",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "OutsourcedCleanerLeaveEntitlementTracker",
+    "slug": null,
+    "subCategory": "Workforce",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "PostConstructionCleanProjectTracker",
+    "slug": null,
+    "subCategory": "Projects",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "ResidentialRecurringCleanBookings",
+    "slug": null,
+    "subCategory": "Residential",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "DisinfectionServiceCertificateDesk",
+    "slug": null,
+    "subCategory": "Specialist cleaning",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "CleanerWelfarePerformanceReview",
+    "slug": null,
+    "subCategory": "Workforce",
+    "status": "planned"
+   }
+  ]
  }
 ]

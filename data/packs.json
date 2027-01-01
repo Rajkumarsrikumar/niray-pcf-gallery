@@ -5650,5 +5650,27 @@
    }
   ],
   "price": null
+ },
+ {
+  "slug": "cleaning-and-janitorial-services-pcf-pack",
+  "name": "Niray Cleaning & Janitorial Services PCF Pack",
+  "industry": "Cleaning & Janitorial Services",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "janitorial-bid-workload-estimator",
+    "subCategory": "Bidding & workloading"
+   },
+   {
+    "slug": "cleaner-pwm-wage-compliance-console",
+    "subCategory": "Workforce compliance"
+   },
+   {
+    "slug": "cleaning-business-licence-readiness-tracker",
+    "subCategory": "Licensing"
+   }
+  ],
+  "price": null
  }
 ]
