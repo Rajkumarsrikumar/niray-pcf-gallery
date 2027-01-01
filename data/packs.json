@@ -5705,6 +5705,26 @@
    {
     "slug": "cleaning-supplies-consumption-tracker",
     "subCategory": "Supplies"
+   },
+   {
+    "slug": "chemical-sds-dilution-register",
+    "subCategory": "Safety"
+   },
+   {
+    "slug": "cleaning-equipment-asset-register",
+    "subCategory": "Assets"
+   },
+   {
+    "slug": "contract-profitability-job-costing",
+    "subCategory": "Finance"
+   },
+   {
+    "slug": "outcome-based-contract-kpi-manager",
+    "subCategory": "Contracts"
+   },
+   {
+    "slug": "cleaning-tender-pipeline-tracker",
+    "subCategory": "Sales"
    }
   ],
   "price": null

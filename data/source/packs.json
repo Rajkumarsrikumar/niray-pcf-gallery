@@ -9729,7 +9729,7 @@
   "industry": "Cleaning & Janitorial Services",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 12,
+  "componentsBuilt": 17,
   "price": null,
   "components": [
    {
@@ -9819,35 +9819,35 @@
    {
     "order": 13,
     "component": "ChemicalSdsDilutionRegister",
-    "slug": null,
+    "slug": "chemical-sds-dilution-register",
     "subCategory": "Safety",
     "status": "planned"
    },
    {
     "order": 14,
     "component": "CleaningEquipmentAssetRegister",
-    "slug": null,
+    "slug": "cleaning-equipment-asset-register",
     "subCategory": "Assets",
     "status": "planned"
    },
    {
     "order": 15,
     "component": "ContractProfitabilityJobCosting",
-    "slug": null,
+    "slug": "contract-profitability-job-costing",
     "subCategory": "Finance",
     "status": "planned"
    },
    {
     "order": 16,
     "component": "OutcomeBasedContractKpiManager",
-    "slug": null,
+    "slug": "outcome-based-contract-kpi-manager",
     "subCategory": "Contracts",
     "status": "planned"
    },
    {
     "order": 17,
     "component": "CleaningTenderPipelineTracker",
-    "slug": null,
+    "slug": "cleaning-tender-pipeline-tracker",
     "subCategory": "Sales",
     "status": "planned"
    },
