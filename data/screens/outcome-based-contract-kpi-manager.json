@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/outcome-based-contract-kpi-manager/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Scorecards month",
+  "mobile": false,
+  "v": "bd917ff7"
+ },
+ {
+  "src": "/screens/outcome-based-contract-kpi-manager/02.webp",
+  "w": 373,
+  "h": 760,
+  "caption": "Scorecards",
+  "mobile": true,
+  "v": "557fe9ac"
+ },
+ {
+  "src": "/screens/outcome-based-contract-kpi-manager/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Relief agreed detail",
+  "mobile": false,
+  "v": "faa5e2e7"
+ },
+ {
+  "src": "/screens/outcome-based-contract-kpi-manager/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Performance matrix",
+  "mobile": false,
+  "v": "975b0b24"
+ },
+ {
+  "src": "/screens/outcome-based-contract-kpi-manager/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Matrix scores",
+  "mobile": false,
+  "v": "a0212266"
+ },
+ {
+  "src": "/screens/outcome-based-contract-kpi-manager/06.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "389faff2"
+ }
+]

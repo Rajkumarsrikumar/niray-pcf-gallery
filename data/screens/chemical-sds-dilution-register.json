@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/chemical-sds-dilution-register/01.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Label issues grouped selected",
+  "mobile": false,
+  "v": "b06aaa83"
+ },
+ {
+  "src": "/screens/chemical-sds-dilution-register/02.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Labels fixed undo",
+  "mobile": false,
+  "v": "1696cf85"
+ },
+ {
+  "src": "/screens/chemical-sds-dilution-register/03.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Board after changes",
+  "mobile": false,
+  "v": "7638a479"
+ },
+ {
+  "src": "/screens/chemical-sds-dilution-register/04.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Sds expiry",
+  "mobile": false,
+  "v": "88c1872e"
+ },
+ {
+  "src": "/screens/chemical-sds-dilution-register/05.webp",
+  "w": 1364,
+  "h": 900,
+  "caption": "Filter drawer",
+  "mobile": false,
+  "v": "f810703b"
+ },
+ {
+  "src": "/screens/chemical-sds-dilution-register/06.webp",
+  "w": 358,
+  "h": 760,
+  "caption": "Board",
+  "mobile": true,
+  "v": "22d7f5e2"
+ }
+]
