@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/janitorial-bid-workload-estimator/01.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Demo dashboard",
+  "mobile": false,
+  "v": "bcf7b6b9"
+ },
+ {
+  "src": "/screens/janitorial-bid-workload-estimator/02.webp",
+  "w": 375,
+  "h": 720,
+  "caption": "Bids cards",
+  "mobile": true,
+  "v": "d9468dd5"
+ },
+ {
+  "src": "/screens/janitorial-bid-workload-estimator/03.webp",
+  "w": 375,
+  "h": 720,
+  "caption": "Board column switcher",
+  "mobile": true,
+  "v": "bd2fa9c8"
+ },
+ {
+  "src": "/screens/janitorial-bid-workload-estimator/04.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Bids list",
+  "mobile": false,
+  "v": "e32a9f05"
+ },
+ {
+  "src": "/screens/janitorial-bid-workload-estimator/05.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Bids grouped by status",
+  "mobile": false,
+  "v": "5265e413"
+ },
+ {
+  "src": "/screens/janitorial-bid-workload-estimator/06.webp",
+  "w": 1366,
+  "h": 760,
+  "caption": "Bids bulk selection",
+  "mobile": false,
+  "v": "9971de25"
+ }
+]
