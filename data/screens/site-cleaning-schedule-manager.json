@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/site-cleaning-schedule-manager/01.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Run sheet bulk selected",
+  "mobile": false,
+  "v": "65f571ea"
+ },
+ {
+  "src": "/screens/site-cleaning-schedule-manager/02.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Week plan by cleaner load",
+  "mobile": false,
+  "v": "99240a55"
+ },
+ {
+  "src": "/screens/site-cleaning-schedule-manager/03.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Coverage",
+  "mobile": false,
+  "v": "1c1dfe49"
+ },
+ {
+  "src": "/screens/site-cleaning-schedule-manager/04.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Pause needs reason",
+  "mobile": false,
+  "v": "8ca81b48"
+ },
+ {
+  "src": "/screens/site-cleaning-schedule-manager/05.webp",
+  "w": 1366,
+  "h": 860,
+  "caption": "Schedule bulk actions",
+  "mobile": false,
+  "v": "3ce059aa"
+ },
+ {
+  "src": "/screens/site-cleaning-schedule-manager/06.webp",
+  "w": 320,
+  "h": 640,
+  "caption": "Dashboard",
+  "mobile": true,
+  "v": "29a5751a"
+ }
+]

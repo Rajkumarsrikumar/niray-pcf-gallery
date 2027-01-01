@@ -9729,7 +9729,7 @@
   "industry": "Cleaning & Janitorial Services",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 3,
+  "componentsBuilt": 7,
   "price": null,
   "components": [
    {
@@ -9756,28 +9756,28 @@
    {
     "order": 4,
     "component": "CleanerTrainingModuleMatrix",
-    "slug": null,
+    "slug": "cleaner-training-module-matrix",
     "subCategory": "Workforce compliance",
     "status": "reserved"
    },
    {
     "order": 5,
     "component": "SiteCleaningScheduleManager",
-    "slug": null,
+    "slug": "site-cleaning-schedule-manager",
     "subCategory": "Operations",
     "status": "planned"
    },
    {
     "order": 6,
     "component": "PeriodicWorksPlanner",
-    "slug": null,
+    "slug": "periodic-works-planner",
     "subCategory": "Operations",
     "status": "planned"
    },
    {
     "order": 7,
     "component": "CleanerAttendanceExceptionMonitor",
-    "slug": null,
+    "slug": "cleaner-attendance-exception-monitor",
     "subCategory": "Workforce",
     "status": "planned"
    },
