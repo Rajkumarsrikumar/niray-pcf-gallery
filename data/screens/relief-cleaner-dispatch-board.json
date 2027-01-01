@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/relief-cleaner-dispatch-board/01.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Match next shift ineligible reasons",
+  "mobile": false,
+  "v": "0ea1bb5f"
+ },
+ {
+  "src": "/screens/relief-cleaner-dispatch-board/02.webp",
+  "w": 375,
+  "h": 780,
+  "caption": "Board",
+  "mobile": true,
+  "v": "e950e7ed"
+ },
+ {
+  "src": "/screens/relief-cleaner-dispatch-board/03.webp",
+  "w": 375,
+  "h": 780,
+  "caption": "B candidates",
+  "mobile": true,
+  "v": "588823d0"
+ },
+ {
+  "src": "/screens/relief-cleaner-dispatch-board/04.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Unfilled reason validation",
+  "mobile": false,
+  "v": "dd5d0928"
+ },
+ {
+  "src": "/screens/relief-cleaner-dispatch-board/05.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Edit form validation",
+  "mobile": false,
+  "v": "877ed8ed"
+ },
+ {
+  "src": "/screens/relief-cleaner-dispatch-board/06.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Cleaner history",
+  "mobile": false,
+  "v": "c6d57acf"
+ }
+]

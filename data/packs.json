@@ -5685,6 +5685,26 @@
    {
     "slug": "cleaner-attendance-exception-monitor",
     "subCategory": "Workforce"
+   },
+   {
+    "slug": "relief-cleaner-dispatch-board",
+    "subCategory": "Workforce"
+   },
+   {
+    "slug": "cleaning-quality-audit-scorecard",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "restroom-service-qr-log",
+    "subCategory": "Quality"
+   },
+   {
+    "slug": "client-service-request-desk",
+    "subCategory": "Client service"
+   },
+   {
+    "slug": "cleaning-supplies-consumption-tracker",
+    "subCategory": "Supplies"
    }
   ],
   "price": null
