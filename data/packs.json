@@ -5669,6 +5669,22 @@
    {
     "slug": "cleaning-business-licence-readiness-tracker",
     "subCategory": "Licensing"
+   },
+   {
+    "slug": "cleaner-training-module-matrix",
+    "subCategory": "Workforce compliance"
+   },
+   {
+    "slug": "site-cleaning-schedule-manager",
+    "subCategory": "Operations"
+   },
+   {
+    "slug": "periodic-works-planner",
+    "subCategory": "Operations"
+   },
+   {
+    "slug": "cleaner-attendance-exception-monitor",
+    "subCategory": "Workforce"
    }
   ],
   "price": null

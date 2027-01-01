@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/cleaner-training-module-matrix/01.webp",
+  "w": 1054,
+  "h": 860,
+  "caption": "Matrix wsh gaps only",
+  "mobile": false,
+  "v": "5e6df074"
+ },
+ {
+  "src": "/screens/cleaner-training-module-matrix/02.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Matrix",
+  "mobile": true,
+  "v": "90ca5b2f"
+ },
+ {
+  "src": "/screens/cleaner-training-module-matrix/03.webp",
+  "w": 373,
+  "h": 740,
+  "caption": "Gaps",
+  "mobile": true,
+  "v": "02e8ba50"
+ },
+ {
+  "src": "/screens/cleaner-training-module-matrix/04.webp",
+  "w": 1054,
+  "h": 860,
+  "caption": "Bookings sessions",
+  "mobile": false,
+  "v": "5c1b1b54"
+ },
+ {
+  "src": "/screens/cleaner-training-module-matrix/05.webp",
+  "w": 1054,
+  "h": 860,
+  "caption": "Status change undo toast",
+  "mobile": false,
+  "v": "e35db55c"
+ },
+ {
+  "src": "/screens/cleaner-training-module-matrix/06.webp",
+  "w": 1054,
+  "h": 860,
+  "caption": "Sites readiness",
+  "mobile": false,
+  "v": "cdfb4663"
+ }
+]
