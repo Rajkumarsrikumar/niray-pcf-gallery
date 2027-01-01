@@ -1,0 +1,26 @@
+[
+ {
+  "src": "/screens/caregiver-retention-risk-board/01.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Record stay interview",
+  "mobile": false,
+  "v": "7c20ce88"
+ },
+ {
+  "src": "/screens/caregiver-retention-risk-board/02.webp",
+  "w": 375,
+  "h": 760,
+  "caption": "Roster cards",
+  "mobile": true,
+  "v": "da235e0b"
+ },
+ {
+  "src": "/screens/caregiver-retention-risk-board/03.webp",
+  "w": 320,
+  "h": 760,
+  "caption": "Record",
+  "mobile": true,
+  "v": "11521159"
+ }
+]

@@ -9508,7 +9508,7 @@
   "industry": "Home Care Agencies",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 23,
+  "componentsBuilt": 28,
   "price": null,
   "components": [
    {
@@ -9689,35 +9689,35 @@
    {
     "order": 26,
     "component": "HospitalisationHoldResumeTracker",
-    "slug": null,
+    "slug": "hospitalisation-hold-resume-tracker",
     "subCategory": "Care coordination",
     "status": "planned"
    },
    {
     "order": 27,
     "component": "HomeCareBranchPerformanceConsole",
-    "slug": null,
+    "slug": "home-care-branch-performance-console",
     "subCategory": "Analytics",
     "status": "planned"
    },
    {
     "order": 28,
     "component": "RespiteCareBookingDesk",
-    "slug": null,
+    "slug": "respite-care-booking-desk",
     "subCategory": "Services",
     "status": "planned"
    },
    {
     "order": 29,
     "component": "ClientServiceAgreementConsentTracker",
-    "slug": null,
+    "slug": "client-service-agreement-consent-tracker",
     "subCategory": "Contracts",
     "status": "planned"
    },
    {
     "order": 30,
     "component": "CaregiverRetentionRiskBoard",
-    "slug": null,
+    "slug": "caregiver-retention-risk-board",
     "subCategory": "Workforce",
     "status": "planned"
    }

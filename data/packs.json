@@ -5627,6 +5627,26 @@
    {
     "slug": "caregiver-availability-time-off-planner",
     "subCategory": "Workforce"
+   },
+   {
+    "slug": "hospitalisation-hold-resume-tracker",
+    "subCategory": "Care coordination"
+   },
+   {
+    "slug": "home-care-branch-performance-console",
+    "subCategory": "Analytics"
+   },
+   {
+    "slug": "respite-care-booking-desk",
+    "subCategory": "Services"
+   },
+   {
+    "slug": "client-service-agreement-consent-tracker",
+    "subCategory": "Contracts"
+   },
+   {
+    "slug": "caregiver-retention-risk-board",
+    "subCategory": "Workforce"
    }
   ],
   "price": null
