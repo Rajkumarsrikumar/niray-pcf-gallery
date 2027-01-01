@@ -9729,7 +9729,7 @@
   "industry": "Cleaning & Janitorial Services",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 7,
+  "componentsBuilt": 12,
   "price": null,
   "components": [
    {
@@ -9784,35 +9784,35 @@
    {
     "order": 8,
     "component": "ReliefCleanerDispatchBoard",
-    "slug": null,
+    "slug": "relief-cleaner-dispatch-board",
     "subCategory": "Workforce",
     "status": "planned"
    },
    {
     "order": 9,
     "component": "CleaningQualityAuditScorecard",
-    "slug": null,
+    "slug": "cleaning-quality-audit-scorecard",
     "subCategory": "Quality",
     "status": "planned"
    },
    {
     "order": 10,
     "component": "RestroomServiceQrLog",
-    "slug": null,
+    "slug": "restroom-service-qr-log",
     "subCategory": "Quality",
     "status": "planned"
    },
    {
     "order": 11,
     "component": "ClientServiceRequestDesk",
-    "slug": null,
+    "slug": "client-service-request-desk",
     "subCategory": "Client service",
     "status": "planned"
    },
    {
     "order": 12,
     "component": "CleaningSuppliesConsumptionTracker",
-    "slug": null,
+    "slug": "cleaning-supplies-consumption-tracker",
     "subCategory": "Supplies",
     "status": "planned"
    },

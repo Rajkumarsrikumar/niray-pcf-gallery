@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/cleaning-quality-audit-scorecard/01.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Audit detail elements photos",
+  "mobile": false,
+  "v": "f48c2d97"
+ },
+ {
+  "src": "/screens/cleaning-quality-audit-scorecard/02.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Score sheet live score",
+  "mobile": false,
+  "v": "54f11d71"
+ },
+ {
+  "src": "/screens/cleaning-quality-audit-scorecard/03.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Mark fixed undo toast",
+  "mobile": false,
+  "v": "6e343f5d"
+ },
+ {
+  "src": "/screens/cleaning-quality-audit-scorecard/04.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "New audit validation",
+  "mobile": false,
+  "v": "2681c898"
+ },
+ {
+  "src": "/screens/cleaning-quality-audit-scorecard/05.webp",
+  "w": 1340,
+  "h": 900,
+  "caption": "Audit planned toast",
+  "mobile": false,
+  "v": "c22ab23c"
+ },
+ {
+  "src": "/screens/cleaning-quality-audit-scorecard/06.webp",
+  "w": 360,
+  "h": 760,
+  "caption": "Rework",
+  "mobile": true,
+  "v": "45771d27"
+ }
+]
