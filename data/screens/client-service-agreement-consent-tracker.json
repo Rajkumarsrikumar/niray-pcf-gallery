@@ -1,0 +1,50 @@
+[
+ {
+  "src": "/screens/client-service-agreement-consent-tracker/01.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Renewals reviews",
+  "mobile": false,
+  "v": "bb163c9f"
+ },
+ {
+  "src": "/screens/client-service-agreement-consent-tracker/02.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Signature pipeline",
+  "mobile": false,
+  "v": "305c1d71"
+ },
+ {
+  "src": "/screens/client-service-agreement-consent-tracker/03.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Signing rule blocked",
+  "mobile": false,
+  "v": "b63710e2"
+ },
+ {
+  "src": "/screens/client-service-agreement-consent-tracker/04.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Status change signed toast",
+  "mobile": false,
+  "v": "423956a5"
+ },
+ {
+  "src": "/screens/client-service-agreement-consent-tracker/05.webp",
+  "w": 1300,
+  "h": 860,
+  "caption": "Withdraw with reason",
+  "mobile": false,
+  "v": "a330ed6a"
+ },
+ {
+  "src": "/screens/client-service-agreement-consent-tracker/06.webp",
+  "w": 360,
+  "h": 760,
+  "caption": "Client compliance",
+  "mobile": true,
+  "v": "8337f8d5"
+ }
+]
