@@ -5745,6 +5745,26 @@
    {
     "slug": "conservancy-block-cleaning-roster",
     "subCategory": "Conservancy"
+   },
+   {
+    "slug": "work-at-height-facade-cleaning-planner",
+    "subCategory": "Specialist cleaning"
+   },
+   {
+    "slug": "spill-biohazard-response-log",
+    "subCategory": "Safety"
+   },
+   {
+    "slug": "cleaning-robot-fleet-board",
+    "subCategory": "Technology"
+   },
+   {
+    "slug": "outsourced-cleaner-leave-entitlement-tracker",
+    "subCategory": "Workforce"
+   },
+   {
+    "slug": "post-construction-clean-project-tracker",
+    "subCategory": "Projects"
    }
   ],
   "price": null

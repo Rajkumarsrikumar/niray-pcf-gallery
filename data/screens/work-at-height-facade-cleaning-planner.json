@@ -1,0 +1,42 @@
+[
+ {
+  "src": "/screens/work-at-height-facade-cleaning-planner/01.webp",
+  "w": 1366,
+  "h": 900,
+  "caption": "Job board",
+  "mobile": false,
+  "v": "6da0684f"
+ },
+ {
+  "src": "/screens/work-at-height-facade-cleaning-planner/02.webp",
+  "w": 1366,
+  "h": 900,
+  "caption": "Pre start approval validation",
+  "mobile": false,
+  "v": "7c60d4ca"
+ },
+ {
+  "src": "/screens/work-at-height-facade-cleaning-planner/03.webp",
+  "w": 1366,
+  "h": 900,
+  "caption": "Bulk assign",
+  "mobile": false,
+  "v": "9cc4cc36"
+ },
+ {
+  "src": "/screens/work-at-height-facade-cleaning-planner/04.webp",
+  "w": 1280,
+  "h": 840,
+  "caption": "Powerpages webapi job board",
+  "mobile": false,
+  "v": "fc71bb21"
+ },
+ {
+  "src": "/screens/work-at-height-facade-cleaning-planner/05.webp",
+  "w": 1280,
+  "h": 840,
+  "caption": "Powerpages webapi",
+  "mobile": false,
+  "v": "11b1765c"
+ }
+]

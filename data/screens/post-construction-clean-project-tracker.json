@@ -1,0 +1,26 @@
+[
+ {
+  "src": "/screens/post-construction-clean-project-tracker/01.webp",
+  "w": 1400,
+  "h": 900,
+  "caption": "Power pages page handover",
+  "mobile": false,
+  "v": "3dd32067"
+ },
+ {
+  "src": "/screens/post-construction-clean-project-tracker/02.webp",
+  "w": 358,
+  "h": 780,
+  "caption": "Board",
+  "mobile": true,
+  "v": "98c25eb0"
+ },
+ {
+  "src": "/screens/post-construction-clean-project-tracker/03.webp",
+  "w": 318,
+  "h": 640,
+  "caption": "Handover",
+  "mobile": true,
+  "v": "116f6821"
+ }
+]
