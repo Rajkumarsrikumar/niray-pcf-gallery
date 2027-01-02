@@ -9727,9 +9727,9 @@
   "packName": "Niray Cleaning & Janitorial Services PCF Pack",
   "slug": "cleaning-and-janitorial-services-pcf-pack",
   "industry": "Cleaning & Janitorial Services",
-  "status": "in progress",
+  "status": "complete",
   "componentsPlanned": 30,
-  "componentsBuilt": 27,
+  "componentsBuilt": 30,
   "price": null,
   "components": [
    {
@@ -9924,22 +9924,243 @@
    {
     "order": 28,
     "component": "ResidentialRecurringCleanBookings",
-    "slug": null,
+    "slug": "residential-recurring-clean-bookings",
     "subCategory": "Residential",
     "status": "planned"
    },
    {
     "order": 29,
     "component": "DisinfectionServiceCertificateDesk",
-    "slug": null,
+    "slug": "disinfection-service-certificate-desk",
     "subCategory": "Specialist cleaning",
     "status": "planned"
    },
    {
     "order": 30,
     "component": "CleanerWelfarePerformanceReview",
-    "slug": null,
+    "slug": "cleaner-welfare-performance-review",
     "subCategory": "Workforce",
+    "status": "planned"
+   }
+  ]
+ },
+ {
+  "packName": "Niray Security Guarding Services PCF Pack",
+  "slug": "security-guarding-services-pcf-pack",
+  "industry": "Security Guarding Services",
+  "status": "in progress",
+  "componentsPlanned": 30,
+  "componentsBuilt": 1,
+  "price": null,
+  "components": [
+   {
+    "order": 1,
+    "component": "GuardTourPatrolComplianceConsole",
+    "slug": "guard-tour-patrol-compliance-console",
+    "subCategory": "Patrol & tours",
+    "status": "pending-sync"
+   },
+   {
+    "order": 2,
+    "component": "SecurityPostDeploymentBoard",
+    "slug": null,
+    "subCategory": "Deployment",
+    "status": "reserved"
+   },
+   {
+    "order": 3,
+    "component": "SecurityOccurrenceBookManager",
+    "slug": null,
+    "subCategory": "Reporting",
+    "status": "planned"
+   },
+   {
+    "order": 4,
+    "component": "SecurityIncidentEscalationDesk",
+    "slug": null,
+    "subCategory": "Incidents",
+    "status": "planned"
+   },
+   {
+    "order": 5,
+    "component": "PostOrdersAcknowledgementManager",
+    "slug": null,
+    "subCategory": "Reporting",
+    "status": "planned"
+   },
+   {
+    "order": 6,
+    "component": "SecurityOfficerLicenceTrainingTracker",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 7,
+    "component": "SecurityPwmWageHoursComplianceConsole",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 8,
+    "component": "ShiftHandoverBriefingLog",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "planned"
+   },
+   {
+    "order": 9,
+    "component": "GuardReliefCoverDispatch",
+    "slug": null,
+    "subCategory": "Deployment",
+    "status": "planned"
+   },
+   {
+    "order": 10,
+    "component": "CommandCentreAlarmResponseQueue",
+    "slug": null,
+    "subCategory": "Command centre",
+    "status": "planned"
+   },
+   {
+    "order": 11,
+    "component": "MobilePatrolRunSheetPlanner",
+    "slug": null,
+    "subCategory": "Patrol & tours",
+    "status": "planned"
+   },
+   {
+    "order": 12,
+    "component": "LoneWorkerWelfareCheckMonitor",
+    "slug": null,
+    "subCategory": "Safety",
+    "status": "planned"
+   },
+   {
+    "order": 13,
+    "component": "GatehouseVehicleVisitorLog",
+    "slug": null,
+    "subCategory": "Access control",
+    "status": "planned"
+   },
+   {
+    "order": 14,
+    "component": "GuardEquipmentRadioIssueRegister",
+    "slug": null,
+    "subCategory": "Assets",
+    "status": "planned"
+   },
+   {
+    "order": 15,
+    "component": "SiteSecurityRiskAssessmentBuilder",
+    "slug": null,
+    "subCategory": "Assurance",
+    "status": "planned"
+   },
+   {
+    "order": 16,
+    "component": "SecurityOutcomeContractPerformanceTracker",
+    "slug": null,
+    "subCategory": "Contracts",
+    "status": "planned"
+   },
+   {
+    "order": 17,
+    "component": "SecurityTenderManpowerTechCostingWorkbench",
+    "slug": null,
+    "subCategory": "Commercial",
+    "status": "planned"
+   },
+   {
+    "order": 18,
+    "component": "SecurityAgencySaceReadinessTracker",
+    "slug": null,
+    "subCategory": "Compliance",
+    "status": "planned"
+   },
+   {
+    "order": 19,
+    "component": "CctvVirtualPatrolLog",
+    "slug": null,
+    "subCategory": "Command centre",
+    "status": "planned"
+   },
+   {
+    "order": 20,
+    "component": "SecurityRobotOperationsBoard",
+    "slug": null,
+    "subCategory": "Technology",
+    "status": "planned"
+   },
+   {
+    "order": 21,
+    "component": "EventSecurityManpowerPlanner",
+    "slug": null,
+    "subCategory": "Events",
+    "status": "planned"
+   },
+   {
+    "order": 22,
+    "component": "LostAndFoundPropertyRegister",
+    "slug": null,
+    "subCategory": "Operations",
+    "status": "planned"
+   },
+   {
+    "order": 23,
+    "component": "TrespassBanNoticeRegister",
+    "slug": null,
+    "subCategory": "Access control",
+    "status": "planned"
+   },
+   {
+    "order": 24,
+    "component": "ClientSecurityMonthlyReportBuilder",
+    "slug": null,
+    "subCategory": "Client",
+    "status": "planned"
+   },
+   {
+    "order": 25,
+    "component": "SiteOjtCompetencyAssessmentTracker",
+    "slug": null,
+    "subCategory": "Training",
+    "status": "planned"
+   },
+   {
+    "order": 26,
+    "component": "SupervisorSiteInspectionVisitLog",
+    "slug": null,
+    "subCategory": "Assurance",
+    "status": "planned"
+   },
+   {
+    "order": 27,
+    "component": "MailroomParcelScreeningLog",
+    "slug": null,
+    "subCategory": "Screening",
+    "status": "planned"
+   },
+   {
+    "order": 28,
+    "component": "GuardBillableHoursReconciliation",
+    "slug": null,
+    "subCategory": "Commercial",
+    "status": "planned"
+   },
+   {
+    "order": 29,
+    "component": "GuardUniformKitIssueTracker",
+    "slug": null,
+    "subCategory": "Assets",
+    "status": "planned"
+   },
+   {
+    "order": 30,
+    "component": "SecurityOfficerRecruitmentOnboardingPipeline",
+    "slug": null,
+    "subCategory": "People",
     "status": "planned"
    }
   ]
