@@ -9729,7 +9729,7 @@
   "industry": "Cleaning & Janitorial Services",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 22,
+  "componentsBuilt": 27,
   "price": null,
   "components": [
    {
@@ -9889,35 +9889,35 @@
    {
     "order": 23,
     "component": "WorkAtHeightFacadeCleaningPlanner",
-    "slug": null,
+    "slug": "work-at-height-facade-cleaning-planner",
     "subCategory": "Specialist cleaning",
     "status": "planned"
    },
    {
     "order": 24,
     "component": "SpillBiohazardResponseLog",
-    "slug": null,
+    "slug": "spill-biohazard-response-log",
     "subCategory": "Safety",
     "status": "planned"
    },
    {
     "order": 25,
     "component": "CleaningRobotFleetBoard",
-    "slug": null,
+    "slug": "cleaning-robot-fleet-board",
     "subCategory": "Technology",
     "status": "planned"
    },
    {
     "order": 26,
     "component": "OutsourcedCleanerLeaveEntitlementTracker",
-    "slug": null,
+    "slug": "outsourced-cleaner-leave-entitlement-tracker",
     "subCategory": "Workforce",
     "status": "planned"
    },
    {
     "order": 27,
     "component": "PostConstructionCleanProjectTracker",
-    "slug": null,
+    "slug": "post-construction-clean-project-tracker",
     "subCategory": "Projects",
     "status": "planned"
    },
