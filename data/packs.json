@@ -5655,7 +5655,7 @@
   "slug": "cleaning-and-janitorial-services-pcf-pack",
   "name": "Niray Cleaning & Janitorial Services PCF Pack",
   "industry": "Cleaning & Janitorial Services",
-  "status": "in progress",
+  "status": "complete",
   "planned": 30,
   "components": [
    {
@@ -5765,6 +5765,32 @@
    {
     "slug": "post-construction-clean-project-tracker",
     "subCategory": "Projects"
+   },
+   {
+    "slug": "residential-recurring-clean-bookings",
+    "subCategory": "Residential"
+   },
+   {
+    "slug": "disinfection-service-certificate-desk",
+    "subCategory": "Specialist cleaning"
+   },
+   {
+    "slug": "cleaner-welfare-performance-review",
+    "subCategory": "Workforce"
+   }
+  ],
+  "price": null
+ },
+ {
+  "slug": "security-guarding-services-pcf-pack",
+  "name": "Niray Security Guarding Services PCF Pack",
+  "industry": "Security Guarding Services",
+  "status": "in progress",
+  "planned": 30,
+  "components": [
+   {
+    "slug": "guard-tour-patrol-compliance-console",
+    "subCategory": "Patrol & tours"
    }
   ],
   "price": null

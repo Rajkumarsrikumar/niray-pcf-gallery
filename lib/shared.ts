@@ -56,6 +56,7 @@ export const theme: Record<string, Theme> = {
   "Hearing Care & Audiology": { color: "#7A4FA8", on: "#FFFFFF", soft: "#F2ECF8", icon: "phone", blurb: "Hearing tests, audiograms, hearing aid trials, fittings, repairs, warranties and audiology clinic operations." },
   "Home Care Agencies": { color: "#B5476B", on: "#FFFFFF", soft: "#F8EBF0", icon: "shield", blurb: "Client referrals, care plans, caregiver matching, visit verification and home care agency operations." },
   "Cleaning & Janitorial Services": { color: "#2A8C82", on: "#FFFFFF", soft: "#E6F4F2", icon: "check", blurb: "Cleaning contract bids, workforce wage compliance, site rosters, quality audits and janitorial business operations." },
+  "Security Guarding Services": { color: "#3A4A6B", on: "#FFFFFF", soft: "#EBEEF4", icon: "shield", blurb: "Guard tour patrols, site post orders, incident reports, officer licensing and security guarding operations." },
 };
 export const themeFor = (industry: string) => theme[industry] ?? theme["Cross-industry"];
 
