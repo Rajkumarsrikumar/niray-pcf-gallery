@@ -9729,7 +9729,7 @@
   "industry": "Cleaning & Janitorial Services",
   "status": "in progress",
   "componentsPlanned": 30,
-  "componentsBuilt": 17,
+  "componentsBuilt": 22,
   "price": null,
   "components": [
    {
@@ -9854,35 +9854,35 @@
    {
     "order": 18,
     "component": "ContractMobilisationPlanner",
-    "slug": null,
+    "slug": "contract-mobilisation-planner",
     "subCategory": "Contracts",
     "status": "planned"
    },
    {
     "order": 19,
     "component": "ClientMonthlyServiceReportBuilder",
-    "slug": null,
+    "slug": "client-monthly-service-report-builder",
     "subCategory": "Client service",
     "status": "planned"
    },
    {
     "order": 20,
     "component": "HealthcareTerminalCleanBoard",
-    "slug": null,
+    "slug": "healthcare-terminal-clean-board",
     "subCategory": "Healthcare cleaning",
     "status": "planned"
    },
    {
     "order": 21,
     "component": "FoodCourtTableClearingMonitor",
-    "slug": null,
+    "slug": "food-court-table-clearing-monitor",
     "subCategory": "F&B cleaning",
     "status": "planned"
    },
    {
     "order": 22,
     "component": "ConservancyBlockCleaningRoster",
-    "slug": null,
+    "slug": "conservancy-block-cleaning-roster",
     "subCategory": "Conservancy",
     "status": "planned"
    },
