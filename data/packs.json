@@ -5725,6 +5725,26 @@
    {
     "slug": "cleaning-tender-pipeline-tracker",
     "subCategory": "Sales"
+   },
+   {
+    "slug": "contract-mobilisation-planner",
+    "subCategory": "Contracts"
+   },
+   {
+    "slug": "client-monthly-service-report-builder",
+    "subCategory": "Client service"
+   },
+   {
+    "slug": "healthcare-terminal-clean-board",
+    "subCategory": "Healthcare cleaning"
+   },
+   {
+    "slug": "food-court-table-clearing-monitor",
+    "subCategory": "F&B cleaning"
+   },
+   {
+    "slug": "conservancy-block-cleaning-roster",
+    "subCategory": "Conservancy"
    }
   ],
   "price": null
